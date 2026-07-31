@@ -1,266 +1,261 @@
 import streamlit as st
-import pandas as pd
-import numpy as np
-import joblib
-import plotly.graph_objects as go
-import plotly.express as px
-from PIL import Image
+from train_model import predict_price
 
-st.set_page_config(
-    page_title="Car Price Predictor",
-    page_icon="🚗",
-    layout="wide",
-    initial_sidebar_state="expanded"
+st.set_page_config(page_title="Car Price Predictor", page_icon="🚗", layout="centered")
+
+st.markdown(
+    """
+    <style>
+    html, body {
+        min-height: 100%;
+        margin: 0;
+        padding: 0;
+        background:
+            radial-gradient(circle at 20% 20%, rgba(255, 210, 240, 0.75), transparent 26%),
+            radial-gradient(circle at 80% 10%, rgba(168, 230, 255, 0.75), transparent 30%),
+            linear-gradient(135deg, #fffafc 0%, #f6f0ff 38%, #edf9ff 100%) !important;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    [data-testid="stAppViewContainer"] {
+        background: transparent !important;
+    }
+    .block-container {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+        max-width: 1200px !important;
+    }
+    .page-shell {
+        position: relative;
+        padding: 1.25rem 0 1rem;
+    }
+    .page-shell::before,
+    .page-shell::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(40px);
+        opacity: 0.72;
+        z-index: 0;
+    }
+    .page-shell::before {
+        width: 220px;
+        height: 220px;
+        background: rgba(255, 186, 232, 0.55);
+        top: -20px;
+        right: 8%;
+    }
+    .page-shell::after {
+        width: 260px;
+        height: 260px;
+        background: rgba(166, 222, 255, 0.55);
+        bottom: 5%;
+        left: 3%;
+    }
+    .hero-panel {
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        margin: 0 auto 1.5rem;
+        max-width: 900px;
+        padding: 2rem 2.2rem 1.4rem;
+        border-radius: 32px;
+        background: rgba(239, 234, 245, 0.82);
+        border: 1px solid rgba(188, 157, 255, 0.28);
+        box-shadow: 0 28px 80px rgba(125, 92, 170, 0.14);
+        backdrop-filter: blur(18px);
+    }
+    .hero-badge {
+        display: inline-block;
+        padding: 0.4rem 0.9rem;
+        border-radius: 999px;
+        background: linear-gradient(135deg, rgba(244, 200, 255, 0.85), rgba(209, 241, 255, 0.9));
+        color: #4e3d6f;
+        font-size: 0.76rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 0.8rem;
+    }
+    .hero-panel h1 {
+        margin: 0.2rem 0 0.6rem;
+        color: #3a2752;
+        font-size: clamp(2.2rem, 4vw, 4rem);
+        line-height: 1.05;
+        font-weight: 800;
+        letter-spacing: -0.05em;
+    }
+    .hero-panel h1 span {
+        background: linear-gradient(135deg, #8b5cf6 0%, #f472b6 50%, #38bdf8 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .hero-panel p {
+        color: #5d5474;
+        font-size: 1.06rem;
+        max-width: 700px;
+        margin: 0 auto;
+        line-height: 1.7;
+    }
+    .chip-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+    }
+    .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.5rem 0.8rem;
+        border-radius: 999px;
+        background: rgba(255,255,255,0.7);
+        border: 1px solid rgba(173, 146, 228, 0.2);
+        color: #564a73;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+    .css-18e3th9,
+    .css-1d391kg,
+    .css-1v0mbdj,
+    .css-1adrfps {
+        background: rgba(232, 227, 236, 0.9) !important;
+        box-shadow: 0 18px 60px rgba(134, 112, 184, 0.12) !important;
+        border-radius: 30px !important;
+        padding: 1.4rem 1.4rem !important;
+        border: 1px solid rgba(199, 183, 248, 0.42) !important;
+        backdrop-filter: blur(16px) !important;
+    }
+    div.stButton > button {
+        background: linear-gradient(135deg, #f7b7ff 0%, #9fe7ff 100%) !important;
+        color: #2e2344 !important;
+        border: none !important;
+        padding: 0.9rem 1.5rem !important;
+        font-weight: 800 !important;
+        letter-spacing: 0.01em;
+        transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+        box-shadow: 0 15px 36px rgba(150, 118, 214, 0.25) !important;
+        border-radius: 18px !important;
+    }
+    div.stButton > button:hover {
+        transform: translateY(-2px) !important;
+        box-shadow: 0 18px 42px rgba(150, 118, 214, 0.3) !important;
+    }
+    .result-card {
+        background: linear-gradient(180deg, rgba(239,236,244,0.95), rgba(245,242,250,0.94)) !important;
+        border: 1px solid rgba(214, 198, 255, 0.7) !important;
+        border-radius: 28px !important;
+        padding: 1.7rem !important;
+        margin-top: 1rem !important;
+        color: #3f3f60 !important;
+        box-shadow: 0 18px 45px rgba(122, 100, 180, 0.08);
+    }
+    .result-card h3 {
+        margin-bottom: 0.5rem !important;
+        color: #6d46b0 !important;
+        font-size: 1.25rem !important;
+    }
+    .stTextInput>div>div>input,
+    .stSelectbox>div>div>div>label,
+    .stSlider>div>div>div>div {
+        color: #4f3f64 !important;
+    }
+    .main .block-container {
+        background: transparent !important;
+    }
+    .stSlider [data-testid="stBaseSlider"] {
+        border-radius: 12px;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
 )
 
-st.markdown("""
-<style>
-    .main-header {
-        font-size: 2.5rem;
-        color: #1E88E5;
-        text-align: center;
-        margin-bottom: 2rem;
-    }
-    .sub-header {
-        font-size: 1.5rem;
-        color: #0D47A1;
-        margin-top: 1.5rem;
-        margin-bottom: 1rem;
-    }
-    .prediction-box {
-        background-color: #E3F2FD;
-        padding: 20px;
-        border-radius: 10px;
-        border-left: 5px solid #1E88E5;
-        margin: 20px 0;
-    }
-    .stButton>button {
-        background-color: #1E88E5;
-        color: white;
-        font-weight: bold;
-        width: 100%;
-    }
-</style>
-""", unsafe_allow_html=True)
+st.markdown(
+    """
+    <div class='page-shell'>
+        <div class='hero-panel'>
+            <div class='hero-badge'>Car insights</div>
+            <h1>Price your next <span>dream ride</span></h1>
+            <p>Explore a more personal way to estimate your car’s value with thoughtful details, confident numbers, and a polished experience built for quick decisions.</p>
+            <div class='chip-row'>
+                <div class='chip'>🚘 Smart estimate</div>
+                <div class='chip'>📍 Detailed inputs</div>
+                <div class='chip'>💸 Real-time pricing</div>
+            </div>
+        </div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
-@st.cache_resource
-def load_model():
-    """Load the trained model and preprocessing info"""
-    try:
-        model = joblib.load('model/car_price_model.pkl')
-        feature_info = joblib.load('model/preprocessing.pkl')
-        return model, feature_info
-    except:
-        st.error("Model not found! Please run train_model.py first.")
-        return None, None
+company_options = [
+    "Toyota",
+    "Honda",
+    "Ford",
+    "Maruti",
+    "Hyundai",
+    "BMW",
+    "Tata",
+    "Kia",
+    "Renault",
+    "Volkswagen",
+]
 
-def main():
-    # Header
-    st.markdown('<h1 class="main-header">🚗 Car Price Prediction App</h1>', unsafe_allow_html=True)
-    st.markdown("### Predict the market value of your car based on its features")
-    
-    # Load model
-    model, feature_info = load_model()
-    
-    if model is None:
-        return
-    
-    # Create tabs
-    tab1, tab2, tab3 = st.tabs(["💰 Price Prediction", "📊 Data Analysis", "ℹ️ About"])
-    
-    with tab1:
-        col1, col2 = st.columns([1, 1])
-        
-        with col1:
-            st.markdown('<h3 class="sub-header">Car Specifications</h3>', unsafe_allow_html=True)
-            
-            # Brand selection
-            brands = ['Toyota', 'Honda', 'Ford', 'BMW', 'Mercedes', 'Audi', 'Hyundai', 'Tesla']
-            brand = st.selectbox("Brand", brands, index=0)
-            
-            # Model type
-            models = ['Sedan', 'SUV', 'Truck', 'Coupe', 'Convertible', 'Hatchback']
-            model_type = st.selectbox("Model Type", models, index=0)
-            
-            # Year
-            current_year = 2024
-            year = st.slider("Manufacturing Year", 2010, current_year, 2020)
-            
-            # Mileage
-            mileage = st.slider("Mileage (miles)", 0, 200000, 50000, step=1000)
-            
-            # Engine Size
-            engine_size = st.slider("Engine Size (L)", 1.0, 5.0, 2.0, step=0.1)
-        
-        with col2:
-            st.markdown('<h3 class="sub-header">Additional Details</h3>', unsafe_allow_html=True)
-            
-            # Fuel Type
-            fuel_types = ['Petrol', 'Diesel', 'Hybrid', 'Electric']
-            fuel_type = st.selectbox("Fuel Type", fuel_types, index=0)
-            
-            # Transmission
-            transmissions = ['Automatic', 'Manual', 'CVT']
-            transmission = st.selectbox("Transmission", transmissions, index=0)
-            
-            # Owner Count
-            owner_count = st.selectbox("Number of Previous Owners", [0, 1, 2, 3, 4, 5], index=1)
-            
-            # Accident History
-            accident_history = st.radio("Accident History", ["No", "Yes"], horizontal=True)
-            accident_history_val = 1 if accident_history == "Yes" else 0
-            
-            # Service History
-            service_history = st.selectbox("Service History", ['Full', 'Partial', 'None'], index=0)
-            
-            # Predict button
-            predict_button = st.button("🚀 Predict Car Price", use_container_width=True)
-        
-        # Make prediction
-        if predict_button:
-            # Prepare input data
-            input_data = pd.DataFrame({
-                'brand': [brand],
-                'model': [model_type],
-                'year': [year],
-                'mileage': [mileage],
-                'engine_size': [engine_size],
-                'fuel_type': [fuel_type],
-                'transmission': [transmission],
-                'owner_count': [owner_count],
-                'accident_history': [accident_history_val],
-                'service_history': [service_history]
-            })
-            
-            # Make prediction
-            try:
-                prediction = model.predict(input_data)[0]
-                
-                # Display prediction
-                st.markdown("---")
-                col1, col2, col3 = st.columns([1, 2, 1])
-                
-                with col2:
-                    st.markdown(f"""
-                    <div class="prediction-box">
-                        <h2 style="text-align: center; color: #1E88E5;">Predicted Price</h2>
-                        <h1 style="text-align: center; color: #0D47A1;">${prediction:,.2f}</h1>
-                        <p style="text-align: center;">Based on the provided specifications</p>
-                    </div>
-                    """, unsafe_allow_html=True)
-                
-                # Price impact visualization
-                st.markdown('<h3 class="sub-header">Price Impact Factors</h3>', unsafe_allow_html=True)
+fuel_options = ["Petrol", "Diesel", "CNG", "Electric"]
+transmission_options = ["Manual", "Automatic"]
+owner_options = ["First Owner", "Second Owner", "Third Owner", "Fourth Owner and Above"]
+body_type_options = ["Hatchback", "Sedan", "SUV", "MPV", "Luxury"]
 
-                factors = {
-                    'Year (+$1000/year)': (year - 2010) * 1000,
-                    'Mileage (-$0.1/mile)': -mileage * 0.1,
-                    'Engine Size (+$3000/L)': (engine_size - 1) * 3000,
-                    'Brand Premium': 15000 if brand in ['BMW', 'Mercedes', 'Audi'] else 0,
-                    'Fuel Type Premium': 10000 if fuel_type == 'Electric' else (5000 if fuel_type == 'Hybrid' else 0),
-                    'Owner Count (-$2000/owner)': -owner_count * 2000,
-                    'Accident History': -8000 if accident_history_val else 0
-                }
-                fig = go.Figure(data=[
-                    go.Bar(
-                        x=list(factors.keys()),
-                        y=list(factors.values()),
-                        marker_color=['green' if val > 0 else 'red' for val in factors.values()]
-                    )
-                ])
-                fig.update_layout(
-                    title="How Each Factor Affects Price",
-                    xaxis_title="Factors",
-                    yaxis_title="Price Impact ($)",
-                    showlegend=False
-                )                
-                st.plotly_chart(fig, use_container_width=True)               
-            except Exception as e:
-                st.error(f"Error making prediction: {str(e)}")
-    
-    with tab2:
-        st.markdown('<h3 class="sub-header">Car Market Analysis</h3>', unsafe_allow_html=True)
-        try:
-            df = pd.read_csv('car_price.csv')
-            
-            col1, col2 = st.columns(2)
-            
-            with col1:
-                fig1 = px.box(df, x='brand', y='price', 
-                             title='Price Distribution by Brand',
-                             color='brand')
-                st.plotly_chart(fig1, use_container_width=True)
-            
-            with col2:
-                avg_price_fuel = df.groupby('fuel_type')['price'].mean().reset_index()
-                fig2 = px.bar(avg_price_fuel, x='fuel_type', y='price',
-                             title='Average Price by Fuel Type',
-                             color='fuel_type')
-                st.plotly_chart(fig2, use_container_width=True)           
-            col3, col4 = st.columns(2)
-            
-            with col3:
-                fig3 = px.scatter(df, x='mileage', y='price', color='fuel_type',
-                                 title='Mileage vs Price',
-                                 trendline='ols')
-                st.plotly_chart(fig3, use_container_width=True)         
-            with col4:
-                fig4 = px.scatter(df, x='year', y='price', color='transmission',
-                                 title='Manufacturing Year vs Price')
-                st.plotly_chart(fig4, use_container_width=True)
-            with st.expander("View Sample Data"):
-                st.dataframe(df.head(50))
-                
-        except Exception as e:
-            st.warning("Sample data not available. Run train_model.py to generate data.")
-    
-    with tab3:
-        st.markdown('<h3 class="sub-header">About This App</h3>', unsafe_allow_html=True)
-        
-        st.markdown("""
-        ### 🎯 Purpose
-        This application predicts car prices using machine learning based on various car specifications and features.
-        
-        ### 🔧 How It Works
-        1. **Input Features**: The model considers 10 different features including brand, model, year, mileage, etc.
-        2. **Machine Learning**: Uses Gradient Boosting Regressor trained on car data
-        3. **Prediction**: Provides estimated market value based on current trends
-        
-        ###  Features Considered
-        - **Brand & Model**: Manufacturer and body type
-        - **Year**: Manufacturing year
-        - **Mileage**: Total distance traveled
-        - **Engine Size**: Engine capacity in liters
-        - **Fuel Type**: Petrol, Diesel, Hybrid, or Electric
-        - **Transmission**: Automatic, Manual, or CVT
-        - **Owner History**: Number of previous owners
-        - **Accident History**: Whether the car has been in accidents
-        - **Service History**: Maintenance record completeness
-        
-        ###  Getting Started
-        1. Run `train_model.py` to train the model
-        2. Install requirements: `pip install -r requirements.txt`
-        3. Run the app: `streamlit run app.py`
-        
-        ###  Disclaimer
-        This is a demonstration project. Actual car prices may vary based on market conditions, location, and other factors not considered in this model.
-        """)
-        
-        # Show model metrics
-        st.markdown("---")
-        st.markdown("### 📈 Model Performance")
-        
-        # Simulated metrics (these would come from actual training)
-        metrics = {
-            'R² Score': 0.89,
-            'Mean Absolute Error': '$3,200',
-            'Root Mean Squared Error': '$4,500'
-        }
-        
-        for metric, value in metrics.items():
-            col1, col2 = st.columns([1, 3])
-            with col1:
-                st.metric(label=metric, value=value)
+left_col, right_col = st.columns([2, 1])
 
-if __name__ == "__main__":
-    main()
+with st.form("prediction_form"):
+    st.markdown(
+        """
+        <div class='result-card'>
+            <h3>Tell us about the car</h3>
+            <p style='color:#4b4b6d; margin:0;'>Fill in the details below and we’ll turn the numbers into a sharp price estimate.</p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    company = st.selectbox("Company", company_options, index=0)
+    year = st.slider("Year of manufacture", min_value=1990, max_value=2035, value=2018, step=1)
+    kms_driven = st.slider("Kilometers driven", min_value=0, max_value=500000, value=25000, step=500)
+    fuel_type = st.selectbox("Fuel type", fuel_options, index=0)
+    transmission = st.selectbox("Transmission", transmission_options, index=0)
+    owner_type = st.selectbox("Owner type", owner_options, index=0)
+    body_type = st.selectbox("Body type", body_type_options, index=2)
+    mileage = st.slider("Mileage (km/l)", min_value=5.0, max_value=30.0, value=18.0, step=0.5)
+    engine = st.slider("Engine (cc)", min_value=800, max_value=5000, value=1800, step=100)
+    seats = st.slider("Number of seats", min_value=2, max_value=9, value=5, step=1)
+
+    submitted = st.form_submit_button("Predict Price")
+
+if submitted:
+    features = {
+        "company": company,
+        "year": int(year),
+        "kms_driven": int(kms_driven),
+        "fuel_type": fuel_type,
+        "transmission": transmission,
+        "owner_type": owner_type,
+        "body_type": body_type,
+        "mileage": float(mileage),
+        "engine": int(engine),
+        "seats": int(seats),
+    }
+
+    price = predict_price(features)
+    st.markdown(
+        f"""
+        <div class='result-card'>
+            <h3>Estimated car price</h3>
+            <p style='font-size:2.7rem; font-weight:700; margin:0.25rem 0; color:#f59e0b;'>₹{price:,.0f}</p>
+            <p style='color:#cbd5e1;'>Based on the selected car details, this is the model's predicted selling price.</p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )

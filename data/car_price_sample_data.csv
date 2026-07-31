@@ -1,0 +1,601 @@
+company,year,kms_driven,fuel_type,transmission,owner_type,body_type,mileage,engine,seats,price
+Honda,2010,28868,Diesel,Manual,Second Owner,SUV,19.5,2000,4,244203
+Toyota,2010,149127,Diesel,Manual,First Owner,Hatchback,12.8,2200,7,265720
+Maruti,2024,112785,CNG,Manual,Second Owner,Luxury,14.8,1400,4,338955
+BMW,2013,92165,Electric,Manual,Third Owner,Hatchback,18.5,2500,4,345353
+Renault,2013,153349,Petrol,Automatic,Third Owner,MPV,12.7,1200,4,156632
+Hyundai,2012,120858,Petrol,Automatic,Third Owner,Sedan,18.9,1600,4,142415
+Maruti,2018,123178,Diesel,Manual,Second Owner,Hatchback,15.3,2200,7,255543
+BMW,2011,72186,Petrol,Automatic,Fourth Owner and Above,Sedan,10.9,2000,7,367020
+Kia,2022,66651,Diesel,Automatic,Second Owner,MPV,20.4,2000,5,526015
+Tata,2022,25831,Diesel,Manual,Fourth Owner and Above,SUV,20.6,2500,4,201856
+Ford,2023,158208,Petrol,Automatic,Fourth Owner and Above,Luxury,23.9,2000,5,327538
+Toyota,2013,78939,CNG,Automatic,First Owner,Luxury,16.1,1800,4,361378
+Hyundai,2015,42065,Petrol,Automatic,Second Owner,Luxury,15.2,1400,7,479733
+Renault,2010,31325,CNG,Automatic,First Owner,Luxury,23.0,2500,5,195346
+Maruti,2012,35657,Electric,Manual,Second Owner,Hatchback,19.2,2000,4,172335
+Volkswagen,2023,178078,Diesel,Automatic,Fourth Owner and Above,Sedan,19.1,1800,7,243058
+Maruti,2017,156256,CNG,Manual,Second Owner,Hatchback,13.1,1200,7,152283
+Maruti,2012,75001,CNG,Manual,Second Owner,Hatchback,19.4,1400,7,106528
+Volkswagen,2025,26726,Electric,Automatic,Second Owner,Sedan,11.4,1800,5,658250
+Kia,2011,30644,Petrol,Automatic,Third Owner,Hatchback,13.5,1400,7,257320
+Tata,2015,118164,Electric,Manual,First Owner,SUV,21.3,2500,7,249838
+Renault,2010,129307,Diesel,Manual,Fourth Owner and Above,Hatchback,16.7,2500,5,117995
+Ford,2022,76776,Electric,Automatic,Fourth Owner and Above,Hatchback,15.9,2200,7,395894
+Kia,2014,153828,CNG,Manual,First Owner,Sedan,20.3,1200,7,167420
+Toyota,2025,50712,Diesel,Manual,First Owner,Luxury,11.0,1200,7,979746
+Tata,2013,111897,Diesel,Manual,First Owner,Luxury,19.2,2000,7,277853
+Hyundai,2016,36308,Diesel,Automatic,Fourth Owner and Above,SUV,19.4,1600,5,208463
+Honda,2010,134614,Petrol,Manual,Second Owner,MPV,13.7,1600,4,216559
+BMW,2019,177076,Electric,Automatic,First Owner,Sedan,21.4,1600,7,489662
+Ford,2018,75860,Petrol,Manual,Third Owner,Hatchback,18.5,2200,5,195589
+Hyundai,2025,74530,Petrol,Manual,Fourth Owner and Above,SUV,10.6,1600,4,333725
+Hyundai,2015,21724,Electric,Manual,First Owner,MPV,23.2,2200,4,292575
+BMW,2014,97591,Diesel,Manual,Third Owner,MPV,22.6,2500,4,353737
+Maruti,2017,64059,CNG,Automatic,Second Owner,Hatchback,22.1,2500,4,178113
+Toyota,2015,43732,Electric,Manual,Third Owner,SUV,21.0,1200,5,265613
+Kia,2017,61662,Electric,Automatic,Third Owner,Sedan,13.1,2200,4,387591
+Hyundai,2012,9235,CNG,Automatic,Third Owner,SUV,11.6,1600,4,210611
+Hyundai,2011,116398,Electric,Automatic,Third Owner,Hatchback,18.5,2000,4,162935
+Volkswagen,2016,138293,Petrol,Automatic,First Owner,SUV,23.0,2000,7,316591
+Maruti,2021,175903,Petrol,Automatic,Third Owner,MPV,21.9,2200,5,205023
+Tata,2020,112217,CNG,Manual,Second Owner,MPV,19.3,1800,7,206938
+Ford,2019,57098,Petrol,Automatic,Third Owner,MPV,16.0,2000,7,413789
+Kia,2024,174713,Diesel,Automatic,Second Owner,MPV,11.2,2000,7,677114
+BMW,2012,40627,CNG,Manual,Second Owner,Sedan,10.3,1400,5,346415
+Honda,2024,106766,Diesel,Automatic,Fourth Owner and Above,MPV,13.4,2200,7,374234
+Honda,2023,148120,Diesel,Automatic,First Owner,Sedan,13.5,2500,4,486789
+Kia,2020,126433,Electric,Automatic,Second Owner,MPV,16.3,2500,4,558847
+Hyundai,2025,76901,CNG,Automatic,First Owner,Sedan,13.3,1600,5,452157
+Honda,2014,58086,Diesel,Automatic,Second Owner,Sedan,10.9,1800,5,356897
+Tata,2011,152913,Electric,Automatic,First Owner,Sedan,15.3,1200,5,193299
+Tata,2023,73548,Diesel,Automatic,Second Owner,Luxury,16.1,1200,5,422671
+Tata,2015,157161,Diesel,Manual,Fourth Owner and Above,MPV,17.9,1200,4,113130
+Ford,2024,87813,Petrol,Automatic,Fourth Owner and Above,Sedan,13.0,1600,5,367207
+Tata,2018,7081,CNG,Manual,Fourth Owner and Above,MPV,20.5,1200,5,105060
+Honda,2011,164879,Diesel,Manual,First Owner,Hatchback,12.1,1400,5,212472
+Volkswagen,2016,160831,CNG,Automatic,Second Owner,MPV,18.5,2200,7,196032
+Ford,2019,105980,Petrol,Automatic,Fourth Owner and Above,Hatchback,23.2,1400,4,149647
+Maruti,2013,141655,Petrol,Manual,Third Owner,SUV,16.0,1600,4,146642
+BMW,2010,96945,Electric,Manual,Fourth Owner and Above,MPV,18.9,2500,5,329016
+Tata,2015,116183,CNG,Automatic,Fourth Owner and Above,Luxury,21.6,2000,5,127464
+Maruti,2012,151382,Electric,Manual,Fourth Owner and Above,SUV,18.5,1800,5,119327
+BMW,2015,91217,Diesel,Automatic,Third Owner,MPV,13.9,2000,7,638988
+Renault,2010,108542,Diesel,Manual,Second Owner,Luxury,16.8,2500,4,239361
+Kia,2024,108011,Petrol,Automatic,Second Owner,Hatchback,19.7,1600,7,422113
+Kia,2021,73019,CNG,Automatic,Fourth Owner and Above,MPV,14.3,1400,4,258237
+BMW,2013,128929,Diesel,Manual,Second Owner,Luxury,13.9,2000,7,652946
+Honda,2016,81237,Diesel,Automatic,Second Owner,SUV,10.2,2000,4,384183
+Toyota,2019,152487,Electric,Manual,First Owner,Sedan,14.0,1800,5,350877
+Toyota,2018,130908,Petrol,Manual,Fourth Owner and Above,MPV,11.0,2200,7,233355
+Ford,2019,160942,Diesel,Manual,Fourth Owner and Above,Hatchback,18.3,2000,4,171750
+Tata,2024,151062,CNG,Automatic,Third Owner,MPV,18.7,2000,7,197346
+Maruti,2016,47564,Petrol,Manual,Second Owner,SUV,17.7,1400,4,209436
+Volkswagen,2025,76112,Petrol,Manual,Third Owner,SUV,19.8,1800,4,328290
+Hyundai,2016,71633,Petrol,Manual,Second Owner,MPV,21.6,1200,4,161802
+Hyundai,2019,107515,Petrol,Automatic,Third Owner,MPV,23.2,2000,7,241957
+Honda,2011,25940,CNG,Automatic,First Owner,MPV,13.2,2200,7,347697
+Toyota,2018,138043,Petrol,Manual,Fourth Owner and Above,Luxury,19.1,1600,4,237433
+Tata,2025,89374,Electric,Automatic,Fourth Owner and Above,Hatchback,14.5,1200,4,229695
+Kia,2019,84448,Petrol,Automatic,First Owner,MPV,13.5,1200,5,519277
+Toyota,2024,165219,Petrol,Manual,Third Owner,MPV,20.6,2200,5,297248
+Maruti,2018,129064,Diesel,Automatic,Fourth Owner and Above,Luxury,11.7,2200,7,385565
+Ford,2019,60903,Petrol,Automatic,First Owner,Luxury,23.9,1200,5,454962
+Ford,2025,125789,CNG,Automatic,Fourth Owner and Above,SUV,13.4,2000,4,285641
+Volkswagen,2014,135100,CNG,Automatic,Third Owner,Hatchback,13.7,1200,5,142383
+Volkswagen,2025,89147,Electric,Automatic,Third Owner,Sedan,17.7,2000,5,426789
+BMW,2016,13441,Electric,Manual,Fourth Owner and Above,Sedan,14.5,1800,7,534711
+Tata,2022,133672,Electric,Manual,Second Owner,Sedan,23.5,1600,4,221336
+Kia,2013,109473,Electric,Manual,Second Owner,Luxury,22.2,1400,4,287040
+Hyundai,2020,178778,Electric,Manual,Third Owner,Luxury,22.0,1800,5,268779
+Kia,2011,61634,Petrol,Manual,Third Owner,Luxury,20.5,1800,4,256542
+Honda,2024,87032,CNG,Manual,First Owner,Sedan,21.1,1600,5,255530
+Ford,2017,47893,Electric,Manual,Second Owner,Luxury,11.1,2500,5,656602
+Maruti,2025,169222,Diesel,Manual,Fourth Owner and Above,Luxury,13.6,1600,7,290981
+Kia,2019,92587,Diesel,Manual,Fourth Owner and Above,Luxury,23.8,1600,7,324432
+Hyundai,2024,29958,Diesel,Automatic,Fourth Owner and Above,SUV,13.3,2000,5,442334
+Hyundai,2010,160965,CNG,Manual,First Owner,MPV,20.4,2500,5,159992
+Maruti,2021,166691,Diesel,Automatic,Second Owner,Sedan,11.4,2200,7,324674
+Kia,2011,79361,CNG,Manual,First Owner,Luxury,14.6,1800,4,263777
+Renault,2021,128313,CNG,Manual,Third Owner,Luxury,23.5,1600,7,188612
+Honda,2024,148096,Diesel,Manual,Fourth Owner and Above,Hatchback,15.1,2500,5,214223
+Renault,2013,169391,CNG,Automatic,Fourth Owner and Above,MPV,23.2,1200,7,71982
+Toyota,2020,81217,Diesel,Manual,Fourth Owner and Above,Luxury,19.1,1200,4,216625
+Toyota,2019,142914,Petrol,Manual,Second Owner,MPV,11.9,1800,5,341467
+Renault,2023,130279,Diesel,Automatic,First Owner,Luxury,18.6,1600,4,435666
+Maruti,2024,98294,Diesel,Automatic,First Owner,MPV,17.6,2200,5,416779
+Hyundai,2016,170218,Electric,Manual,Second Owner,Hatchback,19.0,1200,4,173896
+Maruti,2014,155716,Diesel,Manual,Second Owner,Luxury,13.0,2500,4,273232
+Ford,2010,47743,Diesel,Manual,Third Owner,SUV,11.5,2500,4,247351
+BMW,2017,71564,CNG,Manual,Second Owner,Luxury,10.7,2200,5,609889
+Honda,2025,134078,CNG,Manual,Fourth Owner and Above,MPV,13.1,2000,4,244894
+Renault,2019,107281,Petrol,Manual,Fourth Owner and Above,MPV,16.0,1200,5,155971
+Kia,2012,35080,CNG,Manual,First Owner,Hatchback,13.9,2200,7,277507
+BMW,2022,27999,CNG,Automatic,Fourth Owner and Above,Luxury,21.1,1200,7,494327
+Renault,2016,90848,Electric,Manual,Fourth Owner and Above,MPV,21.6,1800,5,155986
+BMW,2023,126326,CNG,Automatic,Second Owner,SUV,10.9,2500,4,593612
+Honda,2021,109691,Petrol,Automatic,First Owner,Sedan,15.0,2200,5,484785
+Toyota,2019,153497,CNG,Automatic,First Owner,Luxury,17.1,1400,7,371443
+Honda,2021,152496,CNG,Manual,Third Owner,Luxury,13.2,1800,7,350358
+Volkswagen,2010,73636,CNG,Manual,Second Owner,Luxury,19.8,1600,5,173586
+Ford,2014,167982,Electric,Manual,Second Owner,Luxury,23.6,1200,7,267152
+Tata,2023,83693,CNG,Manual,Third Owner,MPV,20.1,2500,7,223245
+Toyota,2014,118159,Petrol,Manual,Third Owner,Sedan,19.3,1800,7,184886
+Hyundai,2016,31069,Petrol,Automatic,Fourth Owner and Above,Luxury,14.0,2200,7,367158
+Hyundai,2011,55588,Electric,Manual,First Owner,Sedan,14.2,1400,4,276098
+Hyundai,2020,48057,Petrol,Automatic,Fourth Owner and Above,Hatchback,11.8,2000,7,259166
+Renault,2021,6912,Electric,Manual,Fourth Owner and Above,Hatchback,16.4,1200,5,192579
+Volkswagen,2022,7467,CNG,Manual,Fourth Owner and Above,MPV,23.5,1400,7,175109
+BMW,2012,156369,Petrol,Manual,Fourth Owner and Above,MPV,15.6,1200,5,245287
+BMW,2017,141094,Diesel,Manual,First Owner,SUV,17.1,2500,5,560442
+Ford,2017,47481,Diesel,Automatic,Second Owner,Hatchback,18.4,2500,7,331333
+Kia,2024,41572,Electric,Automatic,Third Owner,Luxury,16.2,1800,5,790976
+Hyundai,2011,120466,Petrol,Automatic,Fourth Owner and Above,SUV,10.5,1600,5,163312
+Honda,2022,86286,Petrol,Automatic,Second Owner,MPV,18.5,2000,4,434056
+Kia,2013,66944,Petrol,Manual,First Owner,SUV,19.9,1800,7,342117
+Ford,2021,90700,CNG,Automatic,Fourth Owner and Above,SUV,19.5,1200,7,227876
+Honda,2020,174114,Electric,Automatic,Third Owner,Hatchback,23.5,2000,4,183531
+Volkswagen,2014,157986,CNG,Automatic,Second Owner,SUV,19.9,1200,5,160330
+BMW,2014,6779,Petrol,Automatic,Third Owner,Luxury,15.1,1400,4,523418
+Kia,2016,79540,Diesel,Manual,First Owner,Sedan,21.8,1200,7,320860
+Renault,2011,44532,Diesel,Automatic,Second Owner,SUV,12.5,2200,7,359828
+Ford,2024,118444,Electric,Automatic,Second Owner,Hatchback,18.5,2500,7,579436
+Maruti,2017,179814,Electric,Manual,Third Owner,SUV,23.3,1800,5,174640
+Tata,2023,15678,Diesel,Manual,Third Owner,Sedan,19.0,2500,5,291138
+Honda,2013,119786,Petrol,Manual,Third Owner,SUV,22.7,1400,5,128133
+Maruti,2024,105928,Petrol,Automatic,First Owner,SUV,17.0,1400,5,482077
+BMW,2017,40285,CNG,Manual,Third Owner,Hatchback,11.9,1600,5,324185
+Ford,2025,69088,Petrol,Manual,First Owner,MPV,13.0,1400,7,703506
+Volkswagen,2023,33941,CNG,Manual,Third Owner,Hatchback,10.7,1800,7,310727
+Kia,2012,39637,Electric,Manual,Second Owner,Hatchback,14.1,1200,7,294693
+Volkswagen,2023,139903,Petrol,Automatic,First Owner,Sedan,17.6,2500,7,478835
+Tata,2025,6257,Electric,Automatic,Third Owner,Hatchback,15.0,1200,5,323916
+Honda,2020,170505,Petrol,Automatic,Third Owner,Sedan,12.5,2500,7,331994
+Kia,2015,78924,Petrol,Automatic,First Owner,Sedan,12.8,2500,4,477425
+BMW,2019,11599,Electric,Automatic,Third Owner,Luxury,20.5,1400,5,689041
+Toyota,2020,106863,Petrol,Automatic,Fourth Owner and Above,SUV,20.4,1800,5,278474
+Kia,2025,22690,CNG,Manual,Fourth Owner and Above,SUV,16.0,2500,4,342224
+BMW,2013,118894,CNG,Automatic,Third Owner,Hatchback,18.4,1800,4,220981
+BMW,2024,169633,CNG,Automatic,Third Owner,Hatchback,23.7,1200,4,244775
+Tata,2021,161271,Diesel,Manual,Second Owner,Luxury,19.5,1800,4,233762
+Maruti,2021,119944,Electric,Manual,Second Owner,SUV,23.3,1600,5,276716
+Volkswagen,2014,172278,CNG,Automatic,Third Owner,Luxury,13.9,1200,4,190995
+Kia,2022,118987,Petrol,Automatic,Third Owner,Luxury,13.0,2000,5,585165
+Kia,2016,47260,Diesel,Manual,Fourth Owner and Above,Hatchback,22.6,1800,4,173386
+BMW,2021,169169,CNG,Automatic,Second Owner,Hatchback,12.4,1600,7,395156
+Maruti,2014,147233,Electric,Manual,Third Owner,Sedan,18.0,1800,7,159111
+Honda,2012,109330,Electric,Automatic,Fourth Owner and Above,SUV,21.5,1200,4,187211
+Honda,2024,35825,CNG,Manual,Second Owner,MPV,16.1,2500,4,401931
+Renault,2014,61105,Diesel,Manual,Third Owner,SUV,14.8,2000,5,229611
+Hyundai,2016,163068,CNG,Manual,Third Owner,Luxury,17.5,2000,7,175598
+Volkswagen,2014,23292,CNG,Manual,First Owner,Sedan,10.6,2200,7,281234
+Maruti,2023,170272,Petrol,Automatic,Third Owner,Luxury,23.4,1800,4,269425
+Tata,2019,117239,Petrol,Manual,Second Owner,MPV,15.8,1800,4,206457
+Ford,2020,99134,CNG,Automatic,Second Owner,SUV,17.2,1200,5,254853
+Honda,2018,15265,Diesel,Manual,First Owner,MPV,14.1,1800,7,478570
+Ford,2020,132617,CNG,Manual,Second Owner,Luxury,23.9,1800,5,264393
+Kia,2010,58398,Electric,Automatic,Second Owner,Hatchback,18.2,1200,4,223684
+Volkswagen,2025,37110,Petrol,Manual,Fourth Owner and Above,SUV,22.4,2200,5,311311
+BMW,2011,147024,Petrol,Manual,Third Owner,MPV,14.0,1800,7,329731
+Renault,2018,105259,Petrol,Manual,First Owner,Luxury,15.2,1600,7,403609
+Ford,2016,12201,Electric,Manual,First Owner,Luxury,11.9,1600,5,627728
+Ford,2014,163611,CNG,Manual,Fourth Owner and Above,SUV,20.4,1600,7,115160
+Renault,2025,98562,CNG,Automatic,First Owner,Luxury,14.6,1200,5,413923
+Toyota,2025,46698,Diesel,Manual,Fourth Owner and Above,SUV,17.3,2200,7,479915
+Tata,2014,6964,Petrol,Manual,Second Owner,Sedan,16.2,1800,4,189010
+Maruti,2023,137969,Electric,Manual,Second Owner,Luxury,12.9,1600,7,524560
+Tata,2020,179174,Electric,Automatic,Third Owner,Sedan,20.8,2200,7,239499
+Hyundai,2025,60947,Diesel,Automatic,Third Owner,Sedan,23.2,1600,5,323929
+Kia,2020,33948,CNG,Automatic,Third Owner,MPV,18.0,2000,5,346737
+Tata,2021,22717,CNG,Manual,Third Owner,Sedan,14.8,1800,7,193808
+Kia,2016,30633,CNG,Automatic,Second Owner,Sedan,18.6,2000,4,235581
+Renault,2017,88584,Petrol,Manual,Fourth Owner and Above,Sedan,20.0,1200,7,134379
+Toyota,2015,77299,Electric,Automatic,Second Owner,MPV,14.5,2200,4,458913
+Honda,2017,48081,Petrol,Manual,Fourth Owner and Above,Luxury,23.1,1200,5,210954
+Ford,2019,89829,Petrol,Automatic,First Owner,Hatchback,14.0,2200,7,451781
+Ford,2024,44596,Diesel,Manual,Third Owner,SUV,20.2,2200,5,437474
+Toyota,2020,114119,Diesel,Manual,Fourth Owner and Above,SUV,17.2,1200,5,233762
+Ford,2014,70363,CNG,Manual,First Owner,MPV,15.4,1800,5,284304
+Hyundai,2010,177056,CNG,Manual,First Owner,SUV,11.7,1600,4,153645
+Renault,2019,59443,CNG,Automatic,Second Owner,Hatchback,23.4,1800,4,133760
+Volkswagen,2021,158189,Electric,Manual,Second Owner,MPV,22.2,1200,7,273460
+BMW,2012,152130,Petrol,Manual,Second Owner,Luxury,17.5,1400,5,434385
+Kia,2013,16584,Electric,Manual,Fourth Owner and Above,Sedan,16.3,2000,5,246182
+Toyota,2024,2790,Petrol,Automatic,Third Owner,SUV,20.4,2000,4,359248
+BMW,2012,10319,Petrol,Manual,Fourth Owner and Above,Luxury,14.0,1400,4,410866
+Tata,2021,23037,Electric,Automatic,Fourth Owner and Above,MPV,19.6,2200,7,279526
+BMW,2013,2910,Electric,Manual,Second Owner,Sedan,20.6,1600,5,453536
+Renault,2023,122750,Electric,Manual,Second Owner,Luxury,14.8,1600,4,450053
+Honda,2011,19639,Petrol,Manual,Second Owner,MPV,11.4,1200,5,271625
+Toyota,2017,143494,Electric,Automatic,Second Owner,Hatchback,13.0,2500,4,303093
+Hyundai,2017,81105,CNG,Automatic,Second Owner,Luxury,22.3,2200,7,267753
+Hyundai,2018,14290,Diesel,Automatic,Fourth Owner and Above,Hatchback,23.6,2200,7,198922
+Renault,2020,100686,Electric,Manual,Third Owner,MPV,12.6,2000,5,257007
+Maruti,2019,111185,Electric,Manual,Fourth Owner and Above,Sedan,17.8,1400,5,155674
+Maruti,2020,142413,Electric,Automatic,First Owner,Hatchback,20.1,1400,4,227136
+Volkswagen,2011,56759,Diesel,Manual,Fourth Owner and Above,Hatchback,22.2,1600,5,128447
+Toyota,2016,160440,Petrol,Automatic,Second Owner,Sedan,19.9,1800,4,215764
+Hyundai,2022,96278,CNG,Automatic,Third Owner,MPV,17.2,1800,5,209760
+Kia,2020,13984,CNG,Automatic,Fourth Owner and Above,Sedan,17.9,1400,7,218290
+Hyundai,2023,62298,Diesel,Manual,Third Owner,SUV,15.3,2500,4,375085
+BMW,2018,94320,Electric,Automatic,Second Owner,MPV,12.4,2200,7,908485
+Renault,2011,3673,Petrol,Manual,First Owner,Luxury,15.8,2500,7,333874
+Ford,2010,163961,Electric,Automatic,First Owner,Sedan,18.9,2000,5,280269
+Toyota,2010,140783,Electric,Manual,First Owner,Luxury,20.1,2000,5,267368
+Tata,2015,52313,Petrol,Manual,Second Owner,Hatchback,18.7,1600,5,147497
+Tata,2012,61207,Electric,Automatic,Second Owner,SUV,14.2,2500,4,328197
+Toyota,2012,16710,Electric,Automatic,Fourth Owner and Above,MPV,18.9,2200,4,214121
+Tata,2020,57421,Petrol,Manual,Second Owner,Luxury,22.6,2200,7,325313
+Toyota,2012,6104,Petrol,Manual,Third Owner,SUV,23.5,2000,4,199018
+Tata,2012,179480,Diesel,Manual,Fourth Owner and Above,SUV,22.6,1600,5,100157
+Ford,2012,116580,CNG,Manual,First Owner,Luxury,13.3,1200,5,265744
+Volkswagen,2022,130608,Petrol,Automatic,Fourth Owner and Above,SUV,13.2,2000,5,299535
+Volkswagen,2022,23505,CNG,Manual,First Owner,Hatchback,13.8,1800,7,369854
+Ford,2022,3361,CNG,Manual,First Owner,SUV,23.2,1800,5,347268
+Honda,2014,148010,Diesel,Automatic,Fourth Owner and Above,Hatchback,17.8,1800,4,120759
+BMW,2012,78506,CNG,Automatic,First Owner,Luxury,15.8,2500,4,593822
+Renault,2017,38396,Diesel,Automatic,Second Owner,Luxury,13.8,1600,5,350355
+Ford,2023,22164,Electric,Automatic,Fourth Owner and Above,SUV,15.1,1400,7,526106
+Volkswagen,2016,3774,Petrol,Manual,Third Owner,MPV,23.3,1600,7,206107
+BMW,2024,86060,Electric,Manual,Third Owner,SUV,18.4,2200,4,663633
+Ford,2022,87429,CNG,Automatic,Second Owner,SUV,15.3,2500,5,394810
+Volkswagen,2016,56958,Diesel,Manual,Fourth Owner and Above,Luxury,16.1,1600,7,249104
+Tata,2025,174664,CNG,Manual,Third Owner,Sedan,12.2,1800,5,162164
+Volkswagen,2025,96248,Electric,Automatic,First Owner,Luxury,19.8,2500,7,936432
+Honda,2013,149644,CNG,Manual,First Owner,Sedan,23.8,2200,7,149857
+BMW,2023,60196,Petrol,Manual,Third Owner,Hatchback,17.1,2000,7,533483
+Volkswagen,2017,156295,CNG,Automatic,Fourth Owner and Above,MPV,19.7,1400,5,145575
+Kia,2013,39139,Electric,Manual,First Owner,SUV,14.9,1600,5,475907
+Renault,2025,120606,Electric,Manual,Fourth Owner and Above,SUV,14.5,1600,4,287699
+Honda,2010,137264,Petrol,Manual,Second Owner,SUV,12.4,1400,5,217984
+Kia,2017,105699,Diesel,Manual,Fourth Owner and Above,MPV,10.4,2000,4,268696
+Tata,2022,18400,Diesel,Manual,Third Owner,Hatchback,18.1,2500,7,251178
+BMW,2016,140337,Petrol,Automatic,Fourth Owner and Above,MPV,23.5,1600,7,270437
+Tata,2013,178577,CNG,Automatic,Second Owner,SUV,19.9,1600,7,146347
+Ford,2020,49984,Diesel,Automatic,First Owner,Hatchback,15.2,1400,7,447590
+Volkswagen,2014,129577,Electric,Automatic,Second Owner,Luxury,18.9,2200,7,488478
+Ford,2015,84465,CNG,Manual,Second Owner,MPV,21.8,2000,4,192945
+Toyota,2025,109252,Diesel,Automatic,Fourth Owner and Above,Sedan,19.6,1800,7,382909
+Kia,2015,10570,Petrol,Manual,Third Owner,Hatchback,13.8,2000,5,234357
+Kia,2025,144372,Petrol,Manual,Third Owner,Luxury,21.5,1600,7,471030
+Toyota,2024,173356,Diesel,Automatic,First Owner,Luxury,20.5,1600,4,491688
+BMW,2012,156120,Petrol,Manual,Second Owner,MPV,19.6,2500,7,390105
+Tata,2015,17560,Diesel,Manual,Second Owner,Luxury,18.0,2000,5,321077
+Ford,2020,37543,CNG,Automatic,First Owner,SUV,23.5,2500,5,396434
+Hyundai,2014,66894,Diesel,Manual,Third Owner,Sedan,20.7,2200,5,180437
+Volkswagen,2018,168101,Electric,Automatic,First Owner,MPV,21.1,2500,4,325713
+Hyundai,2021,26416,Electric,Automatic,First Owner,MPV,20.2,1800,7,577277
+BMW,2012,57535,Electric,Manual,Fourth Owner and Above,Luxury,16.9,1600,5,398447
+Volkswagen,2014,14043,Electric,Automatic,First Owner,Luxury,11.4,2500,5,598659
+Ford,2024,36580,Petrol,Automatic,Second Owner,MPV,22.4,1600,4,449871
+Hyundai,2012,176196,CNG,Manual,Third Owner,SUV,22.7,1400,4,82259
+Hyundai,2017,57947,Petrol,Manual,First Owner,MPV,16.7,1400,7,293586
+Kia,2010,36648,CNG,Manual,Fourth Owner and Above,Hatchback,16.7,1400,5,98538
+Honda,2013,102328,CNG,Automatic,Second Owner,SUV,20.8,2500,4,208191
+Ford,2012,94061,Petrol,Manual,Fourth Owner and Above,Luxury,20.1,2200,7,201624
+Tata,2024,34284,Petrol,Manual,Second Owner,Sedan,18.3,1800,5,342636
+BMW,2014,147069,CNG,Manual,Second Owner,Sedan,18.4,2200,7,271757
+Toyota,2019,171389,Diesel,Automatic,Third Owner,Sedan,10.8,2500,4,314407
+Honda,2017,84961,Petrol,Manual,Third Owner,MPV,11.8,2500,7,328598
+Renault,2015,5615,Petrol,Manual,First Owner,MPV,13.7,1200,4,275704
+Tata,2019,23607,Electric,Automatic,Fourth Owner and Above,Luxury,19.0,2000,7,321095
+Honda,2019,104427,Diesel,Manual,Third Owner,Hatchback,18.2,2500,7,273984
+Honda,2019,24600,Diesel,Manual,Second Owner,MPV,22.9,1200,5,276821
+Toyota,2019,4975,Petrol,Manual,Second Owner,Sedan,12.3,1600,7,412736
+Hyundai,2015,9695,Diesel,Automatic,First Owner,SUV,14.7,1800,5,435389
+Hyundai,2012,132969,Electric,Automatic,First Owner,MPV,22.0,1400,5,211360
+Honda,2013,66107,Petrol,Manual,First Owner,Sedan,10.6,1600,5,334092
+Ford,2011,67080,Electric,Manual,Third Owner,Luxury,15.8,2200,5,315551
+Honda,2021,137207,Petrol,Manual,Second Owner,Hatchback,23.7,1800,4,203229
+Hyundai,2019,98709,Petrol,Automatic,First Owner,SUV,12.8,2000,5,474383
+Maruti,2024,41470,Electric,Manual,Second Owner,SUV,10.1,1800,4,475804
+BMW,2010,29249,Petrol,Automatic,Third Owner,SUV,12.9,1400,5,428210
+Toyota,2014,138251,Petrol,Manual,Second Owner,SUV,15.8,1600,5,275997
+Honda,2013,157161,Diesel,Automatic,First Owner,Luxury,17.9,1800,7,462030
+Maruti,2019,85376,CNG,Automatic,Third Owner,SUV,16.3,1400,4,210058
+Ford,2013,124173,Petrol,Manual,Fourth Owner and Above,Sedan,14.4,1200,7,154051
+Maruti,2024,25703,Electric,Automatic,First Owner,SUV,12.2,2200,5,840836
+Volkswagen,2011,67069,CNG,Manual,First Owner,Sedan,23.6,1800,7,132724
+Hyundai,2018,147739,Petrol,Automatic,Fourth Owner and Above,Sedan,20.5,1400,4,134747
+Ford,2013,53939,Petrol,Manual,Second Owner,Hatchback,21.5,1600,7,209077
+Honda,2018,171341,Petrol,Manual,Second Owner,Hatchback,16.2,1400,4,200404
+BMW,2013,152440,Electric,Manual,Second Owner,Hatchback,16.1,2200,5,369813
+Tata,2023,74084,CNG,Manual,Second Owner,Sedan,13.9,1400,4,212713
+Volkswagen,2017,17985,Electric,Automatic,Fourth Owner and Above,SUV,11.2,1800,4,335436
+Renault,2017,127746,Petrol,Automatic,Third Owner,Luxury,17.6,1800,5,270385
+Renault,2020,85591,CNG,Manual,First Owner,MPV,18.4,1200,5,159433
+Kia,2021,66974,Diesel,Manual,First Owner,Luxury,19.2,1600,7,690772
+Toyota,2017,48163,Electric,Automatic,Second Owner,Luxury,13.3,1600,7,705667
+Volkswagen,2010,144114,Diesel,Manual,Fourth Owner and Above,SUV,14.3,1800,4,127141
+Maruti,2017,162991,Electric,Manual,Third Owner,Hatchback,12.8,1400,5,185790
+BMW,2011,139965,Diesel,Manual,First Owner,Hatchback,22.0,1200,5,268111
+Tata,2013,43288,CNG,Automatic,Second Owner,SUV,20.3,1800,7,220012
+BMW,2015,101191,CNG,Manual,Second Owner,Luxury,14.3,2200,5,417813
+Toyota,2022,162269,Petrol,Manual,Third Owner,Luxury,13.1,2000,4,413636
+Ford,2020,46010,Diesel,Automatic,Third Owner,Hatchback,18.9,1200,7,313315
+BMW,2024,19771,CNG,Manual,Second Owner,Hatchback,14.9,2500,4,571064
+Toyota,2022,131258,Electric,Manual,Fourth Owner and Above,MPV,22.3,1600,7,242640
+Kia,2017,79308,Electric,Manual,First Owner,Sedan,10.3,1600,4,379668
+Ford,2022,157721,Petrol,Manual,Third Owner,Sedan,23.8,1800,7,181360
+Ford,2023,55883,Petrol,Manual,Third Owner,Sedan,23.6,1800,7,285704
+Renault,2018,15011,CNG,Manual,First Owner,SUV,15.5,2000,5,224091
+BMW,2010,54343,Petrol,Automatic,Fourth Owner and Above,MPV,11.4,1400,4,336769
+Honda,2025,130213,CNG,Automatic,Fourth Owner and Above,Hatchback,22.5,1600,4,157829
+Tata,2015,118857,Electric,Automatic,Second Owner,SUV,10.6,1800,5,304576
+Hyundai,2011,143937,Petrol,Manual,Third Owner,Sedan,15.8,2500,7,161733
+Toyota,2022,126849,Electric,Automatic,Second Owner,Luxury,14.2,1800,7,618626
+Volkswagen,2014,57545,Electric,Manual,Second Owner,Hatchback,21.3,1400,4,179833
+Tata,2016,24813,CNG,Automatic,First Owner,Sedan,15.4,1800,7,243280
+Hyundai,2024,41227,Electric,Manual,Fourth Owner and Above,Hatchback,12.1,2000,7,396162
+Honda,2013,109712,Petrol,Automatic,Third Owner,Luxury,13.7,2200,5,337106
+Kia,2011,164069,CNG,Automatic,Second Owner,Sedan,18.5,2200,5,152748
+BMW,2017,7303,Electric,Automatic,Third Owner,Hatchback,14.7,2500,5,577130
+Kia,2013,86113,Diesel,Automatic,Fourth Owner and Above,Sedan,13.8,1800,7,282895
+Maruti,2024,16734,Electric,Automatic,Third Owner,Sedan,17.2,1400,4,331880
+Renault,2022,54619,Petrol,Manual,Second Owner,Sedan,21.7,1400,4,191765
+BMW,2016,168568,CNG,Automatic,Fourth Owner and Above,SUV,22.9,2200,4,186023
+Kia,2024,44864,Electric,Automatic,Third Owner,Sedan,21.7,1600,7,535946
+Honda,2019,152014,Electric,Manual,Second Owner,Hatchback,20.9,1400,4,208016
+Maruti,2018,36685,Petrol,Manual,Fourth Owner and Above,MPV,19.1,2000,4,154928
+Volkswagen,2019,122323,Electric,Automatic,Third Owner,SUV,13.5,1800,5,389616
+Volkswagen,2022,149182,Petrol,Manual,Third Owner,Luxury,19.1,2000,5,284903
+Honda,2025,74583,CNG,Automatic,Third Owner,Hatchback,13.7,2200,7,330721
+Ford,2017,8672,Electric,Automatic,Second Owner,Hatchback,19.2,1600,5,391117
+Tata,2022,142151,Diesel,Automatic,Second Owner,Hatchback,18.9,1800,7,254879
+Hyundai,2015,125412,Diesel,Automatic,First Owner,Luxury,11.8,1600,7,547749
+Ford,2020,82500,Diesel,Automatic,Second Owner,Hatchback,15.9,1600,5,320608
+Hyundai,2024,125789,Electric,Manual,First Owner,Hatchback,22.5,2000,4,335108
+Tata,2019,54506,Petrol,Manual,Second Owner,MPV,14.8,2000,5,246219
+Ford,2012,168330,CNG,Manual,Third Owner,MPV,10.8,1800,5,143291
+Ford,2015,168064,Petrol,Manual,Fourth Owner and Above,MPV,16.0,1800,5,157684
+Toyota,2016,6696,Petrol,Automatic,Second Owner,SUV,19.5,2200,7,389006
+BMW,2019,45783,Petrol,Automatic,Third Owner,Sedan,10.9,1200,5,602818
+Kia,2020,96175,Diesel,Automatic,Fourth Owner and Above,MPV,20.5,1400,5,222538
+Maruti,2014,98099,Petrol,Manual,First Owner,Sedan,20.0,2500,4,189010
+Hyundai,2011,14644,Petrol,Manual,First Owner,Luxury,19.7,1800,5,292416
+Renault,2018,80935,Diesel,Manual,First Owner,MPV,15.9,1200,7,289186
+Volkswagen,2014,31887,Petrol,Manual,Third Owner,MPV,21.0,1800,4,185138
+Hyundai,2016,12329,Electric,Automatic,Second Owner,SUV,17.7,1400,7,476695
+BMW,2017,152510,Petrol,Manual,First Owner,Hatchback,19.4,1400,4,332297
+Honda,2013,71238,Diesel,Automatic,Third Owner,SUV,16.5,1200,4,259138
+Hyundai,2021,14029,Electric,Manual,First Owner,SUV,10.1,1400,7,668346
+BMW,2021,91842,CNG,Manual,Third Owner,MPV,12.6,1800,5,476014
+Hyundai,2022,36737,Electric,Manual,First Owner,MPV,19.7,1200,4,327001
+Volkswagen,2025,96004,Electric,Manual,Fourth Owner and Above,Luxury,18.6,2500,7,565664
+Ford,2025,14051,Petrol,Automatic,Fourth Owner and Above,MPV,10.9,2200,5,444992
+Renault,2017,128334,Petrol,Automatic,Second Owner,SUV,14.8,2200,7,291242
+Renault,2011,45359,Diesel,Automatic,Fourth Owner and Above,Hatchback,11.0,1800,5,144059
+Hyundai,2011,63603,Diesel,Automatic,Fourth Owner and Above,Luxury,11.1,1800,7,311862
+Kia,2024,28907,Petrol,Automatic,First Owner,SUV,15.6,1200,7,751312
+Honda,2019,97248,Diesel,Automatic,Third Owner,Luxury,21.6,2500,4,394424
+BMW,2025,174729,Electric,Manual,First Owner,SUV,13.1,1600,5,1003389
+Hyundai,2021,38817,Petrol,Manual,Fourth Owner and Above,Hatchback,21.5,2200,7,191434
+Hyundai,2016,121811,Petrol,Automatic,Second Owner,Sedan,21.5,1400,7,204447
+Tata,2011,174610,Petrol,Automatic,Fourth Owner and Above,Luxury,18.3,2000,4,160010
+Toyota,2011,153664,Electric,Automatic,Second Owner,Luxury,12.4,2500,4,367734
+Volkswagen,2020,73721,Electric,Automatic,Second Owner,Luxury,15.6,1600,5,552098
+Ford,2014,54661,CNG,Automatic,Second Owner,MPV,12.9,2200,5,318136
+Ford,2015,149398,CNG,Manual,Third Owner,Luxury,16.7,2000,7,244809
+Renault,2019,101842,Petrol,Manual,First Owner,MPV,12.0,2200,4,267284
+Ford,2019,55477,Diesel,Manual,Third Owner,SUV,20.6,1200,5,282426
+Honda,2017,176193,Electric,Manual,Third Owner,Luxury,10.7,1800,5,340795
+BMW,2011,61126,CNG,Manual,Fourth Owner and Above,Hatchback,22.8,2200,7,176867
+Volkswagen,2016,21521,CNG,Automatic,Second Owner,Sedan,12.6,1400,7,283760
+Tata,2011,44186,CNG,Automatic,Second Owner,MPV,18.2,1600,4,140456
+Ford,2011,130594,CNG,Manual,Third Owner,Sedan,21.1,2000,5,97450
+BMW,2017,144365,Petrol,Manual,Fourth Owner and Above,Sedan,17.5,1200,5,212676
+Maruti,2020,164078,CNG,Automatic,Second Owner,SUV,17.4,2000,7,207015
+BMW,2024,101974,Diesel,Manual,Third Owner,Sedan,22.8,1200,5,359293
+Hyundai,2010,13495,CNG,Automatic,Fourth Owner and Above,Luxury,14.2,2200,4,186807
+Honda,2013,177724,Petrol,Manual,Second Owner,Sedan,18.8,1400,7,169091
+Honda,2016,8226,Electric,Manual,Second Owner,Luxury,16.4,1600,4,372768
+Toyota,2015,108858,Petrol,Manual,Third Owner,SUV,15.4,2200,5,242172
+Toyota,2022,21028,Petrol,Manual,First Owner,Hatchback,15.0,2000,4,366844
+Hyundai,2012,175204,Electric,Automatic,Fourth Owner and Above,SUV,10.4,1400,7,205644
+Tata,2019,147103,CNG,Automatic,First Owner,Sedan,22.2,1400,4,122822
+Volkswagen,2022,92138,Petrol,Automatic,Second Owner,Luxury,13.0,2200,7,587881
+Ford,2017,49541,CNG,Manual,First Owner,Luxury,19.4,2000,4,351364
+Renault,2024,67716,Petrol,Automatic,First Owner,Luxury,11.4,2200,7,740781
+BMW,2021,164402,Diesel,Manual,Third Owner,Sedan,11.0,1400,5,434398
+BMW,2019,114278,Diesel,Automatic,Third Owner,Luxury,12.4,1600,4,736606
+Tata,2018,123332,Diesel,Automatic,Fourth Owner and Above,SUV,16.2,2500,5,221945
+Honda,2015,143195,Petrol,Automatic,Second Owner,Luxury,12.8,2200,7,390231
+Honda,2010,11609,Petrol,Automatic,Second Owner,Luxury,17.7,2000,7,403157
+Ford,2021,123818,Diesel,Automatic,Second Owner,MPV,17.0,1200,5,354430
+Toyota,2017,43739,Diesel,Manual,Fourth Owner and Above,Luxury,12.5,2000,7,444294
+Ford,2025,62751,Petrol,Manual,Fourth Owner and Above,SUV,10.9,1600,4,316112
+Maruti,2021,12460,Electric,Automatic,First Owner,MPV,23.7,1600,4,390195
+Renault,2018,97760,Diesel,Automatic,Fourth Owner and Above,SUV,18.2,2500,4,203060
+Tata,2017,129627,Electric,Automatic,Third Owner,Luxury,21.1,2000,4,251271
+Ford,2024,57447,Diesel,Manual,Third Owner,Sedan,12.1,1400,5,405706
+Honda,2017,179007,CNG,Manual,Fourth Owner and Above,MPV,16.7,1400,7,116689
+Tata,2010,37317,Petrol,Manual,Second Owner,Sedan,18.8,1200,7,140248
+Ford,2018,24478,Electric,Manual,Third Owner,Sedan,13.0,2000,5,407397
+Ford,2017,45967,Diesel,Manual,Third Owner,MPV,20.1,1600,5,256473
+Honda,2017,6341,Electric,Manual,First Owner,MPV,12.8,2500,7,649921
+Ford,2013,26429,Electric,Manual,First Owner,Sedan,16.8,1400,7,367260
+Toyota,2023,140888,Electric,Automatic,First Owner,Luxury,16.0,2500,5,875598
+Tata,2021,68720,Petrol,Automatic,Second Owner,Luxury,16.7,1400,4,332082
+Renault,2023,153515,Diesel,Manual,First Owner,SUV,17.3,2000,4,293274
+Maruti,2020,113692,CNG,Manual,Second Owner,MPV,19.1,1600,5,198819
+Tata,2021,110325,CNG,Automatic,Second Owner,Luxury,17.7,2000,5,261468
+Renault,2025,38193,CNG,Automatic,Fourth Owner and Above,SUV,22.0,2200,4,214868
+Kia,2015,146330,Diesel,Automatic,Third Owner,Hatchback,18.6,2200,7,216450
+Tata,2010,25105,Diesel,Automatic,Fourth Owner and Above,Hatchback,10.9,1400,5,130893
+Toyota,2022,169848,CNG,Manual,Second Owner,MPV,16.9,1200,4,225583
+Renault,2019,178691,Petrol,Manual,Second Owner,Sedan,10.5,1400,7,182990
+Ford,2012,108286,Electric,Automatic,Fourth Owner and Above,SUV,18.2,2000,4,237771
+Honda,2012,74484,CNG,Automatic,Third Owner,Luxury,13.2,1400,5,269907
+Volkswagen,2010,148441,Diesel,Automatic,First Owner,SUV,11.0,1600,5,353627
+Renault,2018,149631,CNG,Automatic,Fourth Owner and Above,Luxury,16.8,1400,5,171353
+Kia,2024,69585,Petrol,Automatic,First Owner,Luxury,10.9,2200,4,1000239
+Maruti,2020,67079,CNG,Manual,Third Owner,MPV,14.0,1800,7,241324
+BMW,2012,94677,Diesel,Automatic,Third Owner,Luxury,13.1,2000,5,526565
+Maruti,2025,56205,Diesel,Manual,Third Owner,Sedan,13.2,2500,4,403527
+BMW,2014,162911,Petrol,Manual,Fourth Owner and Above,Hatchback,10.1,2500,7,351670
+Kia,2021,130661,CNG,Automatic,Third Owner,Luxury,12.6,2500,7,450406
+Maruti,2014,133720,Electric,Automatic,First Owner,Hatchback,14.9,2500,7,353309
+Kia,2013,5098,Electric,Automatic,First Owner,Luxury,19.4,1800,7,571995
+BMW,2018,125560,CNG,Manual,Third Owner,Sedan,23.4,1600,5,184152
+Tata,2016,75303,CNG,Automatic,Fourth Owner and Above,MPV,16.3,2000,4,156249
+Maruti,2013,53396,Diesel,Automatic,Fourth Owner and Above,SUV,12.0,2200,4,225759
+Toyota,2015,129564,Electric,Manual,Third Owner,MPV,14.2,2000,7,261321
+Honda,2015,167114,Diesel,Automatic,Fourth Owner and Above,Hatchback,11.3,2200,5,179959
+BMW,2018,94036,Petrol,Automatic,First Owner,SUV,22.1,2000,4,550143
+Renault,2015,119160,CNG,Automatic,Fourth Owner and Above,SUV,22.5,1800,7,105127
+Ford,2015,22738,Electric,Automatic,First Owner,SUV,12.3,1400,5,507003
+Hyundai,2018,97201,Electric,Automatic,Fourth Owner and Above,Luxury,20.5,2000,5,290760
+Ford,2010,57200,Diesel,Automatic,First Owner,Sedan,12.3,1200,4,257978
+Kia,2011,70800,Electric,Manual,First Owner,Hatchback,18.7,1200,7,316667
+Tata,2019,166228,Diesel,Automatic,Fourth Owner and Above,Sedan,11.8,2000,4,154992
+BMW,2020,37419,Electric,Automatic,Fourth Owner and Above,MPV,23.6,2200,7,483762
+Volkswagen,2024,128262,Electric,Automatic,Third Owner,Luxury,17.6,2500,4,524205
+BMW,2023,2024,Diesel,Automatic,First Owner,SUV,17.3,2500,4,1069317
+Kia,2010,114836,Electric,Automatic,First Owner,MPV,21.2,2000,4,338055
+Renault,2021,67508,Electric,Automatic,Fourth Owner and Above,Sedan,12.3,2200,7,314135
+Tata,2017,137426,Petrol,Automatic,Second Owner,SUV,20.7,2000,7,257634
+Hyundai,2018,37815,Diesel,Manual,Second Owner,MPV,14.1,2200,5,378922
+Hyundai,2025,15010,CNG,Manual,Second Owner,Sedan,23.6,1200,4,241642
+Hyundai,2018,25644,Electric,Manual,Second Owner,Sedan,12.1,1800,4,333904
+Hyundai,2025,23030,Electric,Manual,Third Owner,SUV,21.8,1400,4,315594
+Tata,2012,67556,Electric,Manual,Second Owner,Luxury,21.4,2500,4,223071
+Maruti,2022,122805,Diesel,Manual,Second Owner,MPV,20.3,1200,7,283855
+Maruti,2025,166931,CNG,Automatic,Second Owner,MPV,20.2,2200,7,293372
+Hyundai,2025,176770,Diesel,Automatic,First Owner,SUV,13.0,1200,4,476786
+BMW,2010,65724,CNG,Manual,Fourth Owner and Above,Sedan,10.1,1200,7,249464
+Kia,2014,133050,Petrol,Manual,Second Owner,SUV,11.3,2000,5,371912
+Toyota,2011,129885,Diesel,Manual,Second Owner,SUV,13.3,2000,7,328918
+Kia,2016,67718,Electric,Automatic,Second Owner,Hatchback,22.6,1800,7,325713
+Hyundai,2025,124786,Diesel,Automatic,Third Owner,Sedan,13.9,2500,7,536100
+Renault,2015,71035,Diesel,Automatic,Third Owner,Hatchback,17.6,1800,4,174882
+Renault,2022,86068,Petrol,Automatic,Second Owner,Sedan,20.1,2200,7,339250
+Maruti,2025,109427,Diesel,Automatic,Third Owner,Luxury,19.0,1200,4,365925
+Honda,2011,30063,Diesel,Manual,Second Owner,Sedan,16.8,1200,4,208415
+Tata,2025,59861,CNG,Manual,Third Owner,Luxury,18.5,1200,4,267412
+Maruti,2025,148281,Electric,Manual,Third Owner,Hatchback,20.4,1800,5,251613
+Toyota,2018,22430,Petrol,Manual,Third Owner,Luxury,23.2,2000,4,243463
+Maruti,2022,148387,Diesel,Manual,Second Owner,Sedan,20.5,1800,7,222038
+Volkswagen,2021,49289,Electric,Manual,Second Owner,MPV,17.7,2000,5,436146
+Renault,2024,110093,CNG,Automatic,Third Owner,SUV,20.7,1800,7,215059
+Maruti,2016,119309,CNG,Automatic,Fourth Owner and Above,MPV,23.4,1200,7,91535
+Hyundai,2010,80730,Diesel,Automatic,First Owner,Luxury,23.8,1400,5,222600
+Hyundai,2014,42922,Petrol,Automatic,Third Owner,Hatchback,11.9,1600,7,226849
+Hyundai,2019,87116,Electric,Manual,First Owner,Hatchback,21.1,1400,5,278412
+Volkswagen,2013,22572,CNG,Manual,Fourth Owner and Above,Luxury,20.9,2500,5,164476
+Tata,2023,16189,Diesel,Manual,Fourth Owner and Above,Hatchback,14.3,1200,5,205575
+Ford,2020,178589,Diesel,Manual,First Owner,Luxury,20.2,1800,5,416104
+Volkswagen,2012,40800,Electric,Automatic,Fourth Owner and Above,Sedan,11.9,1200,5,228559
+Toyota,2022,36177,Petrol,Automatic,Fourth Owner and Above,SUV,20.7,1800,7,305835
+Tata,2016,71797,Diesel,Manual,First Owner,Luxury,20.9,1600,7,360900
+Honda,2013,51935,Electric,Automatic,Third Owner,MPV,14.5,2000,7,311358
+Hyundai,2015,13764,Electric,Manual,Fourth Owner and Above,SUV,22.9,1400,4,178621
+Ford,2012,77414,Petrol,Manual,Second Owner,Hatchback,10.2,2200,4,227550
+Kia,2010,145241,Diesel,Manual,Second Owner,SUV,17.3,1600,7,260581
+Ford,2010,17757,Petrol,Automatic,Second Owner,MPV,14.0,2500,7,419788
+Toyota,2024,175796,Petrol,Automatic,Third Owner,Hatchback,21.9,2200,5,272107
+Toyota,2019,84694,Diesel,Automatic,First Owner,MPV,16.8,2000,7,452583
+Maruti,2024,140783,Petrol,Manual,Second Owner,Luxury,14.3,1800,5,444249
+Toyota,2021,133400,CNG,Automatic,Second Owner,SUV,13.9,1200,7,305437
+Tata,2010,91597,CNG,Manual,Second Owner,Luxury,22.6,2200,4,116677
+Tata,2017,83889,Diesel,Manual,Fourth Owner and Above,MPV,22.7,1600,5,133160
+Maruti,2014,139312,Diesel,Manual,Third Owner,Luxury,22.7,1800,4,172828
+Volkswagen,2015,85256,Petrol,Manual,Second Owner,SUV,21.8,1400,7,191889
+BMW,2023,41834,CNG,Automatic,Third Owner,MPV,20.9,1200,4,346123
+Volkswagen,2018,8837,Diesel,Manual,Second Owner,Luxury,15.0,2200,5,436466
+Volkswagen,2025,126216,Diesel,Automatic,Fourth Owner and Above,SUV,11.9,1400,4,299215
+Toyota,2018,19337,Diesel,Manual,Second Owner,MPV,12.5,1800,7,465495
+BMW,2024,161365,Electric,Automatic,First Owner,Sedan,20.3,1800,7,769681
+Volkswagen,2011,13119,Petrol,Automatic,Fourth Owner and Above,Luxury,22.3,1400,7,221652
+Toyota,2022,117226,Petrol,Manual,Third Owner,Luxury,15.6,1600,5,365498
+Tata,2019,171371,Petrol,Manual,Fourth Owner and Above,Luxury,16.3,2200,7,189294
+Volkswagen,2014,8530,Electric,Automatic,Fourth Owner and Above,MPV,12.5,2000,7,397377
+Kia,2012,25905,CNG,Manual,First Owner,SUV,11.6,1800,7,339691
+Renault,2022,13509,Diesel,Automatic,Fourth Owner and Above,Luxury,20.8,1600,7,371257
+Ford,2015,82756,Diesel,Manual,Fourth Owner and Above,Sedan,14.3,2500,5,210235
+Ford,2013,5200,Diesel,Manual,Third Owner,Sedan,16.4,2500,5,273210
+Toyota,2025,109518,Diesel,Automatic,Fourth Owner and Above,Sedan,16.2,2000,7,334008
+Renault,2018,40864,Diesel,Manual,Second Owner,Luxury,10.8,1600,4,319102
+Toyota,2019,111302,Petrol,Manual,First Owner,SUV,23.9,1400,7,268508
+Volkswagen,2015,80458,CNG,Manual,First Owner,MPV,14.5,1800,4,240412
+Renault,2012,73937,Electric,Manual,First Owner,SUV,14.6,1800,7,277905
+Maruti,2011,113949,Petrol,Automatic,Third Owner,Hatchback,18.5,1600,5,130669
+Volkswagen,2021,49161,Electric,Automatic,Fourth Owner and Above,Sedan,22.4,1400,7,248310
+Maruti,2010,56350,Petrol,Automatic,First Owner,Hatchback,21.2,1800,5,151713
+BMW,2016,19782,Diesel,Automatic,Third Owner,Hatchback,14.3,2000,7,514807
+Toyota,2013,48040,CNG,Automatic,First Owner,SUV,12.7,2500,5,407881
+Kia,2025,166416,Diesel,Automatic,Second Owner,Hatchback,16.4,2500,7,603649
+Kia,2023,56594,CNG,Automatic,First Owner,Hatchback,18.1,1600,5,307139
+Ford,2018,151679,CNG,Automatic,Second Owner,Hatchback,18.5,1400,7,172627
+Hyundai,2020,132299,CNG,Automatic,First Owner,Hatchback,22.3,1600,5,199998
+Hyundai,2016,100098,CNG,Manual,First Owner,Luxury,21.0,2500,4,276873
+Kia,2010,128739,Diesel,Manual,Third Owner,MPV,20.3,2000,5,204733
+Ford,2013,122420,Diesel,Manual,First Owner,Luxury,15.4,2500,7,413652
+Hyundai,2011,14095,Petrol,Automatic,Fourth Owner and Above,Luxury,11.4,2500,7,382448
+Toyota,2019,77121,CNG,Manual,Second Owner,Sedan,13.9,1600,5,253384
+Hyundai,2014,165301,CNG,Manual,First Owner,Sedan,17.8,1200,4,128738
+Renault,2020,46898,Diesel,Automatic,Second Owner,SUV,11.0,2000,5,429581
+Toyota,2014,102558,Electric,Manual,First Owner,Hatchback,10.8,1800,5,293513
+Volkswagen,2024,53943,CNG,Automatic,Third Owner,Luxury,20.0,2200,7,364511
+Kia,2014,83367,Electric,Manual,Fourth Owner and Above,Hatchback,19.6,2200,5,189247
+Maruti,2014,50064,CNG,Automatic,Fourth Owner and Above,Luxury,19.8,2200,5,191128
+BMW,2024,31592,Petrol,Manual,Fourth Owner and Above,MPV,14.9,1800,4,481180
+BMW,2014,87424,Petrol,Automatic,First Owner,Luxury,17.8,1200,5,614516
+Tata,2023,102615,Diesel,Manual,Fourth Owner and Above,Sedan,10.9,1400,7,252358
+Tata,2020,152520,Diesel,Manual,First Owner,Luxury,21.7,1200,7,300579
+BMW,2013,20247,Diesel,Automatic,Fourth Owner and Above,MPV,18.4,2200,7,490857
+Tata,2020,38416,Petrol,Manual,Second Owner,MPV,22.4,2500,7,309273
+Ford,2014,53292,CNG,Automatic,Fourth Owner and Above,MPV,12.9,1600,5,196992
+Hyundai,2023,35437,Petrol,Manual,Fourth Owner and Above,SUV,21.9,1200,5,238659
+Toyota,2010,10174,CNG,Manual,Third Owner,Luxury,13.3,2200,7,271166
+BMW,2022,175667,Electric,Automatic,Second Owner,MPV,12.4,1400,4,700271
+BMW,2023,5041,CNG,Manual,Second Owner,Sedan,11.0,1200,4,555684
+Kia,2023,121545,Petrol,Manual,Fourth Owner and Above,Sedan,22.5,2200,7,285994
+Volkswagen,2015,95141,Electric,Automatic,Fourth Owner and Above,MPV,13.2,1800,7,249207
+Kia,2017,10771,CNG,Automatic,Third Owner,Luxury,23.7,2000,5,307119
+Honda,2025,137515,Diesel,Automatic,Fourth Owner and Above,Hatchback,11.1,2000,4,289974
+Honda,2019,124911,Petrol,Automatic,First Owner,Luxury,16.4,1800,7,577150
+Tata,2021,158666,CNG,Manual,First Owner,SUV,20.5,2200,7,203737
+Kia,2015,77187,Petrol,Automatic,First Owner,Luxury,16.8,1400,7,456758
+Hyundai,2018,5723,CNG,Automatic,Third Owner,Sedan,20.4,2000,4,209468
+Ford,2024,129118,Diesel,Automatic,Second Owner,SUV,12.5,2000,4,529283
+Honda,2014,102444,Diesel,Automatic,Fourth Owner and Above,Luxury,13.3,1800,7,349109
+Maruti,2021,45935,CNG,Manual,First Owner,Hatchback,16.5,1800,5,221755
+Renault,2017,40050,Electric,Automatic,Third Owner,MPV,17.4,1800,4,234840
+Kia,2022,115190,Petrol,Manual,Third Owner,SUV,18.5,2200,5,321874
+Hyundai,2013,178131,Electric,Automatic,Second Owner,SUV,18.2,1400,7,248741
+Ford,2020,5135,Petrol,Manual,First Owner,Luxury,15.8,2000,4,597914
+BMW,2017,8212,CNG,Manual,First Owner,SUV,18.7,1200,7,497144
+Maruti,2013,174069,Petrol,Manual,Fourth Owner and Above,Hatchback,20.7,2200,7,109740
+Ford,2013,175140,CNG,Automatic,Fourth Owner and Above,Sedan,23.1,2200,5,116788
+Hyundai,2023,74689,CNG,Manual,First Owner,SUV,20.9,1800,5,268526
+Toyota,2018,130901,Diesel,Automatic,First Owner,SUV,23.7,1400,7,324555
+Kia,2013,117757,Electric,Manual,First Owner,Sedan,20.0,1200,4,208547
+Volkswagen,2018,173144,Petrol,Automatic,Second Owner,MPV,19.0,1200,7,244860
+Ford,2020,116309,Petrol,Automatic,Fourth Owner and Above,MPV,15.7,2200,4,273076
+Toyota,2022,81384,Petrol,Automatic,Third Owner,MPV,15.6,2200,7,389295
+Renault,2020,48299,Electric,Automatic,Second Owner,Hatchback,17.8,1800,7,293549
+Tata,2013,51666,Electric,Manual,Fourth Owner and Above,SUV,12.0,1400,4,190917
+Volkswagen,2017,132989,Electric,Manual,Third Owner,MPV,17.5,2500,5,306246
+Toyota,2011,108301,Petrol,Automatic,First Owner,SUV,11.7,2500,7,463319
+Kia,2014,39117,Diesel,Manual,First Owner,Luxury,16.8,1200,5,493921
+Volkswagen,2011,167848,Diesel,Manual,Second Owner,Sedan,10.7,1600,4,187209
+Ford,2012,18543,Petrol,Automatic,Second Owner,Hatchback,21.3,1800,5,246051
+Tata,2020,13950,Diesel,Automatic,Second Owner,Hatchback,18.3,1600,4,223978
+Ford,2023,65869,CNG,Manual,Fourth Owner and Above,Sedan,23.0,1200,4,121662
+Volkswagen,2022,3664,Petrol,Automatic,First Owner,Sedan,10.1,1200,7,610816
+Hyundai,2023,169726,Diesel,Manual,Second Owner,MPV,13.8,1800,5,312325
+Ford,2011,166414,Diesel,Automatic,First Owner,Luxury,21.6,1600,5,286229
+Renault,2017,143485,Petrol,Manual,Third Owner,Sedan,17.1,1800,7,168915
+Hyundai,2011,132420,Petrol,Manual,Fourth Owner and Above,Sedan,12.5,2200,4,115242
+BMW,2019,163695,Electric,Automatic,Third Owner,Sedan,21.3,2500,5,376586
+Toyota,2015,20575,Petrol,Automatic,First Owner,Sedan,22.5,2200,5,323544
+BMW,2023,87493,CNG,Manual,First Owner,Sedan,13.2,1400,7,572546
+Maruti,2022,16244,Petrol,Automatic,Fourth Owner and Above,Sedan,22.5,1400,4,208001
+Kia,2015,52896,CNG,Manual,Fourth Owner and Above,MPV,18.8,1600,4,138948
+Toyota,2011,122213,Diesel,Manual,Fourth Owner and Above,SUV,15.9,2500,5,176076
+Hyundai,2015,109923,Diesel,Manual,First Owner,Luxury,22.0,1800,4,283661
+Kia,2018,87798,Electric,Manual,Second Owner,Hatchback,16.1,1400,7,400970
+Volkswagen,2010,134177,Petrol,Manual,Fourth Owner and Above,MPV,10.5,2000,5,160955
+Honda,2024,108592,Diesel,Manual,First Owner,MPV,23.3,1400,5,322415
+Honda,2010,151521,CNG,Manual,Fourth Owner and Above,MPV,20.5,1200,5,80508
+Ford,2022,166444,CNG,Automatic,First Owner,Sedan,11.0,2200,5,376853
