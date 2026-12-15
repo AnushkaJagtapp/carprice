@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoInsight — Car Price Predictor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css?v=3" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div>
+          <div class="brand-lockup">
+            <svg class="brand-logo-svg" viewBox="0 0 80 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 22h5l7-9c2.5-3 6-4.5 11-4.5h15c5.5 0 9.5 1.8 13.5 5.5l6.5 2.5c3.5 1.2 5.5 3.2 5.5 6.5v2H66" />
+              <path d="M23 25h28" />
+              <circle cx="18" cy="25" r="5" />
+              <circle cx="59" cy="25" r="5" />
+              <path d="M25 14h21" stroke-width="1.6" />
+            </svg>
+            <div class="brand-name">AutoInsight</div>
+          </div>
+
+          <nav class="nav-list" aria-label="Primary Navigation">
+            <button class="nav-item active" data-view="home" id="nav-home">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5" />
+                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+                <path d="M9.5 21v-6h5v6" />
+              </svg>
+              <span>Home</span>
+            </button>
+
+            <button class="nav-item" data-view="predict" id="nav-predict">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <span>Predict</span>
+            </button>
+
+            <button class="nav-item" data-view="insights" id="nav-insights">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 20V10" />
+                <path d="M10 20V4" />
+                <path d="M16 20v-7" />
+                <path d="M22 20v-4" />
+              </svg>
+              <span>Insights</span>
+            </button>
+
+            <button class="nav-item" data-view="history" id="nav-history">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+              <span>History</span>
+            </button>
+          </nav>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-footer-line">
+            <span>Smarter Cars.</span>
+            <span style="color: var(--accent);">✦</span>
+          </div>
+          <div>Smarter Decisions.</div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="top-utility">
+          <button
+            class="icon-circle-btn"
+            id="theme-toggle"
+            title="Toggle light/dark theme"
+            aria-label="Toggle light/dark theme"
+          >
+            <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- HOME VIEW -->
+        <section class="view-section active" id="view-home">
+          <div class="hero-card">
+            <div class="hero-body">
+              <div class="hero-pill">AI-Powered &bull; Data-Driven</div>
+              <h1 class="hero-title">Car Price<br />Predictor</h1>
+              <p class="hero-subtitle">
+                Get accurate price estimates for any car using advanced machine learning.
+              </p>
+              <button class="btn-primary" id="hero-start-btn">
+                <span>Start Predicting</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+
+            <div class="hero-features-bar">
+              <div class="hero-feature">
+                <div class="hero-feature-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+                  </svg>
+                </div>
+                <span>Instant Results</span>
+              </div>
+              <div class="hero-feature">
+                <div class="hero-feature-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 20V11" />
+                    <path d="M10 20V5" />
+                    <path d="M16 20v-9" />
+                    <path d="M22 20v-6" />
+                  </svg>
+                </div>
+                <span>Data-Driven Insights</span>
+              </div>
+              <div class="hero-feature">
+                <div class="hero-feature-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <span>Trusted Predictions</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PREDICT VIEW -->
+        <section class="view-section" id="view-predict">
+          <div class="view-header">
+            <div class="view-title-group">
+              <div class="view-icon-badge">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2" />
+                  <path d="M8 6h8" />
+                  <path d="M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="view-title">Predict Car Price</h2>
+                <p class="view-subtitle">Enter the details below to get an estimated price</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="predict-form-card" id="predict-form" novalidate>
+            <div class="form-grid-3">
+              <div class="field-group">
+                <label for="input-brand">Brand</label>
+                <select class="field-control" id="input-brand" name="company"></select>
+              </div>
+
+              <div class="field-group">
+                <label for="input-model">Model</label>
+                <select class="field-control" id="input-model" name="model"></select>
+              </div>
+
+              <div class="field-group">
+                <label for="input-year">Year</label>
+                <select class="field-control" id="input-year" name="year"></select>
+              </div>
+
+              <div class="field-group">
+                <label for="input-fuel">Fuel Type</label>
+                <select class="field-control" id="input-fuel" name="fuel_type"></select>
+              </div>
+
+              <div class="field-group">
+                <label for="input-transmission">Transmission</label>
+                <select class="field-control" id="input-transmission" name="transmission"></select>
+              </div>
+
+              <div class="field-group">
+                <label for="input-kms">Mileage (km)</label>
+                <input
+                  class="field-control"
+                  id="input-kms"
+                  name="kms_driven"
+                  type="number"
+                  min="0"
+                  max="1000000"
+                  step="1"
+                  value="35000"
+                  required
+                />
+              </div>
+            </div>
+
+            <button type="button" class="advanced-toggle" id="toggle-advanced">
+              <span id="advanced-arrow">▸</span>
+              <span>More specs (Owner, Body Type, Engine, Efficiency, Seats)</span>
+            </button>
+
+            <div class="advanced-grid" id="advanced-grid">
+              <div class="field-group">
+                <label for="input-owner">Owner Type</label>
+                <select class="field-control" id="input-owner" name="owner_type"></select>
+              </div>
+              <div class="field-group">
+                <label for="input-body">Body Type</label>
+                <select class="field-control" id="input-body" name="body_type"></select>
+              </div>
+              <div class="field-group">
+                <label for="input-efficiency">Efficiency (km/l)</label>
+                <input class="field-control" id="input-efficiency" name="mileage" type="number" min="5" max="60" step="any" value="19.1" />
+              </div>
+              <div class="field-group">
+                <label for="input-engine">Engine (cc)</label>
+                <input class="field-control" id="input-engine" name="engine" type="number" min="500" max="8000" step="1" value="2487" />
+              </div>
+              <div class="field-group">
+                <label for="input-seats">Seats</label>
+                <input class="field-control" id="input-seats" name="seats" type="number" min="2" max="9" step="1" value="5" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full" id="predict-submit-btn">
+              <span>✦</span>
+              <span>Predict Price</span>
+            </button>
+            <div class="form-error" id="predict-error" role="alert"></div>
+          </form>
+
+          <div class="estimate-card" id="estimate-card">
+            <img
+              class="estimate-car-img"
+              src="/static/images/car-preview.jpg"
+              alt="Estimated car preview"
+            />
+            <div>
+              <div class="estimate-label-row">
+                <span class="estimate-label">Estimated Price</span>
+                <span class="estimate-badge" id="estimate-badge">Live ML Estimate</span>
+              </div>
+              <div class="estimate-price" id="result-price">₹ 18.75 Lakh</div>
+              <div class="estimate-range" id="result-range">(Range: ₹ 17.5L – ₹ 20.0L)</div>
+              <div class="estimate-meta" id="result-meta">
+                Toyota Camry • 2021 • Petrol • Automatic • 35,000 km
+              </div>
+            </div>
+            <div class="estimate-trend-graphic" aria-hidden="true">
+              <svg width="96" height="72" viewBox="0 0 96 72" fill="none">
+                <rect x="10" y="44" width="12" height="22" rx="4" fill="#c7d2fe" />
+                <rect x="28" y="34" width="12" height="32" rx="4" fill="#a5b4fc" />
+                <rect x="46" y="24" width="12" height="42" rx="4" fill="#818cf8" />
+                <rect x="64" y="14" width="12" height="52" rx="4" fill="#38bdf8" />
+                <path d="M12 36 L34 25 L52 18 L76 6" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M68 6h8v8" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+        </section>
+
+        <!-- INSIGHTS VIEW -->
+        <section class="view-section" id="view-insights">
+          <div class="view-header">
+            <div class="view-title-group">
+              <div class="view-icon-badge">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 20V10" />
+                  <path d="M10 20V4" />
+                  <path d="M16 20v-7" />
+                  <path d="M22 20v-4" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="view-title">Market Insights</h2>
+                <p class="view-subtitle">Explore trends and insights from the car market</p>
+              </div>
+            </div>
+
+            <div class="timeframe-pills" role="group" aria-label="Timeframe filter">
+              <button class="tf-pill active" data-range="1Y">1Y</button>
+              <button class="tf-pill" data-range="3Y">3Y</button>
+              <button class="tf-pill" data-range="5Y">5Y</button>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div>
+                <div class="kpi-title">Avg. Car Price</div>
+                <div class="kpi-value" id="kpi-avg-price">₹ 14.2 Lakh</div>
+                <div class="kpi-delta" id="kpi-avg-delta">↑ +6.1%</div>
+              </div>
+              <svg id="kpi-sparkline" width="96" height="44" viewBox="0 0 96 44" fill="none"></svg>
+            </div>
+
+            <div class="kpi-card">
+              <div style="width: 100%;">
+                <div class="kpi-title">Most Popular Brand</div>
+                <div class="popular-brand-row">
+                  <div class="brand-emblem">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                      <ellipse cx="12" cy="12" rx="9" ry="6" />
+                      <ellipse cx="12" cy="10" rx="5.5" ry="2.2" />
+                      <ellipse cx="12" cy="12" rx="2.5" ry="5.5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="kpi-value" style="font-size: 1.45rem;" id="kpi-top-brand">Toyota</div>
+                    <div class="kpi-sub" id="kpi-top-share">28.4% market share</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div>
+                <div class="kpi-title">Price Trend</div>
+                <div class="kpi-value" style="color: var(--green);" id="kpi-trend-pct">↑ +7.8%</div>
+                <div class="kpi-sub">vs last year</div>
+              </div>
+              <svg id="kpi-mini-bars" width="84" height="48" viewBox="0 0 84 48" fill="none"></svg>
+            </div>
+          </div>
+
+          <div class="charts-grid">
+            <div class="chart-card">
+              <h3 class="chart-card-title">Price Trend Over Time</h3>
+              <div class="line-chart-wrap" id="trend-chart-container"></div>
+            </div>
+
+            <div class="chart-card">
+              <h3 class="chart-card-title">Top Brands</h3>
+              <div class="donut-wrap">
+                <svg id="brand-donut-svg" width="150" height="150" viewBox="0 0 150 150"></svg>
+                <ul class="brand-legend" id="brand-legend"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HISTORY VIEW -->
+        <section class="view-section" id="view-history">
+          <div class="view-header">
+            <div class="view-title-group">
+              <div class="view-icon-badge">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="view-title">Your Prediction History</h2>
+                <p class="view-subtitle">View your past predictions</p>
+              </div>
+            </div>
+
+            <button class="btn-ghost" id="clear-history-btn">Clear History</button>
+          </div>
+
+          <div class="history-card">
+            <table class="history-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Car Details</th>
+                  <th>Predicted Price</th>
+                  <th style="text-align: right;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="history-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="pro-tip-banner">
+            <div class="pro-tip-left">
+              <div class="pro-tip-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6" />
+                  <path d="M10 22h4" />
+                  <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14" />
+                </svg>
+              </div>
+              <div>
+                <div class="pro-tip-title">Pro Tip</div>
+                <div class="pro-tip-text">
+                  Prices may vary based on location, condition and market demand.
+                </div>
+              </div>
+            </div>
+
+            <svg width="132" height="52" viewBox="0 0 132 52" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--text-subtle); opacity: 0.45; flex-shrink: 0;">
+              <path d="M12 36h10l12-13c4-4 9-6 17-6h26c9 0 15 3 22 9l13 4c5 2 8 5 8 10v3H104" />
+              <path d="M40 43h46" />
+              <circle cx="30" cy="43" r="7" />
+              <circle cx="95" cy="43" r="7" />
+            </svg>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- History Detail Modal -->
+    <div class="modal-backdrop" id="history-modal" role="dialog" aria-modal="true" aria-labelledby="modal-car-title">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 class="modal-title" id="modal-car-title">Prediction Details</h3>
+          <button class="icon-circle-btn" id="modal-close-btn" aria-label="Close modal">&times;</button>
+        </div>
+        <div style="font-size: 0.86rem; color: var(--text-muted);" id="modal-timestamp"></div>
+        <div style="margin-top: 12px;">
+          <div class="estimate-label">Estimated Price</div>
+          <div class="estimate-price" style="font-size: 2rem;" id="modal-price"></div>
+          <div class="estimate-range" id="modal-range"></div>
+        </div>
+        <div class="spec-grid" id="modal-specs"></div>
+        <button class="btn-primary btn-full" id="modal-reload-btn">Load in Predictor</button>
+      </div>
+    </div>
+
+    <script src="/static/app.js?v=3"></script>
+  </body>
+</html>

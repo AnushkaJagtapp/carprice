@@ -1,261 +1,131 @@
-import streamlit as st
-from train_model import predict_price
+"""AutoInsight Car Price Predictor web server powered by Starlette & Uvicorn."""
 
-st.set_page_config(page_title="Car Price Predictor", page_icon="🚗", layout="centered")
+import os
+from contextlib import asynccontextmanager
+from pathlib import Path
 
-st.markdown(
-    """
-    <style>
-    html, body {
-        min-height: 100%;
-        margin: 0;
-        padding: 0;
-        background:
-            radial-gradient(circle at 20% 20%, rgba(255, 210, 240, 0.75), transparent 26%),
-            radial-gradient(circle at 80% 10%, rgba(168, 230, 255, 0.75), transparent 30%),
-            linear-gradient(135deg, #fffafc 0%, #f6f0ff 38%, #edf9ff 100%) !important;
-        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    }
-    [data-testid="stAppViewContainer"] {
-        background: transparent !important;
-    }
-    .block-container {
-        padding-top: 2rem !important;
-        padding-bottom: 2rem !important;
-        max-width: 1200px !important;
-    }
-    .page-shell {
-        position: relative;
-        padding: 1.25rem 0 1rem;
-    }
-    .page-shell::before,
-    .page-shell::after {
-        content: "";
-        position: absolute;
-        border-radius: 50%;
-        filter: blur(40px);
-        opacity: 0.72;
-        z-index: 0;
-    }
-    .page-shell::before {
-        width: 220px;
-        height: 220px;
-        background: rgba(255, 186, 232, 0.55);
-        top: -20px;
-        right: 8%;
-    }
-    .page-shell::after {
-        width: 260px;
-        height: 260px;
-        background: rgba(166, 222, 255, 0.55);
-        bottom: 5%;
-        left: 3%;
-    }
-    .hero-panel {
-        position: relative;
-        z-index: 1;
-        text-align: center;
-        margin: 0 auto 1.5rem;
-        max-width: 900px;
-        padding: 2rem 2.2rem 1.4rem;
-        border-radius: 32px;
-        background: rgba(239, 234, 245, 0.82);
-        border: 1px solid rgba(188, 157, 255, 0.28);
-        box-shadow: 0 28px 80px rgba(125, 92, 170, 0.14);
-        backdrop-filter: blur(18px);
-    }
-    .hero-badge {
-        display: inline-block;
-        padding: 0.4rem 0.9rem;
-        border-radius: 999px;
-        background: linear-gradient(135deg, rgba(244, 200, 255, 0.85), rgba(209, 241, 255, 0.9));
-        color: #4e3d6f;
-        font-size: 0.76rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        font-weight: 700;
-        margin-bottom: 0.8rem;
-    }
-    .hero-panel h1 {
-        margin: 0.2rem 0 0.6rem;
-        color: #3a2752;
-        font-size: clamp(2.2rem, 4vw, 4rem);
-        line-height: 1.05;
-        font-weight: 800;
-        letter-spacing: -0.05em;
-    }
-    .hero-panel h1 span {
-        background: linear-gradient(135deg, #8b5cf6 0%, #f472b6 50%, #38bdf8 100%);
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
-    }
-    .hero-panel p {
-        color: #5d5474;
-        font-size: 1.06rem;
-        max-width: 700px;
-        margin: 0 auto;
-        line-height: 1.7;
-    }
-    .chip-row {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 0.5rem;
-        margin-top: 1rem;
-    }
-    .chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.4rem;
-        padding: 0.5rem 0.8rem;
-        border-radius: 999px;
-        background: rgba(255,255,255,0.7);
-        border: 1px solid rgba(173, 146, 228, 0.2);
-        color: #564a73;
-        font-size: 0.8rem;
-        font-weight: 600;
-    }
-    .css-18e3th9,
-    .css-1d391kg,
-    .css-1v0mbdj,
-    .css-1adrfps {
-        background: rgba(232, 227, 236, 0.9) !important;
-        box-shadow: 0 18px 60px rgba(134, 112, 184, 0.12) !important;
-        border-radius: 30px !important;
-        padding: 1.4rem 1.4rem !important;
-        border: 1px solid rgba(199, 183, 248, 0.42) !important;
-        backdrop-filter: blur(16px) !important;
-    }
-    div.stButton > button {
-        background: linear-gradient(135deg, #f7b7ff 0%, #9fe7ff 100%) !important;
-        color: #2e2344 !important;
-        border: none !important;
-        padding: 0.9rem 1.5rem !important;
-        font-weight: 800 !important;
-        letter-spacing: 0.01em;
-        transition: transform 0.2s ease, box-shadow 0.2s ease !important;
-        box-shadow: 0 15px 36px rgba(150, 118, 214, 0.25) !important;
-        border-radius: 18px !important;
-    }
-    div.stButton > button:hover {
-        transform: translateY(-2px) !important;
-        box-shadow: 0 18px 42px rgba(150, 118, 214, 0.3) !important;
-    }
-    .result-card {
-        background: linear-gradient(180deg, rgba(239,236,244,0.95), rgba(245,242,250,0.94)) !important;
-        border: 1px solid rgba(214, 198, 255, 0.7) !important;
-        border-radius: 28px !important;
-        padding: 1.7rem !important;
-        margin-top: 1rem !important;
-        color: #3f3f60 !important;
-        box-shadow: 0 18px 45px rgba(122, 100, 180, 0.08);
-    }
-    .result-card h3 {
-        margin-bottom: 0.5rem !important;
-        color: #6d46b0 !important;
-        font-size: 1.25rem !important;
-    }
-    .stTextInput>div>div>input,
-    .stSelectbox>div>div>div>label,
-    .stSlider>div>div>div>div {
-        color: #4f3f64 !important;
-    }
-    .main .block-container {
-        background: transparent !important;
-    }
-    .stSlider [data-testid="stBaseSlider"] {
-        border-radius: 12px;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
+import uvicorn
+from starlette.applications import Starlette
+from starlette.requests import Request
+from starlette.responses import FileResponse, JSONResponse, Response
+from starlette.routing import Mount, Route
+from starlette.staticfiles import StaticFiles
+
+from car_catalog import (
+    BODY_TYPE_OPTIONS,
+    CAR_CATALOG,
+    FUEL_OPTIONS,
+    OWNER_OPTIONS,
+    TRANSMISSION_OPTIONS,
+)
+from history_store import add_history_entry, clear_history, delete_history_entry, list_history
+from insights_service import compute_market_insights
+from train_model import load_model, predict_with_details
+
+BASE_DIR = Path(__file__).resolve().parent
+STATIC_DIR = BASE_DIR / "static"
+
+FAVICON_SVG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+    '<rect width="64" height="64" rx="16" fill="#5b4de6"/>'
+    '<path d="M12 40h6l8-11c2.5-3 6-4.5 11-4.5h9c4 0 7 1.8 10 5l4 2.5v8h-6" '
+    'fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>'
+    '<circle cx="23" cy="42" r="5" fill="#fff"/>'
+    '<circle cx="47" cy="42" r="5" fill="#fff"/>'
+    "</svg>"
 )
 
-st.markdown(
-    """
-    <div class='page-shell'>
-        <div class='hero-panel'>
-            <div class='hero-badge'>Car insights</div>
-            <h1>Price your next <span>dream ride</span></h1>
-            <p>Explore a more personal way to estimate your car’s value with thoughtful details, confident numbers, and a polished experience built for quick decisions.</p>
-            <div class='chip-row'>
-                <div class='chip'>🚘 Smart estimate</div>
-                <div class='chip'>📍 Detailed inputs</div>
-                <div class='chip'>💸 Real-time pricing</div>
-            </div>
-        </div>
-    </div>
-    """,
-    unsafe_allow_html=True,
-)
 
-company_options = [
-    "Toyota",
-    "Honda",
-    "Ford",
-    "Maruti",
-    "Hyundai",
-    "BMW",
-    "Tata",
-    "Kia",
-    "Renault",
-    "Volkswagen",
+async def homepage(_: Request) -> FileResponse:
+    return FileResponse(
+        STATIC_DIR / "index.html",
+        headers={"Cache-Control": "no-store, max-age=0"},
+    )
+
+
+async def favicon(_: Request) -> Response:
+    return Response(content=FAVICON_SVG, media_type="image/svg+xml")
+
+
+async def health(_: Request) -> JSONResponse:
+    return JSONResponse({"status": "ok"})
+
+
+async def get_catalog(_: Request) -> JSONResponse:
+    return JSONResponse(
+        {
+            "brands": CAR_CATALOG,
+            "fuel_options": FUEL_OPTIONS,
+            "transmission_options": TRANSMISSION_OPTIONS,
+            "owner_options": OWNER_OPTIONS,
+            "body_type_options": BODY_TYPE_OPTIONS,
+        }
+    )
+
+
+async def post_predict(request: Request) -> JSONResponse:
+    try:
+        payload = await request.json()
+    except Exception:
+        return JSONResponse({"error": "Invalid JSON body."}, status_code=400)
+
+    if not isinstance(payload, dict):
+        return JSONResponse({"error": "Expected a JSON object of car attributes."}, status_code=400)
+
+    save_history = bool(payload.get("save_history", True))
+
+    try:
+        result = predict_with_details(payload)
+    except (ValueError, TypeError) as exc:
+        return JSONResponse({"error": f"Invalid input parameter: {exc}"}, status_code=422)
+
+    history_entry = add_history_entry(result) if save_history else None
+    return JSONResponse({"prediction": result, "history_entry": history_entry})
+
+
+async def get_insights(request: Request) -> JSONResponse:
+    timeframe = request.query_params.get("range", "1Y")
+    return JSONResponse(compute_market_insights(timeframe))
+
+
+async def get_history(_: Request) -> JSONResponse:
+    return JSONResponse({"items": list_history()})
+
+
+async def remove_history_item(request: Request) -> JSONResponse:
+    entry_id = request.path_params["entry_id"]
+    deleted = delete_history_entry(entry_id)
+    if not deleted:
+        return JSONResponse({"error": "History item not found."}, status_code=404)
+    return JSONResponse({"deleted": True})
+
+
+async def clear_all_history(_: Request) -> JSONResponse:
+    clear_history()
+    return JSONResponse({"cleared": True})
+
+
+@asynccontextmanager
+async def lifespan(_: Starlette):
+    load_model()
+    yield
+
+
+routes = [
+    Route("/", homepage, methods=["GET"]),
+    Route("/favicon.ico", favicon, methods=["GET"]),
+    Route("/api/health", health, methods=["GET"]),
+    Route("/api/catalog", get_catalog, methods=["GET"]),
+    Route("/api/predict", post_predict, methods=["POST"]),
+    Route("/api/insights", get_insights, methods=["GET"]),
+    Route("/api/history", get_history, methods=["GET"]),
+    Route("/api/history", clear_all_history, methods=["DELETE"]),
+    Route("/api/history/{entry_id}", remove_history_item, methods=["DELETE"]),
+    Mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static"),
 ]
 
-fuel_options = ["Petrol", "Diesel", "CNG", "Electric"]
-transmission_options = ["Manual", "Automatic"]
-owner_options = ["First Owner", "Second Owner", "Third Owner", "Fourth Owner and Above"]
-body_type_options = ["Hatchback", "Sedan", "SUV", "MPV", "Luxury"]
+app = Starlette(routes=routes, lifespan=lifespan)
 
-left_col, right_col = st.columns([2, 1])
-
-with st.form("prediction_form"):
-    st.markdown(
-        """
-        <div class='result-card'>
-            <h3>Tell us about the car</h3>
-            <p style='color:#4b4b6d; margin:0;'>Fill in the details below and we’ll turn the numbers into a sharp price estimate.</p>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    company = st.selectbox("Company", company_options, index=0)
-    year = st.slider("Year of manufacture", min_value=1990, max_value=2035, value=2018, step=1)
-    kms_driven = st.slider("Kilometers driven", min_value=0, max_value=500000, value=25000, step=500)
-    fuel_type = st.selectbox("Fuel type", fuel_options, index=0)
-    transmission = st.selectbox("Transmission", transmission_options, index=0)
-    owner_type = st.selectbox("Owner type", owner_options, index=0)
-    body_type = st.selectbox("Body type", body_type_options, index=2)
-    mileage = st.slider("Mileage (km/l)", min_value=5.0, max_value=30.0, value=18.0, step=0.5)
-    engine = st.slider("Engine (cc)", min_value=800, max_value=5000, value=1800, step=100)
-    seats = st.slider("Number of seats", min_value=2, max_value=9, value=5, step=1)
-
-    submitted = st.form_submit_button("Predict Price")
-
-if submitted:
-    features = {
-        "company": company,
-        "year": int(year),
-        "kms_driven": int(kms_driven),
-        "fuel_type": fuel_type,
-        "transmission": transmission,
-        "owner_type": owner_type,
-        "body_type": body_type,
-        "mileage": float(mileage),
-        "engine": int(engine),
-        "seats": int(seats),
-    }
-
-    price = predict_price(features)
-    st.markdown(
-        f"""
-        <div class='result-card'>
-            <h3>Estimated car price</h3>
-            <p style='font-size:2.7rem; font-weight:700; margin:0.25rem 0; color:#f59e0b;'>₹{price:,.0f}</p>
-            <p style='color:#cbd5e1;'>Based on the selected car details, this is the model's predicted selling price.</p>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", "8502"))
+    uvicorn.run("app:app", host="127.0.0.1", port=port, reload=False)

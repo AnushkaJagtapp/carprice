@@ -1,601 +1,1201 @@
-company,year,kms_driven,fuel_type,transmission,owner_type,body_type,mileage,engine,seats,price
-Honda,2010,28868,Diesel,Manual,Second Owner,SUV,19.5,2000,4,244203
-Toyota,2010,149127,Diesel,Manual,First Owner,Hatchback,12.8,2200,7,265720
-Maruti,2024,112785,CNG,Manual,Second Owner,Luxury,14.8,1400,4,338955
-BMW,2013,92165,Electric,Manual,Third Owner,Hatchback,18.5,2500,4,345353
-Renault,2013,153349,Petrol,Automatic,Third Owner,MPV,12.7,1200,4,156632
-Hyundai,2012,120858,Petrol,Automatic,Third Owner,Sedan,18.9,1600,4,142415
-Maruti,2018,123178,Diesel,Manual,Second Owner,Hatchback,15.3,2200,7,255543
-BMW,2011,72186,Petrol,Automatic,Fourth Owner and Above,Sedan,10.9,2000,7,367020
-Kia,2022,66651,Diesel,Automatic,Second Owner,MPV,20.4,2000,5,526015
-Tata,2022,25831,Diesel,Manual,Fourth Owner and Above,SUV,20.6,2500,4,201856
-Ford,2023,158208,Petrol,Automatic,Fourth Owner and Above,Luxury,23.9,2000,5,327538
-Toyota,2013,78939,CNG,Automatic,First Owner,Luxury,16.1,1800,4,361378
-Hyundai,2015,42065,Petrol,Automatic,Second Owner,Luxury,15.2,1400,7,479733
-Renault,2010,31325,CNG,Automatic,First Owner,Luxury,23.0,2500,5,195346
-Maruti,2012,35657,Electric,Manual,Second Owner,Hatchback,19.2,2000,4,172335
-Volkswagen,2023,178078,Diesel,Automatic,Fourth Owner and Above,Sedan,19.1,1800,7,243058
-Maruti,2017,156256,CNG,Manual,Second Owner,Hatchback,13.1,1200,7,152283
-Maruti,2012,75001,CNG,Manual,Second Owner,Hatchback,19.4,1400,7,106528
-Volkswagen,2025,26726,Electric,Automatic,Second Owner,Sedan,11.4,1800,5,658250
-Kia,2011,30644,Petrol,Automatic,Third Owner,Hatchback,13.5,1400,7,257320
-Tata,2015,118164,Electric,Manual,First Owner,SUV,21.3,2500,7,249838
-Renault,2010,129307,Diesel,Manual,Fourth Owner and Above,Hatchback,16.7,2500,5,117995
-Ford,2022,76776,Electric,Automatic,Fourth Owner and Above,Hatchback,15.9,2200,7,395894
-Kia,2014,153828,CNG,Manual,First Owner,Sedan,20.3,1200,7,167420
-Toyota,2025,50712,Diesel,Manual,First Owner,Luxury,11.0,1200,7,979746
-Tata,2013,111897,Diesel,Manual,First Owner,Luxury,19.2,2000,7,277853
-Hyundai,2016,36308,Diesel,Automatic,Fourth Owner and Above,SUV,19.4,1600,5,208463
-Honda,2010,134614,Petrol,Manual,Second Owner,MPV,13.7,1600,4,216559
-BMW,2019,177076,Electric,Automatic,First Owner,Sedan,21.4,1600,7,489662
-Ford,2018,75860,Petrol,Manual,Third Owner,Hatchback,18.5,2200,5,195589
-Hyundai,2025,74530,Petrol,Manual,Fourth Owner and Above,SUV,10.6,1600,4,333725
-Hyundai,2015,21724,Electric,Manual,First Owner,MPV,23.2,2200,4,292575
-BMW,2014,97591,Diesel,Manual,Third Owner,MPV,22.6,2500,4,353737
-Maruti,2017,64059,CNG,Automatic,Second Owner,Hatchback,22.1,2500,4,178113
-Toyota,2015,43732,Electric,Manual,Third Owner,SUV,21.0,1200,5,265613
-Kia,2017,61662,Electric,Automatic,Third Owner,Sedan,13.1,2200,4,387591
-Hyundai,2012,9235,CNG,Automatic,Third Owner,SUV,11.6,1600,4,210611
-Hyundai,2011,116398,Electric,Automatic,Third Owner,Hatchback,18.5,2000,4,162935
-Volkswagen,2016,138293,Petrol,Automatic,First Owner,SUV,23.0,2000,7,316591
-Maruti,2021,175903,Petrol,Automatic,Third Owner,MPV,21.9,2200,5,205023
-Tata,2020,112217,CNG,Manual,Second Owner,MPV,19.3,1800,7,206938
-Ford,2019,57098,Petrol,Automatic,Third Owner,MPV,16.0,2000,7,413789
-Kia,2024,174713,Diesel,Automatic,Second Owner,MPV,11.2,2000,7,677114
-BMW,2012,40627,CNG,Manual,Second Owner,Sedan,10.3,1400,5,346415
-Honda,2024,106766,Diesel,Automatic,Fourth Owner and Above,MPV,13.4,2200,7,374234
-Honda,2023,148120,Diesel,Automatic,First Owner,Sedan,13.5,2500,4,486789
-Kia,2020,126433,Electric,Automatic,Second Owner,MPV,16.3,2500,4,558847
-Hyundai,2025,76901,CNG,Automatic,First Owner,Sedan,13.3,1600,5,452157
-Honda,2014,58086,Diesel,Automatic,Second Owner,Sedan,10.9,1800,5,356897
-Tata,2011,152913,Electric,Automatic,First Owner,Sedan,15.3,1200,5,193299
-Tata,2023,73548,Diesel,Automatic,Second Owner,Luxury,16.1,1200,5,422671
-Tata,2015,157161,Diesel,Manual,Fourth Owner and Above,MPV,17.9,1200,4,113130
-Ford,2024,87813,Petrol,Automatic,Fourth Owner and Above,Sedan,13.0,1600,5,367207
-Tata,2018,7081,CNG,Manual,Fourth Owner and Above,MPV,20.5,1200,5,105060
-Honda,2011,164879,Diesel,Manual,First Owner,Hatchback,12.1,1400,5,212472
-Volkswagen,2016,160831,CNG,Automatic,Second Owner,MPV,18.5,2200,7,196032
-Ford,2019,105980,Petrol,Automatic,Fourth Owner and Above,Hatchback,23.2,1400,4,149647
-Maruti,2013,141655,Petrol,Manual,Third Owner,SUV,16.0,1600,4,146642
-BMW,2010,96945,Electric,Manual,Fourth Owner and Above,MPV,18.9,2500,5,329016
-Tata,2015,116183,CNG,Automatic,Fourth Owner and Above,Luxury,21.6,2000,5,127464
-Maruti,2012,151382,Electric,Manual,Fourth Owner and Above,SUV,18.5,1800,5,119327
-BMW,2015,91217,Diesel,Automatic,Third Owner,MPV,13.9,2000,7,638988
-Renault,2010,108542,Diesel,Manual,Second Owner,Luxury,16.8,2500,4,239361
-Kia,2024,108011,Petrol,Automatic,Second Owner,Hatchback,19.7,1600,7,422113
-Kia,2021,73019,CNG,Automatic,Fourth Owner and Above,MPV,14.3,1400,4,258237
-BMW,2013,128929,Diesel,Manual,Second Owner,Luxury,13.9,2000,7,652946
-Honda,2016,81237,Diesel,Automatic,Second Owner,SUV,10.2,2000,4,384183
-Toyota,2019,152487,Electric,Manual,First Owner,Sedan,14.0,1800,5,350877
-Toyota,2018,130908,Petrol,Manual,Fourth Owner and Above,MPV,11.0,2200,7,233355
-Ford,2019,160942,Diesel,Manual,Fourth Owner and Above,Hatchback,18.3,2000,4,171750
-Tata,2024,151062,CNG,Automatic,Third Owner,MPV,18.7,2000,7,197346
-Maruti,2016,47564,Petrol,Manual,Second Owner,SUV,17.7,1400,4,209436
-Volkswagen,2025,76112,Petrol,Manual,Third Owner,SUV,19.8,1800,4,328290
-Hyundai,2016,71633,Petrol,Manual,Second Owner,MPV,21.6,1200,4,161802
-Hyundai,2019,107515,Petrol,Automatic,Third Owner,MPV,23.2,2000,7,241957
-Honda,2011,25940,CNG,Automatic,First Owner,MPV,13.2,2200,7,347697
-Toyota,2018,138043,Petrol,Manual,Fourth Owner and Above,Luxury,19.1,1600,4,237433
-Tata,2025,89374,Electric,Automatic,Fourth Owner and Above,Hatchback,14.5,1200,4,229695
-Kia,2019,84448,Petrol,Automatic,First Owner,MPV,13.5,1200,5,519277
-Toyota,2024,165219,Petrol,Manual,Third Owner,MPV,20.6,2200,5,297248
-Maruti,2018,129064,Diesel,Automatic,Fourth Owner and Above,Luxury,11.7,2200,7,385565
-Ford,2019,60903,Petrol,Automatic,First Owner,Luxury,23.9,1200,5,454962
-Ford,2025,125789,CNG,Automatic,Fourth Owner and Above,SUV,13.4,2000,4,285641
-Volkswagen,2014,135100,CNG,Automatic,Third Owner,Hatchback,13.7,1200,5,142383
-Volkswagen,2025,89147,Electric,Automatic,Third Owner,Sedan,17.7,2000,5,426789
-BMW,2016,13441,Electric,Manual,Fourth Owner and Above,Sedan,14.5,1800,7,534711
-Tata,2022,133672,Electric,Manual,Second Owner,Sedan,23.5,1600,4,221336
-Kia,2013,109473,Electric,Manual,Second Owner,Luxury,22.2,1400,4,287040
-Hyundai,2020,178778,Electric,Manual,Third Owner,Luxury,22.0,1800,5,268779
-Kia,2011,61634,Petrol,Manual,Third Owner,Luxury,20.5,1800,4,256542
-Honda,2024,87032,CNG,Manual,First Owner,Sedan,21.1,1600,5,255530
-Ford,2017,47893,Electric,Manual,Second Owner,Luxury,11.1,2500,5,656602
-Maruti,2025,169222,Diesel,Manual,Fourth Owner and Above,Luxury,13.6,1600,7,290981
-Kia,2019,92587,Diesel,Manual,Fourth Owner and Above,Luxury,23.8,1600,7,324432
-Hyundai,2024,29958,Diesel,Automatic,Fourth Owner and Above,SUV,13.3,2000,5,442334
-Hyundai,2010,160965,CNG,Manual,First Owner,MPV,20.4,2500,5,159992
-Maruti,2021,166691,Diesel,Automatic,Second Owner,Sedan,11.4,2200,7,324674
-Kia,2011,79361,CNG,Manual,First Owner,Luxury,14.6,1800,4,263777
-Renault,2021,128313,CNG,Manual,Third Owner,Luxury,23.5,1600,7,188612
-Honda,2024,148096,Diesel,Manual,Fourth Owner and Above,Hatchback,15.1,2500,5,214223
-Renault,2013,169391,CNG,Automatic,Fourth Owner and Above,MPV,23.2,1200,7,71982
-Toyota,2020,81217,Diesel,Manual,Fourth Owner and Above,Luxury,19.1,1200,4,216625
-Toyota,2019,142914,Petrol,Manual,Second Owner,MPV,11.9,1800,5,341467
-Renault,2023,130279,Diesel,Automatic,First Owner,Luxury,18.6,1600,4,435666
-Maruti,2024,98294,Diesel,Automatic,First Owner,MPV,17.6,2200,5,416779
-Hyundai,2016,170218,Electric,Manual,Second Owner,Hatchback,19.0,1200,4,173896
-Maruti,2014,155716,Diesel,Manual,Second Owner,Luxury,13.0,2500,4,273232
-Ford,2010,47743,Diesel,Manual,Third Owner,SUV,11.5,2500,4,247351
-BMW,2017,71564,CNG,Manual,Second Owner,Luxury,10.7,2200,5,609889
-Honda,2025,134078,CNG,Manual,Fourth Owner and Above,MPV,13.1,2000,4,244894
-Renault,2019,107281,Petrol,Manual,Fourth Owner and Above,MPV,16.0,1200,5,155971
-Kia,2012,35080,CNG,Manual,First Owner,Hatchback,13.9,2200,7,277507
-BMW,2022,27999,CNG,Automatic,Fourth Owner and Above,Luxury,21.1,1200,7,494327
-Renault,2016,90848,Electric,Manual,Fourth Owner and Above,MPV,21.6,1800,5,155986
-BMW,2023,126326,CNG,Automatic,Second Owner,SUV,10.9,2500,4,593612
-Honda,2021,109691,Petrol,Automatic,First Owner,Sedan,15.0,2200,5,484785
-Toyota,2019,153497,CNG,Automatic,First Owner,Luxury,17.1,1400,7,371443
-Honda,2021,152496,CNG,Manual,Third Owner,Luxury,13.2,1800,7,350358
-Volkswagen,2010,73636,CNG,Manual,Second Owner,Luxury,19.8,1600,5,173586
-Ford,2014,167982,Electric,Manual,Second Owner,Luxury,23.6,1200,7,267152
-Tata,2023,83693,CNG,Manual,Third Owner,MPV,20.1,2500,7,223245
-Toyota,2014,118159,Petrol,Manual,Third Owner,Sedan,19.3,1800,7,184886
-Hyundai,2016,31069,Petrol,Automatic,Fourth Owner and Above,Luxury,14.0,2200,7,367158
-Hyundai,2011,55588,Electric,Manual,First Owner,Sedan,14.2,1400,4,276098
-Hyundai,2020,48057,Petrol,Automatic,Fourth Owner and Above,Hatchback,11.8,2000,7,259166
-Renault,2021,6912,Electric,Manual,Fourth Owner and Above,Hatchback,16.4,1200,5,192579
-Volkswagen,2022,7467,CNG,Manual,Fourth Owner and Above,MPV,23.5,1400,7,175109
-BMW,2012,156369,Petrol,Manual,Fourth Owner and Above,MPV,15.6,1200,5,245287
-BMW,2017,141094,Diesel,Manual,First Owner,SUV,17.1,2500,5,560442
-Ford,2017,47481,Diesel,Automatic,Second Owner,Hatchback,18.4,2500,7,331333
-Kia,2024,41572,Electric,Automatic,Third Owner,Luxury,16.2,1800,5,790976
-Hyundai,2011,120466,Petrol,Automatic,Fourth Owner and Above,SUV,10.5,1600,5,163312
-Honda,2022,86286,Petrol,Automatic,Second Owner,MPV,18.5,2000,4,434056
-Kia,2013,66944,Petrol,Manual,First Owner,SUV,19.9,1800,7,342117
-Ford,2021,90700,CNG,Automatic,Fourth Owner and Above,SUV,19.5,1200,7,227876
-Honda,2020,174114,Electric,Automatic,Third Owner,Hatchback,23.5,2000,4,183531
-Volkswagen,2014,157986,CNG,Automatic,Second Owner,SUV,19.9,1200,5,160330
-BMW,2014,6779,Petrol,Automatic,Third Owner,Luxury,15.1,1400,4,523418
-Kia,2016,79540,Diesel,Manual,First Owner,Sedan,21.8,1200,7,320860
-Renault,2011,44532,Diesel,Automatic,Second Owner,SUV,12.5,2200,7,359828
-Ford,2024,118444,Electric,Automatic,Second Owner,Hatchback,18.5,2500,7,579436
-Maruti,2017,179814,Electric,Manual,Third Owner,SUV,23.3,1800,5,174640
-Tata,2023,15678,Diesel,Manual,Third Owner,Sedan,19.0,2500,5,291138
-Honda,2013,119786,Petrol,Manual,Third Owner,SUV,22.7,1400,5,128133
-Maruti,2024,105928,Petrol,Automatic,First Owner,SUV,17.0,1400,5,482077
-BMW,2017,40285,CNG,Manual,Third Owner,Hatchback,11.9,1600,5,324185
-Ford,2025,69088,Petrol,Manual,First Owner,MPV,13.0,1400,7,703506
-Volkswagen,2023,33941,CNG,Manual,Third Owner,Hatchback,10.7,1800,7,310727
-Kia,2012,39637,Electric,Manual,Second Owner,Hatchback,14.1,1200,7,294693
-Volkswagen,2023,139903,Petrol,Automatic,First Owner,Sedan,17.6,2500,7,478835
-Tata,2025,6257,Electric,Automatic,Third Owner,Hatchback,15.0,1200,5,323916
-Honda,2020,170505,Petrol,Automatic,Third Owner,Sedan,12.5,2500,7,331994
-Kia,2015,78924,Petrol,Automatic,First Owner,Sedan,12.8,2500,4,477425
-BMW,2019,11599,Electric,Automatic,Third Owner,Luxury,20.5,1400,5,689041
-Toyota,2020,106863,Petrol,Automatic,Fourth Owner and Above,SUV,20.4,1800,5,278474
-Kia,2025,22690,CNG,Manual,Fourth Owner and Above,SUV,16.0,2500,4,342224
-BMW,2013,118894,CNG,Automatic,Third Owner,Hatchback,18.4,1800,4,220981
-BMW,2024,169633,CNG,Automatic,Third Owner,Hatchback,23.7,1200,4,244775
-Tata,2021,161271,Diesel,Manual,Second Owner,Luxury,19.5,1800,4,233762
-Maruti,2021,119944,Electric,Manual,Second Owner,SUV,23.3,1600,5,276716
-Volkswagen,2014,172278,CNG,Automatic,Third Owner,Luxury,13.9,1200,4,190995
-Kia,2022,118987,Petrol,Automatic,Third Owner,Luxury,13.0,2000,5,585165
-Kia,2016,47260,Diesel,Manual,Fourth Owner and Above,Hatchback,22.6,1800,4,173386
-BMW,2021,169169,CNG,Automatic,Second Owner,Hatchback,12.4,1600,7,395156
-Maruti,2014,147233,Electric,Manual,Third Owner,Sedan,18.0,1800,7,159111
-Honda,2012,109330,Electric,Automatic,Fourth Owner and Above,SUV,21.5,1200,4,187211
-Honda,2024,35825,CNG,Manual,Second Owner,MPV,16.1,2500,4,401931
-Renault,2014,61105,Diesel,Manual,Third Owner,SUV,14.8,2000,5,229611
-Hyundai,2016,163068,CNG,Manual,Third Owner,Luxury,17.5,2000,7,175598
-Volkswagen,2014,23292,CNG,Manual,First Owner,Sedan,10.6,2200,7,281234
-Maruti,2023,170272,Petrol,Automatic,Third Owner,Luxury,23.4,1800,4,269425
-Tata,2019,117239,Petrol,Manual,Second Owner,MPV,15.8,1800,4,206457
-Ford,2020,99134,CNG,Automatic,Second Owner,SUV,17.2,1200,5,254853
-Honda,2018,15265,Diesel,Manual,First Owner,MPV,14.1,1800,7,478570
-Ford,2020,132617,CNG,Manual,Second Owner,Luxury,23.9,1800,5,264393
-Kia,2010,58398,Electric,Automatic,Second Owner,Hatchback,18.2,1200,4,223684
-Volkswagen,2025,37110,Petrol,Manual,Fourth Owner and Above,SUV,22.4,2200,5,311311
-BMW,2011,147024,Petrol,Manual,Third Owner,MPV,14.0,1800,7,329731
-Renault,2018,105259,Petrol,Manual,First Owner,Luxury,15.2,1600,7,403609
-Ford,2016,12201,Electric,Manual,First Owner,Luxury,11.9,1600,5,627728
-Ford,2014,163611,CNG,Manual,Fourth Owner and Above,SUV,20.4,1600,7,115160
-Renault,2025,98562,CNG,Automatic,First Owner,Luxury,14.6,1200,5,413923
-Toyota,2025,46698,Diesel,Manual,Fourth Owner and Above,SUV,17.3,2200,7,479915
-Tata,2014,6964,Petrol,Manual,Second Owner,Sedan,16.2,1800,4,189010
-Maruti,2023,137969,Electric,Manual,Second Owner,Luxury,12.9,1600,7,524560
-Tata,2020,179174,Electric,Automatic,Third Owner,Sedan,20.8,2200,7,239499
-Hyundai,2025,60947,Diesel,Automatic,Third Owner,Sedan,23.2,1600,5,323929
-Kia,2020,33948,CNG,Automatic,Third Owner,MPV,18.0,2000,5,346737
-Tata,2021,22717,CNG,Manual,Third Owner,Sedan,14.8,1800,7,193808
-Kia,2016,30633,CNG,Automatic,Second Owner,Sedan,18.6,2000,4,235581
-Renault,2017,88584,Petrol,Manual,Fourth Owner and Above,Sedan,20.0,1200,7,134379
-Toyota,2015,77299,Electric,Automatic,Second Owner,MPV,14.5,2200,4,458913
-Honda,2017,48081,Petrol,Manual,Fourth Owner and Above,Luxury,23.1,1200,5,210954
-Ford,2019,89829,Petrol,Automatic,First Owner,Hatchback,14.0,2200,7,451781
-Ford,2024,44596,Diesel,Manual,Third Owner,SUV,20.2,2200,5,437474
-Toyota,2020,114119,Diesel,Manual,Fourth Owner and Above,SUV,17.2,1200,5,233762
-Ford,2014,70363,CNG,Manual,First Owner,MPV,15.4,1800,5,284304
-Hyundai,2010,177056,CNG,Manual,First Owner,SUV,11.7,1600,4,153645
-Renault,2019,59443,CNG,Automatic,Second Owner,Hatchback,23.4,1800,4,133760
-Volkswagen,2021,158189,Electric,Manual,Second Owner,MPV,22.2,1200,7,273460
-BMW,2012,152130,Petrol,Manual,Second Owner,Luxury,17.5,1400,5,434385
-Kia,2013,16584,Electric,Manual,Fourth Owner and Above,Sedan,16.3,2000,5,246182
-Toyota,2024,2790,Petrol,Automatic,Third Owner,SUV,20.4,2000,4,359248
-BMW,2012,10319,Petrol,Manual,Fourth Owner and Above,Luxury,14.0,1400,4,410866
-Tata,2021,23037,Electric,Automatic,Fourth Owner and Above,MPV,19.6,2200,7,279526
-BMW,2013,2910,Electric,Manual,Second Owner,Sedan,20.6,1600,5,453536
-Renault,2023,122750,Electric,Manual,Second Owner,Luxury,14.8,1600,4,450053
-Honda,2011,19639,Petrol,Manual,Second Owner,MPV,11.4,1200,5,271625
-Toyota,2017,143494,Electric,Automatic,Second Owner,Hatchback,13.0,2500,4,303093
-Hyundai,2017,81105,CNG,Automatic,Second Owner,Luxury,22.3,2200,7,267753
-Hyundai,2018,14290,Diesel,Automatic,Fourth Owner and Above,Hatchback,23.6,2200,7,198922
-Renault,2020,100686,Electric,Manual,Third Owner,MPV,12.6,2000,5,257007
-Maruti,2019,111185,Electric,Manual,Fourth Owner and Above,Sedan,17.8,1400,5,155674
-Maruti,2020,142413,Electric,Automatic,First Owner,Hatchback,20.1,1400,4,227136
-Volkswagen,2011,56759,Diesel,Manual,Fourth Owner and Above,Hatchback,22.2,1600,5,128447
-Toyota,2016,160440,Petrol,Automatic,Second Owner,Sedan,19.9,1800,4,215764
-Hyundai,2022,96278,CNG,Automatic,Third Owner,MPV,17.2,1800,5,209760
-Kia,2020,13984,CNG,Automatic,Fourth Owner and Above,Sedan,17.9,1400,7,218290
-Hyundai,2023,62298,Diesel,Manual,Third Owner,SUV,15.3,2500,4,375085
-BMW,2018,94320,Electric,Automatic,Second Owner,MPV,12.4,2200,7,908485
-Renault,2011,3673,Petrol,Manual,First Owner,Luxury,15.8,2500,7,333874
-Ford,2010,163961,Electric,Automatic,First Owner,Sedan,18.9,2000,5,280269
-Toyota,2010,140783,Electric,Manual,First Owner,Luxury,20.1,2000,5,267368
-Tata,2015,52313,Petrol,Manual,Second Owner,Hatchback,18.7,1600,5,147497
-Tata,2012,61207,Electric,Automatic,Second Owner,SUV,14.2,2500,4,328197
-Toyota,2012,16710,Electric,Automatic,Fourth Owner and Above,MPV,18.9,2200,4,214121
-Tata,2020,57421,Petrol,Manual,Second Owner,Luxury,22.6,2200,7,325313
-Toyota,2012,6104,Petrol,Manual,Third Owner,SUV,23.5,2000,4,199018
-Tata,2012,179480,Diesel,Manual,Fourth Owner and Above,SUV,22.6,1600,5,100157
-Ford,2012,116580,CNG,Manual,First Owner,Luxury,13.3,1200,5,265744
-Volkswagen,2022,130608,Petrol,Automatic,Fourth Owner and Above,SUV,13.2,2000,5,299535
-Volkswagen,2022,23505,CNG,Manual,First Owner,Hatchback,13.8,1800,7,369854
-Ford,2022,3361,CNG,Manual,First Owner,SUV,23.2,1800,5,347268
-Honda,2014,148010,Diesel,Automatic,Fourth Owner and Above,Hatchback,17.8,1800,4,120759
-BMW,2012,78506,CNG,Automatic,First Owner,Luxury,15.8,2500,4,593822
-Renault,2017,38396,Diesel,Automatic,Second Owner,Luxury,13.8,1600,5,350355
-Ford,2023,22164,Electric,Automatic,Fourth Owner and Above,SUV,15.1,1400,7,526106
-Volkswagen,2016,3774,Petrol,Manual,Third Owner,MPV,23.3,1600,7,206107
-BMW,2024,86060,Electric,Manual,Third Owner,SUV,18.4,2200,4,663633
-Ford,2022,87429,CNG,Automatic,Second Owner,SUV,15.3,2500,5,394810
-Volkswagen,2016,56958,Diesel,Manual,Fourth Owner and Above,Luxury,16.1,1600,7,249104
-Tata,2025,174664,CNG,Manual,Third Owner,Sedan,12.2,1800,5,162164
-Volkswagen,2025,96248,Electric,Automatic,First Owner,Luxury,19.8,2500,7,936432
-Honda,2013,149644,CNG,Manual,First Owner,Sedan,23.8,2200,7,149857
-BMW,2023,60196,Petrol,Manual,Third Owner,Hatchback,17.1,2000,7,533483
-Volkswagen,2017,156295,CNG,Automatic,Fourth Owner and Above,MPV,19.7,1400,5,145575
-Kia,2013,39139,Electric,Manual,First Owner,SUV,14.9,1600,5,475907
-Renault,2025,120606,Electric,Manual,Fourth Owner and Above,SUV,14.5,1600,4,287699
-Honda,2010,137264,Petrol,Manual,Second Owner,SUV,12.4,1400,5,217984
-Kia,2017,105699,Diesel,Manual,Fourth Owner and Above,MPV,10.4,2000,4,268696
-Tata,2022,18400,Diesel,Manual,Third Owner,Hatchback,18.1,2500,7,251178
-BMW,2016,140337,Petrol,Automatic,Fourth Owner and Above,MPV,23.5,1600,7,270437
-Tata,2013,178577,CNG,Automatic,Second Owner,SUV,19.9,1600,7,146347
-Ford,2020,49984,Diesel,Automatic,First Owner,Hatchback,15.2,1400,7,447590
-Volkswagen,2014,129577,Electric,Automatic,Second Owner,Luxury,18.9,2200,7,488478
-Ford,2015,84465,CNG,Manual,Second Owner,MPV,21.8,2000,4,192945
-Toyota,2025,109252,Diesel,Automatic,Fourth Owner and Above,Sedan,19.6,1800,7,382909
-Kia,2015,10570,Petrol,Manual,Third Owner,Hatchback,13.8,2000,5,234357
-Kia,2025,144372,Petrol,Manual,Third Owner,Luxury,21.5,1600,7,471030
-Toyota,2024,173356,Diesel,Automatic,First Owner,Luxury,20.5,1600,4,491688
-BMW,2012,156120,Petrol,Manual,Second Owner,MPV,19.6,2500,7,390105
-Tata,2015,17560,Diesel,Manual,Second Owner,Luxury,18.0,2000,5,321077
-Ford,2020,37543,CNG,Automatic,First Owner,SUV,23.5,2500,5,396434
-Hyundai,2014,66894,Diesel,Manual,Third Owner,Sedan,20.7,2200,5,180437
-Volkswagen,2018,168101,Electric,Automatic,First Owner,MPV,21.1,2500,4,325713
-Hyundai,2021,26416,Electric,Automatic,First Owner,MPV,20.2,1800,7,577277
-BMW,2012,57535,Electric,Manual,Fourth Owner and Above,Luxury,16.9,1600,5,398447
-Volkswagen,2014,14043,Electric,Automatic,First Owner,Luxury,11.4,2500,5,598659
-Ford,2024,36580,Petrol,Automatic,Second Owner,MPV,22.4,1600,4,449871
-Hyundai,2012,176196,CNG,Manual,Third Owner,SUV,22.7,1400,4,82259
-Hyundai,2017,57947,Petrol,Manual,First Owner,MPV,16.7,1400,7,293586
-Kia,2010,36648,CNG,Manual,Fourth Owner and Above,Hatchback,16.7,1400,5,98538
-Honda,2013,102328,CNG,Automatic,Second Owner,SUV,20.8,2500,4,208191
-Ford,2012,94061,Petrol,Manual,Fourth Owner and Above,Luxury,20.1,2200,7,201624
-Tata,2024,34284,Petrol,Manual,Second Owner,Sedan,18.3,1800,5,342636
-BMW,2014,147069,CNG,Manual,Second Owner,Sedan,18.4,2200,7,271757
-Toyota,2019,171389,Diesel,Automatic,Third Owner,Sedan,10.8,2500,4,314407
-Honda,2017,84961,Petrol,Manual,Third Owner,MPV,11.8,2500,7,328598
-Renault,2015,5615,Petrol,Manual,First Owner,MPV,13.7,1200,4,275704
-Tata,2019,23607,Electric,Automatic,Fourth Owner and Above,Luxury,19.0,2000,7,321095
-Honda,2019,104427,Diesel,Manual,Third Owner,Hatchback,18.2,2500,7,273984
-Honda,2019,24600,Diesel,Manual,Second Owner,MPV,22.9,1200,5,276821
-Toyota,2019,4975,Petrol,Manual,Second Owner,Sedan,12.3,1600,7,412736
-Hyundai,2015,9695,Diesel,Automatic,First Owner,SUV,14.7,1800,5,435389
-Hyundai,2012,132969,Electric,Automatic,First Owner,MPV,22.0,1400,5,211360
-Honda,2013,66107,Petrol,Manual,First Owner,Sedan,10.6,1600,5,334092
-Ford,2011,67080,Electric,Manual,Third Owner,Luxury,15.8,2200,5,315551
-Honda,2021,137207,Petrol,Manual,Second Owner,Hatchback,23.7,1800,4,203229
-Hyundai,2019,98709,Petrol,Automatic,First Owner,SUV,12.8,2000,5,474383
-Maruti,2024,41470,Electric,Manual,Second Owner,SUV,10.1,1800,4,475804
-BMW,2010,29249,Petrol,Automatic,Third Owner,SUV,12.9,1400,5,428210
-Toyota,2014,138251,Petrol,Manual,Second Owner,SUV,15.8,1600,5,275997
-Honda,2013,157161,Diesel,Automatic,First Owner,Luxury,17.9,1800,7,462030
-Maruti,2019,85376,CNG,Automatic,Third Owner,SUV,16.3,1400,4,210058
-Ford,2013,124173,Petrol,Manual,Fourth Owner and Above,Sedan,14.4,1200,7,154051
-Maruti,2024,25703,Electric,Automatic,First Owner,SUV,12.2,2200,5,840836
-Volkswagen,2011,67069,CNG,Manual,First Owner,Sedan,23.6,1800,7,132724
-Hyundai,2018,147739,Petrol,Automatic,Fourth Owner and Above,Sedan,20.5,1400,4,134747
-Ford,2013,53939,Petrol,Manual,Second Owner,Hatchback,21.5,1600,7,209077
-Honda,2018,171341,Petrol,Manual,Second Owner,Hatchback,16.2,1400,4,200404
-BMW,2013,152440,Electric,Manual,Second Owner,Hatchback,16.1,2200,5,369813
-Tata,2023,74084,CNG,Manual,Second Owner,Sedan,13.9,1400,4,212713
-Volkswagen,2017,17985,Electric,Automatic,Fourth Owner and Above,SUV,11.2,1800,4,335436
-Renault,2017,127746,Petrol,Automatic,Third Owner,Luxury,17.6,1800,5,270385
-Renault,2020,85591,CNG,Manual,First Owner,MPV,18.4,1200,5,159433
-Kia,2021,66974,Diesel,Manual,First Owner,Luxury,19.2,1600,7,690772
-Toyota,2017,48163,Electric,Automatic,Second Owner,Luxury,13.3,1600,7,705667
-Volkswagen,2010,144114,Diesel,Manual,Fourth Owner and Above,SUV,14.3,1800,4,127141
-Maruti,2017,162991,Electric,Manual,Third Owner,Hatchback,12.8,1400,5,185790
-BMW,2011,139965,Diesel,Manual,First Owner,Hatchback,22.0,1200,5,268111
-Tata,2013,43288,CNG,Automatic,Second Owner,SUV,20.3,1800,7,220012
-BMW,2015,101191,CNG,Manual,Second Owner,Luxury,14.3,2200,5,417813
-Toyota,2022,162269,Petrol,Manual,Third Owner,Luxury,13.1,2000,4,413636
-Ford,2020,46010,Diesel,Automatic,Third Owner,Hatchback,18.9,1200,7,313315
-BMW,2024,19771,CNG,Manual,Second Owner,Hatchback,14.9,2500,4,571064
-Toyota,2022,131258,Electric,Manual,Fourth Owner and Above,MPV,22.3,1600,7,242640
-Kia,2017,79308,Electric,Manual,First Owner,Sedan,10.3,1600,4,379668
-Ford,2022,157721,Petrol,Manual,Third Owner,Sedan,23.8,1800,7,181360
-Ford,2023,55883,Petrol,Manual,Third Owner,Sedan,23.6,1800,7,285704
-Renault,2018,15011,CNG,Manual,First Owner,SUV,15.5,2000,5,224091
-BMW,2010,54343,Petrol,Automatic,Fourth Owner and Above,MPV,11.4,1400,4,336769
-Honda,2025,130213,CNG,Automatic,Fourth Owner and Above,Hatchback,22.5,1600,4,157829
-Tata,2015,118857,Electric,Automatic,Second Owner,SUV,10.6,1800,5,304576
-Hyundai,2011,143937,Petrol,Manual,Third Owner,Sedan,15.8,2500,7,161733
-Toyota,2022,126849,Electric,Automatic,Second Owner,Luxury,14.2,1800,7,618626
-Volkswagen,2014,57545,Electric,Manual,Second Owner,Hatchback,21.3,1400,4,179833
-Tata,2016,24813,CNG,Automatic,First Owner,Sedan,15.4,1800,7,243280
-Hyundai,2024,41227,Electric,Manual,Fourth Owner and Above,Hatchback,12.1,2000,7,396162
-Honda,2013,109712,Petrol,Automatic,Third Owner,Luxury,13.7,2200,5,337106
-Kia,2011,164069,CNG,Automatic,Second Owner,Sedan,18.5,2200,5,152748
-BMW,2017,7303,Electric,Automatic,Third Owner,Hatchback,14.7,2500,5,577130
-Kia,2013,86113,Diesel,Automatic,Fourth Owner and Above,Sedan,13.8,1800,7,282895
-Maruti,2024,16734,Electric,Automatic,Third Owner,Sedan,17.2,1400,4,331880
-Renault,2022,54619,Petrol,Manual,Second Owner,Sedan,21.7,1400,4,191765
-BMW,2016,168568,CNG,Automatic,Fourth Owner and Above,SUV,22.9,2200,4,186023
-Kia,2024,44864,Electric,Automatic,Third Owner,Sedan,21.7,1600,7,535946
-Honda,2019,152014,Electric,Manual,Second Owner,Hatchback,20.9,1400,4,208016
-Maruti,2018,36685,Petrol,Manual,Fourth Owner and Above,MPV,19.1,2000,4,154928
-Volkswagen,2019,122323,Electric,Automatic,Third Owner,SUV,13.5,1800,5,389616
-Volkswagen,2022,149182,Petrol,Manual,Third Owner,Luxury,19.1,2000,5,284903
-Honda,2025,74583,CNG,Automatic,Third Owner,Hatchback,13.7,2200,7,330721
-Ford,2017,8672,Electric,Automatic,Second Owner,Hatchback,19.2,1600,5,391117
-Tata,2022,142151,Diesel,Automatic,Second Owner,Hatchback,18.9,1800,7,254879
-Hyundai,2015,125412,Diesel,Automatic,First Owner,Luxury,11.8,1600,7,547749
-Ford,2020,82500,Diesel,Automatic,Second Owner,Hatchback,15.9,1600,5,320608
-Hyundai,2024,125789,Electric,Manual,First Owner,Hatchback,22.5,2000,4,335108
-Tata,2019,54506,Petrol,Manual,Second Owner,MPV,14.8,2000,5,246219
-Ford,2012,168330,CNG,Manual,Third Owner,MPV,10.8,1800,5,143291
-Ford,2015,168064,Petrol,Manual,Fourth Owner and Above,MPV,16.0,1800,5,157684
-Toyota,2016,6696,Petrol,Automatic,Second Owner,SUV,19.5,2200,7,389006
-BMW,2019,45783,Petrol,Automatic,Third Owner,Sedan,10.9,1200,5,602818
-Kia,2020,96175,Diesel,Automatic,Fourth Owner and Above,MPV,20.5,1400,5,222538
-Maruti,2014,98099,Petrol,Manual,First Owner,Sedan,20.0,2500,4,189010
-Hyundai,2011,14644,Petrol,Manual,First Owner,Luxury,19.7,1800,5,292416
-Renault,2018,80935,Diesel,Manual,First Owner,MPV,15.9,1200,7,289186
-Volkswagen,2014,31887,Petrol,Manual,Third Owner,MPV,21.0,1800,4,185138
-Hyundai,2016,12329,Electric,Automatic,Second Owner,SUV,17.7,1400,7,476695
-BMW,2017,152510,Petrol,Manual,First Owner,Hatchback,19.4,1400,4,332297
-Honda,2013,71238,Diesel,Automatic,Third Owner,SUV,16.5,1200,4,259138
-Hyundai,2021,14029,Electric,Manual,First Owner,SUV,10.1,1400,7,668346
-BMW,2021,91842,CNG,Manual,Third Owner,MPV,12.6,1800,5,476014
-Hyundai,2022,36737,Electric,Manual,First Owner,MPV,19.7,1200,4,327001
-Volkswagen,2025,96004,Electric,Manual,Fourth Owner and Above,Luxury,18.6,2500,7,565664
-Ford,2025,14051,Petrol,Automatic,Fourth Owner and Above,MPV,10.9,2200,5,444992
-Renault,2017,128334,Petrol,Automatic,Second Owner,SUV,14.8,2200,7,291242
-Renault,2011,45359,Diesel,Automatic,Fourth Owner and Above,Hatchback,11.0,1800,5,144059
-Hyundai,2011,63603,Diesel,Automatic,Fourth Owner and Above,Luxury,11.1,1800,7,311862
-Kia,2024,28907,Petrol,Automatic,First Owner,SUV,15.6,1200,7,751312
-Honda,2019,97248,Diesel,Automatic,Third Owner,Luxury,21.6,2500,4,394424
-BMW,2025,174729,Electric,Manual,First Owner,SUV,13.1,1600,5,1003389
-Hyundai,2021,38817,Petrol,Manual,Fourth Owner and Above,Hatchback,21.5,2200,7,191434
-Hyundai,2016,121811,Petrol,Automatic,Second Owner,Sedan,21.5,1400,7,204447
-Tata,2011,174610,Petrol,Automatic,Fourth Owner and Above,Luxury,18.3,2000,4,160010
-Toyota,2011,153664,Electric,Automatic,Second Owner,Luxury,12.4,2500,4,367734
-Volkswagen,2020,73721,Electric,Automatic,Second Owner,Luxury,15.6,1600,5,552098
-Ford,2014,54661,CNG,Automatic,Second Owner,MPV,12.9,2200,5,318136
-Ford,2015,149398,CNG,Manual,Third Owner,Luxury,16.7,2000,7,244809
-Renault,2019,101842,Petrol,Manual,First Owner,MPV,12.0,2200,4,267284
-Ford,2019,55477,Diesel,Manual,Third Owner,SUV,20.6,1200,5,282426
-Honda,2017,176193,Electric,Manual,Third Owner,Luxury,10.7,1800,5,340795
-BMW,2011,61126,CNG,Manual,Fourth Owner and Above,Hatchback,22.8,2200,7,176867
-Volkswagen,2016,21521,CNG,Automatic,Second Owner,Sedan,12.6,1400,7,283760
-Tata,2011,44186,CNG,Automatic,Second Owner,MPV,18.2,1600,4,140456
-Ford,2011,130594,CNG,Manual,Third Owner,Sedan,21.1,2000,5,97450
-BMW,2017,144365,Petrol,Manual,Fourth Owner and Above,Sedan,17.5,1200,5,212676
-Maruti,2020,164078,CNG,Automatic,Second Owner,SUV,17.4,2000,7,207015
-BMW,2024,101974,Diesel,Manual,Third Owner,Sedan,22.8,1200,5,359293
-Hyundai,2010,13495,CNG,Automatic,Fourth Owner and Above,Luxury,14.2,2200,4,186807
-Honda,2013,177724,Petrol,Manual,Second Owner,Sedan,18.8,1400,7,169091
-Honda,2016,8226,Electric,Manual,Second Owner,Luxury,16.4,1600,4,372768
-Toyota,2015,108858,Petrol,Manual,Third Owner,SUV,15.4,2200,5,242172
-Toyota,2022,21028,Petrol,Manual,First Owner,Hatchback,15.0,2000,4,366844
-Hyundai,2012,175204,Electric,Automatic,Fourth Owner and Above,SUV,10.4,1400,7,205644
-Tata,2019,147103,CNG,Automatic,First Owner,Sedan,22.2,1400,4,122822
-Volkswagen,2022,92138,Petrol,Automatic,Second Owner,Luxury,13.0,2200,7,587881
-Ford,2017,49541,CNG,Manual,First Owner,Luxury,19.4,2000,4,351364
-Renault,2024,67716,Petrol,Automatic,First Owner,Luxury,11.4,2200,7,740781
-BMW,2021,164402,Diesel,Manual,Third Owner,Sedan,11.0,1400,5,434398
-BMW,2019,114278,Diesel,Automatic,Third Owner,Luxury,12.4,1600,4,736606
-Tata,2018,123332,Diesel,Automatic,Fourth Owner and Above,SUV,16.2,2500,5,221945
-Honda,2015,143195,Petrol,Automatic,Second Owner,Luxury,12.8,2200,7,390231
-Honda,2010,11609,Petrol,Automatic,Second Owner,Luxury,17.7,2000,7,403157
-Ford,2021,123818,Diesel,Automatic,Second Owner,MPV,17.0,1200,5,354430
-Toyota,2017,43739,Diesel,Manual,Fourth Owner and Above,Luxury,12.5,2000,7,444294
-Ford,2025,62751,Petrol,Manual,Fourth Owner and Above,SUV,10.9,1600,4,316112
-Maruti,2021,12460,Electric,Automatic,First Owner,MPV,23.7,1600,4,390195
-Renault,2018,97760,Diesel,Automatic,Fourth Owner and Above,SUV,18.2,2500,4,203060
-Tata,2017,129627,Electric,Automatic,Third Owner,Luxury,21.1,2000,4,251271
-Ford,2024,57447,Diesel,Manual,Third Owner,Sedan,12.1,1400,5,405706
-Honda,2017,179007,CNG,Manual,Fourth Owner and Above,MPV,16.7,1400,7,116689
-Tata,2010,37317,Petrol,Manual,Second Owner,Sedan,18.8,1200,7,140248
-Ford,2018,24478,Electric,Manual,Third Owner,Sedan,13.0,2000,5,407397
-Ford,2017,45967,Diesel,Manual,Third Owner,MPV,20.1,1600,5,256473
-Honda,2017,6341,Electric,Manual,First Owner,MPV,12.8,2500,7,649921
-Ford,2013,26429,Electric,Manual,First Owner,Sedan,16.8,1400,7,367260
-Toyota,2023,140888,Electric,Automatic,First Owner,Luxury,16.0,2500,5,875598
-Tata,2021,68720,Petrol,Automatic,Second Owner,Luxury,16.7,1400,4,332082
-Renault,2023,153515,Diesel,Manual,First Owner,SUV,17.3,2000,4,293274
-Maruti,2020,113692,CNG,Manual,Second Owner,MPV,19.1,1600,5,198819
-Tata,2021,110325,CNG,Automatic,Second Owner,Luxury,17.7,2000,5,261468
-Renault,2025,38193,CNG,Automatic,Fourth Owner and Above,SUV,22.0,2200,4,214868
-Kia,2015,146330,Diesel,Automatic,Third Owner,Hatchback,18.6,2200,7,216450
-Tata,2010,25105,Diesel,Automatic,Fourth Owner and Above,Hatchback,10.9,1400,5,130893
-Toyota,2022,169848,CNG,Manual,Second Owner,MPV,16.9,1200,4,225583
-Renault,2019,178691,Petrol,Manual,Second Owner,Sedan,10.5,1400,7,182990
-Ford,2012,108286,Electric,Automatic,Fourth Owner and Above,SUV,18.2,2000,4,237771
-Honda,2012,74484,CNG,Automatic,Third Owner,Luxury,13.2,1400,5,269907
-Volkswagen,2010,148441,Diesel,Automatic,First Owner,SUV,11.0,1600,5,353627
-Renault,2018,149631,CNG,Automatic,Fourth Owner and Above,Luxury,16.8,1400,5,171353
-Kia,2024,69585,Petrol,Automatic,First Owner,Luxury,10.9,2200,4,1000239
-Maruti,2020,67079,CNG,Manual,Third Owner,MPV,14.0,1800,7,241324
-BMW,2012,94677,Diesel,Automatic,Third Owner,Luxury,13.1,2000,5,526565
-Maruti,2025,56205,Diesel,Manual,Third Owner,Sedan,13.2,2500,4,403527
-BMW,2014,162911,Petrol,Manual,Fourth Owner and Above,Hatchback,10.1,2500,7,351670
-Kia,2021,130661,CNG,Automatic,Third Owner,Luxury,12.6,2500,7,450406
-Maruti,2014,133720,Electric,Automatic,First Owner,Hatchback,14.9,2500,7,353309
-Kia,2013,5098,Electric,Automatic,First Owner,Luxury,19.4,1800,7,571995
-BMW,2018,125560,CNG,Manual,Third Owner,Sedan,23.4,1600,5,184152
-Tata,2016,75303,CNG,Automatic,Fourth Owner and Above,MPV,16.3,2000,4,156249
-Maruti,2013,53396,Diesel,Automatic,Fourth Owner and Above,SUV,12.0,2200,4,225759
-Toyota,2015,129564,Electric,Manual,Third Owner,MPV,14.2,2000,7,261321
-Honda,2015,167114,Diesel,Automatic,Fourth Owner and Above,Hatchback,11.3,2200,5,179959
-BMW,2018,94036,Petrol,Automatic,First Owner,SUV,22.1,2000,4,550143
-Renault,2015,119160,CNG,Automatic,Fourth Owner and Above,SUV,22.5,1800,7,105127
-Ford,2015,22738,Electric,Automatic,First Owner,SUV,12.3,1400,5,507003
-Hyundai,2018,97201,Electric,Automatic,Fourth Owner and Above,Luxury,20.5,2000,5,290760
-Ford,2010,57200,Diesel,Automatic,First Owner,Sedan,12.3,1200,4,257978
-Kia,2011,70800,Electric,Manual,First Owner,Hatchback,18.7,1200,7,316667
-Tata,2019,166228,Diesel,Automatic,Fourth Owner and Above,Sedan,11.8,2000,4,154992
-BMW,2020,37419,Electric,Automatic,Fourth Owner and Above,MPV,23.6,2200,7,483762
-Volkswagen,2024,128262,Electric,Automatic,Third Owner,Luxury,17.6,2500,4,524205
-BMW,2023,2024,Diesel,Automatic,First Owner,SUV,17.3,2500,4,1069317
-Kia,2010,114836,Electric,Automatic,First Owner,MPV,21.2,2000,4,338055
-Renault,2021,67508,Electric,Automatic,Fourth Owner and Above,Sedan,12.3,2200,7,314135
-Tata,2017,137426,Petrol,Automatic,Second Owner,SUV,20.7,2000,7,257634
-Hyundai,2018,37815,Diesel,Manual,Second Owner,MPV,14.1,2200,5,378922
-Hyundai,2025,15010,CNG,Manual,Second Owner,Sedan,23.6,1200,4,241642
-Hyundai,2018,25644,Electric,Manual,Second Owner,Sedan,12.1,1800,4,333904
-Hyundai,2025,23030,Electric,Manual,Third Owner,SUV,21.8,1400,4,315594
-Tata,2012,67556,Electric,Manual,Second Owner,Luxury,21.4,2500,4,223071
-Maruti,2022,122805,Diesel,Manual,Second Owner,MPV,20.3,1200,7,283855
-Maruti,2025,166931,CNG,Automatic,Second Owner,MPV,20.2,2200,7,293372
-Hyundai,2025,176770,Diesel,Automatic,First Owner,SUV,13.0,1200,4,476786
-BMW,2010,65724,CNG,Manual,Fourth Owner and Above,Sedan,10.1,1200,7,249464
-Kia,2014,133050,Petrol,Manual,Second Owner,SUV,11.3,2000,5,371912
-Toyota,2011,129885,Diesel,Manual,Second Owner,SUV,13.3,2000,7,328918
-Kia,2016,67718,Electric,Automatic,Second Owner,Hatchback,22.6,1800,7,325713
-Hyundai,2025,124786,Diesel,Automatic,Third Owner,Sedan,13.9,2500,7,536100
-Renault,2015,71035,Diesel,Automatic,Third Owner,Hatchback,17.6,1800,4,174882
-Renault,2022,86068,Petrol,Automatic,Second Owner,Sedan,20.1,2200,7,339250
-Maruti,2025,109427,Diesel,Automatic,Third Owner,Luxury,19.0,1200,4,365925
-Honda,2011,30063,Diesel,Manual,Second Owner,Sedan,16.8,1200,4,208415
-Tata,2025,59861,CNG,Manual,Third Owner,Luxury,18.5,1200,4,267412
-Maruti,2025,148281,Electric,Manual,Third Owner,Hatchback,20.4,1800,5,251613
-Toyota,2018,22430,Petrol,Manual,Third Owner,Luxury,23.2,2000,4,243463
-Maruti,2022,148387,Diesel,Manual,Second Owner,Sedan,20.5,1800,7,222038
-Volkswagen,2021,49289,Electric,Manual,Second Owner,MPV,17.7,2000,5,436146
-Renault,2024,110093,CNG,Automatic,Third Owner,SUV,20.7,1800,7,215059
-Maruti,2016,119309,CNG,Automatic,Fourth Owner and Above,MPV,23.4,1200,7,91535
-Hyundai,2010,80730,Diesel,Automatic,First Owner,Luxury,23.8,1400,5,222600
-Hyundai,2014,42922,Petrol,Automatic,Third Owner,Hatchback,11.9,1600,7,226849
-Hyundai,2019,87116,Electric,Manual,First Owner,Hatchback,21.1,1400,5,278412
-Volkswagen,2013,22572,CNG,Manual,Fourth Owner and Above,Luxury,20.9,2500,5,164476
-Tata,2023,16189,Diesel,Manual,Fourth Owner and Above,Hatchback,14.3,1200,5,205575
-Ford,2020,178589,Diesel,Manual,First Owner,Luxury,20.2,1800,5,416104
-Volkswagen,2012,40800,Electric,Automatic,Fourth Owner and Above,Sedan,11.9,1200,5,228559
-Toyota,2022,36177,Petrol,Automatic,Fourth Owner and Above,SUV,20.7,1800,7,305835
-Tata,2016,71797,Diesel,Manual,First Owner,Luxury,20.9,1600,7,360900
-Honda,2013,51935,Electric,Automatic,Third Owner,MPV,14.5,2000,7,311358
-Hyundai,2015,13764,Electric,Manual,Fourth Owner and Above,SUV,22.9,1400,4,178621
-Ford,2012,77414,Petrol,Manual,Second Owner,Hatchback,10.2,2200,4,227550
-Kia,2010,145241,Diesel,Manual,Second Owner,SUV,17.3,1600,7,260581
-Ford,2010,17757,Petrol,Automatic,Second Owner,MPV,14.0,2500,7,419788
-Toyota,2024,175796,Petrol,Automatic,Third Owner,Hatchback,21.9,2200,5,272107
-Toyota,2019,84694,Diesel,Automatic,First Owner,MPV,16.8,2000,7,452583
-Maruti,2024,140783,Petrol,Manual,Second Owner,Luxury,14.3,1800,5,444249
-Toyota,2021,133400,CNG,Automatic,Second Owner,SUV,13.9,1200,7,305437
-Tata,2010,91597,CNG,Manual,Second Owner,Luxury,22.6,2200,4,116677
-Tata,2017,83889,Diesel,Manual,Fourth Owner and Above,MPV,22.7,1600,5,133160
-Maruti,2014,139312,Diesel,Manual,Third Owner,Luxury,22.7,1800,4,172828
-Volkswagen,2015,85256,Petrol,Manual,Second Owner,SUV,21.8,1400,7,191889
-BMW,2023,41834,CNG,Automatic,Third Owner,MPV,20.9,1200,4,346123
-Volkswagen,2018,8837,Diesel,Manual,Second Owner,Luxury,15.0,2200,5,436466
-Volkswagen,2025,126216,Diesel,Automatic,Fourth Owner and Above,SUV,11.9,1400,4,299215
-Toyota,2018,19337,Diesel,Manual,Second Owner,MPV,12.5,1800,7,465495
-BMW,2024,161365,Electric,Automatic,First Owner,Sedan,20.3,1800,7,769681
-Volkswagen,2011,13119,Petrol,Automatic,Fourth Owner and Above,Luxury,22.3,1400,7,221652
-Toyota,2022,117226,Petrol,Manual,Third Owner,Luxury,15.6,1600,5,365498
-Tata,2019,171371,Petrol,Manual,Fourth Owner and Above,Luxury,16.3,2200,7,189294
-Volkswagen,2014,8530,Electric,Automatic,Fourth Owner and Above,MPV,12.5,2000,7,397377
-Kia,2012,25905,CNG,Manual,First Owner,SUV,11.6,1800,7,339691
-Renault,2022,13509,Diesel,Automatic,Fourth Owner and Above,Luxury,20.8,1600,7,371257
-Ford,2015,82756,Diesel,Manual,Fourth Owner and Above,Sedan,14.3,2500,5,210235
-Ford,2013,5200,Diesel,Manual,Third Owner,Sedan,16.4,2500,5,273210
-Toyota,2025,109518,Diesel,Automatic,Fourth Owner and Above,Sedan,16.2,2000,7,334008
-Renault,2018,40864,Diesel,Manual,Second Owner,Luxury,10.8,1600,4,319102
-Toyota,2019,111302,Petrol,Manual,First Owner,SUV,23.9,1400,7,268508
-Volkswagen,2015,80458,CNG,Manual,First Owner,MPV,14.5,1800,4,240412
-Renault,2012,73937,Electric,Manual,First Owner,SUV,14.6,1800,7,277905
-Maruti,2011,113949,Petrol,Automatic,Third Owner,Hatchback,18.5,1600,5,130669
-Volkswagen,2021,49161,Electric,Automatic,Fourth Owner and Above,Sedan,22.4,1400,7,248310
-Maruti,2010,56350,Petrol,Automatic,First Owner,Hatchback,21.2,1800,5,151713
-BMW,2016,19782,Diesel,Automatic,Third Owner,Hatchback,14.3,2000,7,514807
-Toyota,2013,48040,CNG,Automatic,First Owner,SUV,12.7,2500,5,407881
-Kia,2025,166416,Diesel,Automatic,Second Owner,Hatchback,16.4,2500,7,603649
-Kia,2023,56594,CNG,Automatic,First Owner,Hatchback,18.1,1600,5,307139
-Ford,2018,151679,CNG,Automatic,Second Owner,Hatchback,18.5,1400,7,172627
-Hyundai,2020,132299,CNG,Automatic,First Owner,Hatchback,22.3,1600,5,199998
-Hyundai,2016,100098,CNG,Manual,First Owner,Luxury,21.0,2500,4,276873
-Kia,2010,128739,Diesel,Manual,Third Owner,MPV,20.3,2000,5,204733
-Ford,2013,122420,Diesel,Manual,First Owner,Luxury,15.4,2500,7,413652
-Hyundai,2011,14095,Petrol,Automatic,Fourth Owner and Above,Luxury,11.4,2500,7,382448
-Toyota,2019,77121,CNG,Manual,Second Owner,Sedan,13.9,1600,5,253384
-Hyundai,2014,165301,CNG,Manual,First Owner,Sedan,17.8,1200,4,128738
-Renault,2020,46898,Diesel,Automatic,Second Owner,SUV,11.0,2000,5,429581
-Toyota,2014,102558,Electric,Manual,First Owner,Hatchback,10.8,1800,5,293513
-Volkswagen,2024,53943,CNG,Automatic,Third Owner,Luxury,20.0,2200,7,364511
-Kia,2014,83367,Electric,Manual,Fourth Owner and Above,Hatchback,19.6,2200,5,189247
-Maruti,2014,50064,CNG,Automatic,Fourth Owner and Above,Luxury,19.8,2200,5,191128
-BMW,2024,31592,Petrol,Manual,Fourth Owner and Above,MPV,14.9,1800,4,481180
-BMW,2014,87424,Petrol,Automatic,First Owner,Luxury,17.8,1200,5,614516
-Tata,2023,102615,Diesel,Manual,Fourth Owner and Above,Sedan,10.9,1400,7,252358
-Tata,2020,152520,Diesel,Manual,First Owner,Luxury,21.7,1200,7,300579
-BMW,2013,20247,Diesel,Automatic,Fourth Owner and Above,MPV,18.4,2200,7,490857
-Tata,2020,38416,Petrol,Manual,Second Owner,MPV,22.4,2500,7,309273
-Ford,2014,53292,CNG,Automatic,Fourth Owner and Above,MPV,12.9,1600,5,196992
-Hyundai,2023,35437,Petrol,Manual,Fourth Owner and Above,SUV,21.9,1200,5,238659
-Toyota,2010,10174,CNG,Manual,Third Owner,Luxury,13.3,2200,7,271166
-BMW,2022,175667,Electric,Automatic,Second Owner,MPV,12.4,1400,4,700271
-BMW,2023,5041,CNG,Manual,Second Owner,Sedan,11.0,1200,4,555684
-Kia,2023,121545,Petrol,Manual,Fourth Owner and Above,Sedan,22.5,2200,7,285994
-Volkswagen,2015,95141,Electric,Automatic,Fourth Owner and Above,MPV,13.2,1800,7,249207
-Kia,2017,10771,CNG,Automatic,Third Owner,Luxury,23.7,2000,5,307119
-Honda,2025,137515,Diesel,Automatic,Fourth Owner and Above,Hatchback,11.1,2000,4,289974
-Honda,2019,124911,Petrol,Automatic,First Owner,Luxury,16.4,1800,7,577150
-Tata,2021,158666,CNG,Manual,First Owner,SUV,20.5,2200,7,203737
-Kia,2015,77187,Petrol,Automatic,First Owner,Luxury,16.8,1400,7,456758
-Hyundai,2018,5723,CNG,Automatic,Third Owner,Sedan,20.4,2000,4,209468
-Ford,2024,129118,Diesel,Automatic,Second Owner,SUV,12.5,2000,4,529283
-Honda,2014,102444,Diesel,Automatic,Fourth Owner and Above,Luxury,13.3,1800,7,349109
-Maruti,2021,45935,CNG,Manual,First Owner,Hatchback,16.5,1800,5,221755
-Renault,2017,40050,Electric,Automatic,Third Owner,MPV,17.4,1800,4,234840
-Kia,2022,115190,Petrol,Manual,Third Owner,SUV,18.5,2200,5,321874
-Hyundai,2013,178131,Electric,Automatic,Second Owner,SUV,18.2,1400,7,248741
-Ford,2020,5135,Petrol,Manual,First Owner,Luxury,15.8,2000,4,597914
-BMW,2017,8212,CNG,Manual,First Owner,SUV,18.7,1200,7,497144
-Maruti,2013,174069,Petrol,Manual,Fourth Owner and Above,Hatchback,20.7,2200,7,109740
-Ford,2013,175140,CNG,Automatic,Fourth Owner and Above,Sedan,23.1,2200,5,116788
-Hyundai,2023,74689,CNG,Manual,First Owner,SUV,20.9,1800,5,268526
-Toyota,2018,130901,Diesel,Automatic,First Owner,SUV,23.7,1400,7,324555
-Kia,2013,117757,Electric,Manual,First Owner,Sedan,20.0,1200,4,208547
-Volkswagen,2018,173144,Petrol,Automatic,Second Owner,MPV,19.0,1200,7,244860
-Ford,2020,116309,Petrol,Automatic,Fourth Owner and Above,MPV,15.7,2200,4,273076
-Toyota,2022,81384,Petrol,Automatic,Third Owner,MPV,15.6,2200,7,389295
-Renault,2020,48299,Electric,Automatic,Second Owner,Hatchback,17.8,1800,7,293549
-Tata,2013,51666,Electric,Manual,Fourth Owner and Above,SUV,12.0,1400,4,190917
-Volkswagen,2017,132989,Electric,Manual,Third Owner,MPV,17.5,2500,5,306246
-Toyota,2011,108301,Petrol,Automatic,First Owner,SUV,11.7,2500,7,463319
-Kia,2014,39117,Diesel,Manual,First Owner,Luxury,16.8,1200,5,493921
-Volkswagen,2011,167848,Diesel,Manual,Second Owner,Sedan,10.7,1600,4,187209
-Ford,2012,18543,Petrol,Automatic,Second Owner,Hatchback,21.3,1800,5,246051
-Tata,2020,13950,Diesel,Automatic,Second Owner,Hatchback,18.3,1600,4,223978
-Ford,2023,65869,CNG,Manual,Fourth Owner and Above,Sedan,23.0,1200,4,121662
-Volkswagen,2022,3664,Petrol,Automatic,First Owner,Sedan,10.1,1200,7,610816
-Hyundai,2023,169726,Diesel,Manual,Second Owner,MPV,13.8,1800,5,312325
-Ford,2011,166414,Diesel,Automatic,First Owner,Luxury,21.6,1600,5,286229
-Renault,2017,143485,Petrol,Manual,Third Owner,Sedan,17.1,1800,7,168915
-Hyundai,2011,132420,Petrol,Manual,Fourth Owner and Above,Sedan,12.5,2200,4,115242
-BMW,2019,163695,Electric,Automatic,Third Owner,Sedan,21.3,2500,5,376586
-Toyota,2015,20575,Petrol,Automatic,First Owner,Sedan,22.5,2200,5,323544
-BMW,2023,87493,CNG,Manual,First Owner,Sedan,13.2,1400,7,572546
-Maruti,2022,16244,Petrol,Automatic,Fourth Owner and Above,Sedan,22.5,1400,4,208001
-Kia,2015,52896,CNG,Manual,Fourth Owner and Above,MPV,18.8,1600,4,138948
-Toyota,2011,122213,Diesel,Manual,Fourth Owner and Above,SUV,15.9,2500,5,176076
-Hyundai,2015,109923,Diesel,Manual,First Owner,Luxury,22.0,1800,4,283661
-Kia,2018,87798,Electric,Manual,Second Owner,Hatchback,16.1,1400,7,400970
-Volkswagen,2010,134177,Petrol,Manual,Fourth Owner and Above,MPV,10.5,2000,5,160955
-Honda,2024,108592,Diesel,Manual,First Owner,MPV,23.3,1400,5,322415
-Honda,2010,151521,CNG,Manual,Fourth Owner and Above,MPV,20.5,1200,5,80508
-Ford,2022,166444,CNG,Automatic,First Owner,Sedan,11.0,2200,5,376853
+company,model,year,kms_driven,fuel_type,transmission,owner_type,body_type,mileage,engine,seats,price
+Hyundai,Verna,2018,41434,Diesel,Automatic,First Owner,Sedan,20.5,1497,5,1108000
+Toyota,Corolla Altis,2011,184975,Petrol,Automatic,First Owner,Sedan,17.0,1798,5,427000
+Hyundai,i20,2017,33203,Electric,Manual,Second Owner,Hatchback,21.6,1197,5,422000
+Maruti Suzuki,Ciaz,2014,141595,Diesel,Manual,First Owner,Sedan,18.6,1462,5,306000
+Hyundai,Verna,2024,26213,Petrol,Manual,First Owner,Sedan,21.2,1497,5,1460000
+Honda,Elevate,2012,69916,Petrol,Automatic,Second Owner,SUV,18.7,1498,5,495000
+Maruti Suzuki,Baleno,2021,52493,Diesel,Manual,First Owner,Hatchback,23.4,1197,5,489000
+Toyota,Fortuner,2017,89070,Diesel,Manual,First Owner,SUV,15.1,2755,7,1567000
+Honda,Elevate,2011,107807,CNG,Manual,First Owner,SUV,19.0,1498,5,341000
+Hyundai,Creta,2025,8075,Electric,Manual,First Owner,SUV,17.1,1497,5,1681000
+Toyota,Glanza,2023,19565,Electric,Manual,First Owner,Hatchback,22.3,1197,5,660000
+Toyota,Camry,2014,142864,Diesel,Manual,Second Owner,Sedan,18.5,2487,5,785000
+Maruti Suzuki,Swift,2010,145174,Petrol,Manual,Second Owner,Hatchback,21.3,1197,5,150000
+Maruti Suzuki,Ciaz,2026,13279,Diesel,Automatic,Third Owner,Sedan,22.3,1462,5,889000
+Toyota,Innova Hycross,2015,67825,Petrol,Manual,First Owner,MPV,23.2,1987,7,967000
+Honda,Civic,2017,52145,Petrol,Automatic,Third Owner,Sedan,14.4,1799,5,750000
+Toyota,Glanza,2014,85287,Diesel,Manual,Third Owner,Hatchback,21.1,1197,5,223000
+Maruti Suzuki,Brezza,2016,132889,CNG,Manual,Fourth Owner and Above,SUV,19.5,1462,5,180000
+Toyota,Fortuner,2012,109323,CNG,Automatic,Second Owner,SUV,14.6,2755,7,815000
+Hyundai,Verna,2017,50074,Petrol,Automatic,Third Owner,Sedan,19.7,1497,5,673000
+Maruti Suzuki,Swift,2014,148708,Electric,Automatic,Second Owner,Hatchback,21.7,1197,5,211000
+Maruti Suzuki,Baleno,2023,52848,Electric,Automatic,Second Owner,Hatchback,20.4,1197,5,588000
+Maruti Suzuki,Grand Vitara,2017,68247,Diesel,Automatic,First Owner,SUV,20.7,1462,5,709000
+Toyota,Camry,2024,42427,Petrol,Automatic,Second Owner,Sedan,20.8,2487,5,2373000
+BMW,5 Series,2015,143630,Electric,Manual,First Owner,Luxury,17.5,1998,5,2077000
+Toyota,Corolla Altis,2018,153477,Electric,Manual,First Owner,Sedan,17.7,1798,5,703000
+Hyundai,i20,2014,57331,Diesel,Manual,First Owner,Hatchback,20.7,1197,5,355000
+Hyundai,Verna,2011,185624,Electric,Automatic,First Owner,Sedan,17.5,1497,5,473000
+Hyundai,Creta,2022,19209,Petrol,Automatic,Second Owner,SUV,19.0,1497,5,1072000
+Hyundai,Tucson,2018,79876,Diesel,Manual,First Owner,SUV,14.0,1999,5,1287000
+Maruti Suzuki,Grand Vitara,2010,111877,Electric,Automatic,First Owner,SUV,21.1,1462,5,477000
+Maruti Suzuki,Grand Vitara,2017,173901,CNG,Manual,First Owner,SUV,22.1,1462,5,346000
+Volkswagen,Polo,2026,6894,Petrol,Manual,Third Owner,Hatchback,20.4,999,5,576000
+Toyota,Camry,2014,131884,CNG,Manual,Second Owner,Sedan,17.6,2487,5,614000
+Toyota,Corolla Altis,2018,136704,Petrol,Automatic,Second Owner,Sedan,15.4,1798,5,572000
+Hyundai,Tucson,2015,67827,Electric,Manual,Second Owner,SUV,13.7,1999,5,1121000
+Honda,City,2021,57904,Diesel,Manual,First Owner,Sedan,17.7,1498,5,1146000
+Tata,Harrier,2021,63857,Diesel,Automatic,Second Owner,SUV,18.2,1956,5,1185000
+Maruti Suzuki,Swift,2014,88413,Diesel,Automatic,Fourth Owner and Above,Hatchback,25.1,1197,5,183000
+Hyundai,Tucson,2023,56458,Diesel,Manual,First Owner,SUV,13.8,1999,5,2018000
+Honda,Elevate,2016,94662,Electric,Manual,First Owner,SUV,15.5,1498,5,609000
+Maruti Suzuki,Ciaz,2012,153773,CNG,Manual,Second Owner,Sedan,21.5,1462,5,191000
+Maruti Suzuki,Grand Vitara,2013,115090,CNG,Automatic,Second Owner,SUV,18.8,1462,5,340000
+Maruti Suzuki,Ciaz,2023,22957,Petrol,Manual,Third Owner,Sedan,19.4,1462,5,575000
+Toyota,Glanza,2016,121559,CNG,Manual,First Owner,Hatchback,22.9,1197,5,225000
+Toyota,Innova Hycross,2026,26346,CNG,Manual,First Owner,MPV,20.1,1987,7,1656000
+Maruti Suzuki,Baleno,2015,38606,CNG,Manual,First Owner,Hatchback,21.4,1197,5,258000
+Honda,Civic,2024,40500,Electric,Manual,Second Owner,Sedan,16.4,1799,5,1657000
+Honda,Elevate,2012,110569,CNG,Manual,First Owner,SUV,17.8,1498,5,334000
+Toyota,Camry,2011,71591,Diesel,Manual,Second Owner,Sedan,18.9,2487,5,887000
+Hyundai,i20,2025,26032,Electric,Automatic,First Owner,Hatchback,17.8,1197,5,1020000
+Hyundai,Verna,2023,56107,Diesel,Automatic,Second Owner,Sedan,19.7,1497,5,1209000
+Toyota,Camry,2024,43629,Diesel,Manual,Second Owner,Sedan,19.6,2487,5,2180000
+Honda,Amaze,2024,23203,Diesel,Manual,First Owner,Sedan,20.3,1199,5,708000
+Honda,Amaze,2017,106401,CNG,Manual,First Owner,Sedan,17.3,1199,5,248000
+Honda,City,2014,82056,Diesel,Automatic,First Owner,Sedan,19.4,1498,5,751000
+Maruti Suzuki,Swift,2024,34534,Electric,Automatic,First Owner,Hatchback,22.6,1197,5,750000
+BMW,3 Series,2022,53139,Electric,Automatic,Third Owner,Luxury,17.4,1998,5,3103000
+Kia,Carens,2017,158808,Electric,Automatic,First Owner,MPV,15.1,1497,7,507000
+Hyundai,i20,2015,178517,Electric,Automatic,Fourth Owner and Above,Hatchback,17.9,1197,5,183000
+Hyundai,Verna,2012,96639,Electric,Automatic,Third Owner,Sedan,17.4,1497,5,519000
+Toyota,Innova Hycross,2020,76255,Electric,Manual,Second Owner,MPV,19.9,1987,7,1151000
+Toyota,Glanza,2011,63053,CNG,Automatic,Second Owner,Hatchback,23.6,1197,5,227000
+Toyota,Camry,2014,71986,Diesel,Automatic,First Owner,Sedan,19.4,2487,5,1237000
+Hyundai,Tucson,2015,66837,Petrol,Automatic,Fourth Owner and Above,SUV,16.2,1999,5,823000
+Hyundai,i20,2022,45830,Diesel,Automatic,Second Owner,Hatchback,18.3,1197,5,593000
+Honda,City,2011,70576,CNG,Manual,Second Owner,Sedan,18.4,1498,5,419000
+Honda,Amaze,2013,166017,Electric,Manual,Second Owner,Sedan,19.6,1199,5,204000
+Hyundai,Tucson,2025,22914,Electric,Manual,Second Owner,SUV,14.6,1999,5,2634000
+Honda,City,2018,102691,Electric,Automatic,Second Owner,Sedan,19.0,1498,5,863000
+Toyota,Innova Hycross,2015,106225,Electric,Automatic,First Owner,MPV,20.3,1987,7,1091000
+Hyundai,Tucson,2010,162542,Diesel,Automatic,First Owner,SUV,15.7,1999,5,744000
+Hyundai,i20,2024,33502,Petrol,Automatic,First Owner,Hatchback,21.3,1197,5,774000
+Hyundai,i20,2026,21535,CNG,Manual,Fourth Owner and Above,Hatchback,19.5,1197,5,422000
+Toyota,Innova Hycross,2017,171973,Petrol,Automatic,First Owner,MPV,23.4,1987,7,808000
+Toyota,Corolla Altis,2018,66829,CNG,Automatic,Third Owner,Sedan,15.1,1798,5,542000
+Toyota,Glanza,2014,187059,CNG,Automatic,Fourth Owner and Above,Hatchback,21.3,1197,5,150000
+Hyundai,i20,2013,160966,Petrol,Manual,First Owner,Hatchback,19.5,1197,5,220000
+Toyota,Corolla Altis,2013,59553,Petrol,Manual,First Owner,Sedan,14.8,1798,5,623000
+BMW,3 Series,2017,90662,Petrol,Manual,Second Owner,Luxury,17.5,1998,5,1624000
+Honda,Civic,2023,59002,CNG,Automatic,Second Owner,Sedan,14.5,1799,5,1113000
+Hyundai,Tucson,2012,68677,Diesel,Automatic,First Owner,SUV,14.1,1999,5,1093000
+Hyundai,i20,2019,61556,Petrol,Automatic,First Owner,Hatchback,21.3,1197,5,492000
+Hyundai,Tucson,2016,74056,Electric,Automatic,First Owner,SUV,17.8,1999,5,1584000
+Toyota,Fortuner,2019,114766,CNG,Manual,First Owner,SUV,13.2,2755,7,1176000
+Toyota,Glanza,2025,32644,Electric,Automatic,Second Owner,Hatchback,22.0,1197,5,784000
+Toyota,Camry,2017,77425,Petrol,Manual,Second Owner,Sedan,19.0,2487,5,1066000
+Honda,Elevate,2023,37261,Electric,Automatic,First Owner,SUV,16.1,1498,5,1344000
+Honda,Civic,2023,36744,Electric,Manual,Second Owner,Sedan,18.1,1799,5,1518000
+Maruti Suzuki,Ciaz,2018,80976,CNG,Automatic,Fourth Owner and Above,Sedan,22.4,1462,5,287000
+Toyota,Glanza,2024,30709,Electric,Automatic,First Owner,Hatchback,22.9,1197,5,838000
+Maruti Suzuki,Grand Vitara,2016,149849,CNG,Automatic,Third Owner,SUV,23.0,1462,5,312000
+Toyota,Glanza,2017,176269,Diesel,Manual,Second Owner,Hatchback,21.8,1197,5,203000
+Honda,City,2024,26127,Petrol,Automatic,First Owner,Sedan,18.4,1498,5,1623000
+Honda,Amaze,2017,164732,Electric,Automatic,First Owner,Sedan,19.8,1199,5,317000
+Toyota,Corolla Altis,2020,60132,CNG,Automatic,First Owner,Sedan,18.2,1798,5,902000
+Hyundai,Creta,2024,42614,Electric,Manual,First Owner,SUV,17.8,1497,5,1449000
+Honda,Elevate,2022,75993,Diesel,Manual,First Owner,SUV,17.9,1498,5,911000
+Maruti Suzuki,Brezza,2025,22839,Petrol,Automatic,First Owner,SUV,19.0,1462,5,1010000
+Honda,City,2026,16934,Electric,Automatic,Second Owner,Sedan,20.3,1498,5,2102000
+Toyota,Innova Hycross,2020,109389,Electric,Automatic,Third Owner,MPV,22.9,1987,7,1087000
+Maruti Suzuki,Baleno,2011,127834,Petrol,Automatic,Second Owner,Hatchback,24.9,1197,5,210000
+Maruti Suzuki,Grand Vitara,2013,53088,Electric,Automatic,Second Owner,SUV,18.8,1462,5,602000
+Maruti Suzuki,Ciaz,2023,47588,Diesel,Automatic,First Owner,Sedan,21.5,1462,5,840000
+Toyota,Glanza,2022,32758,Diesel,Manual,Third Owner,Hatchback,21.0,1197,5,419000
+Maruti Suzuki,Grand Vitara,2024,29646,CNG,Automatic,First Owner,SUV,23.5,1462,5,1081000
+Kia,Sonet,2018,78422,Electric,Manual,First Owner,SUV,21.0,1197,5,534000
+Maruti Suzuki,Ciaz,2019,110775,CNG,Automatic,Fourth Owner and Above,Sedan,20.1,1462,5,245000
+Honda,City,2025,15044,CNG,Automatic,Second Owner,Sedan,17.0,1498,5,1325000
+Toyota,Fortuner,2013,54246,Petrol,Manual,Second Owner,SUV,14.6,2755,7,1156000
+Toyota,Innova Hycross,2020,91701,Electric,Automatic,First Owner,MPV,23.0,1987,7,1524000
+Maruti Suzuki,Ciaz,2015,115869,CNG,Manual,Fourth Owner and Above,Sedan,21.8,1462,5,179000
+Toyota,Camry,2014,188096,Diesel,Manual,Fourth Owner and Above,Sedan,18.4,2487,5,492000
+Toyota,Glanza,2013,114224,Electric,Manual,Second Owner,Hatchback,22.7,1197,5,250000
+BMW,3 Series,2017,117484,Electric,Automatic,Second Owner,Luxury,18.2,1998,5,1967000
+Toyota,Corolla Altis,2019,29377,Electric,Automatic,First Owner,Sedan,15.5,1798,5,1239000
+Toyota,Glanza,2014,183608,Electric,Manual,First Owner,Hatchback,21.9,1197,5,230000
+Toyota,Corolla Altis,2013,118832,Electric,Manual,Third Owner,Sedan,14.2,1798,5,432000
+Maruti Suzuki,Brezza,2021,102018,Petrol,Manual,First Owner,SUV,19.1,1462,5,505000
+Toyota,Camry,2024,46134,Petrol,Automatic,Second Owner,Sedan,21.5,2487,5,2163000
+Maruti Suzuki,Brezza,2016,96079,Petrol,Automatic,Second Owner,SUV,18.9,1462,5,367000
+Honda,City,2018,132662,Diesel,Automatic,First Owner,Sedan,16.8,1498,5,789000
+Toyota,Camry,2021,52282,Diesel,Manual,First Owner,Sedan,16.9,2487,5,1773000
+Maruti Suzuki,Grand Vitara,2025,7073,Electric,Manual,First Owner,SUV,20.9,1462,5,1495000
+Hyundai,Tucson,2024,33320,Petrol,Automatic,Fourth Owner and Above,SUV,15.4,1999,5,1528000
+Hyundai,i20,2012,66218,Petrol,Manual,Second Owner,Hatchback,18.4,1197,5,252000
+Hyundai,Tucson,2022,70387,CNG,Manual,First Owner,SUV,13.8,1999,5,1374000
+Honda,Elevate,2023,64725,Electric,Automatic,First Owner,SUV,16.7,1498,5,1217000
+Toyota,Corolla Altis,2020,111023,CNG,Manual,Fourth Owner and Above,Sedan,18.6,1798,5,407000
+Honda,City,2023,46962,Petrol,Manual,Second Owner,Sedan,16.2,1498,5,1117000
+Hyundai,Verna,2023,57755,CNG,Manual,Third Owner,Sedan,17.4,1497,5,709000
+Maruti Suzuki,Grand Vitara,2026,10848,Diesel,Automatic,Second Owner,SUV,22.8,1462,5,1401000
+Hyundai,Verna,2018,155735,Diesel,Manual,Third Owner,Sedan,20.9,1497,5,480000
+Hyundai,Verna,2018,127930,Petrol,Automatic,First Owner,Sedan,18.6,1497,5,709000
+Toyota,Fortuner,2022,18018,Petrol,Automatic,Second Owner,SUV,12.2,2755,7,2361000
+Maruti Suzuki,Baleno,2020,63517,Diesel,Manual,First Owner,Hatchback,23.8,1197,5,438000
+Toyota,Camry,2014,113330,Diesel,Automatic,Second Owner,Sedan,18.8,2487,5,954000
+Hyundai,i20,2018,42534,Diesel,Automatic,First Owner,Hatchback,19.2,1197,5,520000
+Maruti Suzuki,Ciaz,2011,66860,Diesel,Manual,Fourth Owner and Above,Sedan,18.1,1462,5,211000
+Toyota,Fortuner,2018,93193,CNG,Manual,First Owner,SUV,15.4,2755,7,1208000
+Maruti Suzuki,Brezza,2026,27815,CNG,Automatic,First Owner,SUV,17.5,1462,5,810000
+Honda,Civic,2023,37044,Electric,Manual,First Owner,Sedan,14.1,1799,5,1586000
+Honda,Amaze,2021,49391,Petrol,Manual,Third Owner,Sedan,18.3,1199,5,358000
+Toyota,Innova Hycross,2020,31011,Diesel,Manual,Second Owner,MPV,21.2,1987,7,1227000
+Maruti Suzuki,Ciaz,2021,51050,Diesel,Automatic,First Owner,Sedan,19.1,1462,5,715000
+Hyundai,Verna,2015,190404,Electric,Manual,Second Owner,Sedan,19.3,1497,5,487000
+Hyundai,Tucson,2020,78961,Diesel,Manual,First Owner,SUV,16.5,1999,5,1545000
+Hyundai,Tucson,2026,4732,Petrol,Manual,First Owner,SUV,13.6,1999,5,2620000
+Toyota,Camry,2026,29446,Electric,Manual,Second Owner,Sedan,20.3,2487,5,2549000
+Honda,Elevate,2020,80050,Electric,Automatic,Fourth Owner and Above,SUV,14.9,1498,5,602000
+Maruti Suzuki,Grand Vitara,2026,17844,Diesel,Automatic,First Owner,SUV,23.6,1462,5,1608000
+Hyundai,Tucson,2021,61850,CNG,Manual,First Owner,SUV,16.7,1999,5,1280000
+Hyundai,Tucson,2012,150335,CNG,Automatic,Second Owner,SUV,14.7,1999,5,580000
+Hyundai,Creta,2020,61662,Petrol,Automatic,Third Owner,SUV,20.7,1497,5,744000
+Maruti Suzuki,Swift,2012,135108,CNG,Manual,Second Owner,Hatchback,24.8,1197,5,150000
+Honda,City,2023,22313,CNG,Automatic,First Owner,Sedan,20.7,1498,5,1313000
+Hyundai,Creta,2017,58013,Diesel,Automatic,First Owner,SUV,18.4,1497,5,838000
+Hyundai,Verna,2020,44703,Diesel,Manual,First Owner,Sedan,21.3,1497,5,1095000
+Honda,Elevate,2024,22566,Petrol,Manual,First Owner,SUV,19.2,1498,5,1188000
+Hyundai,i20,2017,154449,Diesel,Manual,Fourth Owner and Above,Hatchback,22.3,1197,5,184000
+Hyundai,i20,2024,34437,CNG,Manual,First Owner,Hatchback,22.6,1197,5,611000
+Honda,Elevate,2018,100684,Petrol,Manual,Third Owner,SUV,19.1,1498,5,456000
+Maruti Suzuki,Grand Vitara,2019,91786,Petrol,Automatic,First Owner,SUV,19.3,1462,5,687000
+BMW,5 Series,2024,32982,CNG,Automatic,First Owner,Luxury,15.5,1998,5,4450000
+Ford,EcoSport,2017,119394,Petrol,Manual,Third Owner,SUV,19.0,1496,5,256000
+Maruti Suzuki,Baleno,2014,62768,Electric,Manual,Second Owner,Hatchback,20.0,1197,5,276000
+Toyota,Glanza,2026,11286,Electric,Automatic,Second Owner,Hatchback,21.3,1197,5,800000
+Maruti Suzuki,Swift,2024,39756,Petrol,Automatic,Third Owner,Hatchback,23.7,1197,5,448000
+Maruti Suzuki,Brezza,2014,134488,CNG,Manual,First Owner,SUV,18.5,1462,5,246000
+Hyundai,Verna,2026,21328,CNG,Automatic,Fourth Owner and Above,Sedan,19.6,1497,5,1011000
+Hyundai,i20,2025,11811,Petrol,Manual,Fourth Owner and Above,Hatchback,21.5,1197,5,514000
+Toyota,Fortuner,2013,188634,CNG,Automatic,First Owner,SUV,13.4,2755,7,784000
+Honda,Amaze,2025,28934,Diesel,Automatic,First Owner,Sedan,20.8,1199,5,860000
+Toyota,Fortuner,2011,194852,CNG,Manual,First Owner,SUV,14.1,2755,7,599000
+Hyundai,Tucson,2021,65737,Petrol,Manual,First Owner,SUV,15.5,1999,5,1532000
+Maruti Suzuki,Baleno,2020,69148,Diesel,Manual,Second Owner,Hatchback,24.5,1197,5,381000
+Honda,Amaze,2012,133203,Electric,Automatic,First Owner,Sedan,16.6,1199,5,276000
+Maruti Suzuki,Baleno,2023,13275,Diesel,Manual,First Owner,Hatchback,23.5,1197,5,657000
+Hyundai,i20,2018,81242,Petrol,Automatic,Second Owner,Hatchback,19.6,1197,5,385000
+Hyundai,Verna,2014,103864,Electric,Automatic,First Owner,Sedan,21.0,1497,5,769000
+Maruti Suzuki,Swift,2011,150021,Diesel,Manual,Third Owner,Hatchback,22.9,1197,5,150000
+Toyota,Innova Hycross,2022,28869,CNG,Manual,First Owner,MPV,18.7,1987,7,1237000
+Maruti Suzuki,Swift,2013,101748,CNG,Manual,Second Owner,Hatchback,25.7,1197,5,164000
+Honda,Amaze,2016,153500,Petrol,Automatic,Third Owner,Sedan,17.0,1199,5,207000
+Renault,Triber,2020,59058,CNG,Automatic,First Owner,MPV,21.0,999,7,374000
+Hyundai,Creta,2021,35702,Diesel,Automatic,Fourth Owner and Above,SUV,17.1,1497,5,723000
+Maruti Suzuki,Swift,2021,28800,Electric,Automatic,Second Owner,Hatchback,21.0,1197,5,493000
+Hyundai,i20,2026,5916,Electric,Manual,Second Owner,Hatchback,18.4,1197,5,805000
+Toyota,Corolla Altis,2026,29067,CNG,Automatic,Third Owner,Sedan,16.8,1798,5,1118000
+Hyundai,Creta,2023,30431,Petrol,Automatic,First Owner,SUV,16.7,1497,5,1226000
+Hyundai,Tucson,2026,24309,CNG,Automatic,First Owner,SUV,18.1,1999,5,2403000
+Hyundai,Verna,2026,23962,Diesel,Automatic,First Owner,Sedan,20.7,1497,5,1957000
+Honda,City,2010,125377,Petrol,Automatic,Third Owner,Sedan,19.2,1498,5,409000
+Maruti Suzuki,Grand Vitara,2025,29868,CNG,Manual,First Owner,SUV,22.6,1462,5,1044000
+Maruti Suzuki,Grand Vitara,2015,91983,Electric,Manual,First Owner,SUV,20.3,1462,5,559000
+Honda,Civic,2021,84999,Electric,Automatic,Second Owner,Sedan,16.8,1799,5,1215000
+Maruti Suzuki,Ciaz,2024,26019,Diesel,Automatic,First Owner,Sedan,22.8,1462,5,1068000
+Maruti Suzuki,Brezza,2020,86308,CNG,Automatic,Second Owner,SUV,22.3,1462,5,441000
+Honda,Amaze,2010,119105,Petrol,Manual,First Owner,Sedan,17.2,1199,5,202000
+Toyota,Corolla Altis,2025,17620,CNG,Automatic,Third Owner,Sedan,14.7,1798,5,1082000
+Maruti Suzuki,Baleno,2021,91138,Petrol,Manual,First Owner,Hatchback,20.9,1197,5,383000
+Toyota,Glanza,2024,13336,CNG,Automatic,First Owner,Hatchback,21.8,1197,5,634000
+Maruti Suzuki,Ciaz,2014,53876,Diesel,Manual,First Owner,Sedan,18.3,1462,5,411000
+Honda,Amaze,2014,125500,Diesel,Manual,Third Owner,Sedan,16.9,1199,5,202000
+Hyundai,Tucson,2020,23180,Electric,Manual,First Owner,SUV,15.1,1999,5,1954000
+Tata,Nexon,2010,115649,Electric,Manual,Fourth Owner and Above,SUV,20.0,1199,5,217000
+Toyota,Glanza,2022,28404,Diesel,Automatic,First Owner,Hatchback,20.8,1197,5,620000
+Maruti Suzuki,Baleno,2016,51326,Electric,Manual,Third Owner,Hatchback,23.4,1197,5,297000
+Hyundai,i20,2026,18562,Electric,Manual,Fourth Owner and Above,Hatchback,22.4,1197,5,603000
+Maruti Suzuki,Ciaz,2025,13281,Diesel,Automatic,First Owner,Sedan,19.2,1462,5,1168000
+Maruti Suzuki,Ciaz,2016,181928,Electric,Manual,First Owner,Sedan,22.8,1462,5,347000
+Toyota,Camry,2022,33198,Electric,Manual,Fourth Owner and Above,Sedan,18.1,2487,5,1390000
+Hyundai,Tucson,2024,42296,CNG,Manual,First Owner,SUV,14.7,1999,5,1778000
+Toyota,Camry,2017,170709,Diesel,Automatic,Second Owner,Sedan,17.7,2487,5,844000
+Toyota,Innova Hycross,2025,21533,Petrol,Automatic,First Owner,MPV,23.5,1987,7,2400000
+Hyundai,i20,2025,24664,Diesel,Manual,First Owner,Hatchback,18.1,1197,5,821000
+Hyundai,Creta,2011,98581,Diesel,Manual,Third Owner,SUV,20.6,1497,5,358000
+Honda,Amaze,2015,187387,CNG,Automatic,First Owner,Sedan,19.1,1199,5,211000
+Maruti Suzuki,Baleno,2026,18836,Electric,Automatic,Third Owner,Hatchback,21.3,1197,5,713000
+Maruti Suzuki,Baleno,2018,131647,Diesel,Automatic,Second Owner,Hatchback,21.4,1197,5,296000
+Toyota,Glanza,2022,26502,Electric,Manual,First Owner,Hatchback,20.7,1197,5,585000
+Maruti Suzuki,Brezza,2010,125990,CNG,Manual,First Owner,SUV,22.1,1462,5,222000
+Hyundai,Verna,2018,43495,CNG,Automatic,First Owner,Sedan,19.4,1497,5,790000
+Hyundai,Tucson,2013,102943,CNG,Manual,Second Owner,SUV,18.1,1999,5,660000
+Maruti Suzuki,Swift,2021,104544,Electric,Manual,Second Owner,Hatchback,24.8,1197,5,373000
+Hyundai,Verna,2026,21986,Electric,Manual,First Owner,Sedan,17.7,1497,5,1862000
+Honda,Elevate,2014,157825,Diesel,Manual,Third Owner,SUV,15.0,1498,5,280000
+Hyundai,Verna,2026,20318,Electric,Automatic,First Owner,Sedan,19.2,1497,5,2123000
+Hyundai,Tucson,2010,113121,Electric,Manual,Second Owner,SUV,16.2,1999,5,730000
+Maruti Suzuki,Grand Vitara,2011,159682,Petrol,Manual,First Owner,SUV,19.5,1462,5,297000
+Hyundai,i20,2021,66979,Electric,Manual,Third Owner,Hatchback,19.7,1197,5,436000
+Hyundai,Creta,2021,69018,Petrol,Automatic,Fourth Owner and Above,SUV,18.5,1497,5,638000
+Toyota,Camry,2010,167182,CNG,Manual,Second Owner,Sedan,19.3,2487,5,461000
+Toyota,Innova Hycross,2014,71581,CNG,Automatic,Third Owner,MPV,18.8,1987,7,606000
+Hyundai,Verna,2017,40301,Diesel,Automatic,First Owner,Sedan,19.3,1497,5,1008000
+Honda,Elevate,2011,109455,Electric,Manual,First Owner,SUV,18.2,1498,5,480000
+Toyota,Innova Hycross,2017,69054,CNG,Manual,First Owner,MPV,23.5,1987,7,874000
+Maruti Suzuki,Ciaz,2011,64790,Diesel,Manual,Second Owner,Sedan,23.0,1462,5,335000
+Hyundai,Tucson,2023,22550,Electric,Automatic,First Owner,SUV,17.1,1999,5,2828000
+Honda,Civic,2014,151185,Electric,Automatic,Second Owner,Sedan,16.8,1799,5,612000
+Toyota,Fortuner,2020,33119,Petrol,Manual,Third Owner,SUV,14.4,2755,7,1579000
+Toyota,Corolla Altis,2011,109389,Petrol,Automatic,Second Owner,Sedan,16.4,1798,5,497000
+Maruti Suzuki,Grand Vitara,2016,160546,Diesel,Automatic,Second Owner,SUV,23.2,1462,5,450000
+Hyundai,i20,2017,171393,CNG,Manual,First Owner,Hatchback,21.0,1197,5,207000
+Maruti Suzuki,Baleno,2024,27986,Petrol,Manual,Second Owner,Hatchback,24.5,1197,5,546000
+Maruti Suzuki,Swift,2017,140965,Diesel,Automatic,First Owner,Hatchback,22.2,1197,5,267000
+Toyota,Glanza,2017,159589,Electric,Manual,First Owner,Hatchback,24.6,1197,5,292000
+Maruti Suzuki,Brezza,2021,81504,Diesel,Automatic,Second Owner,SUV,18.2,1462,5,601000
+Volkswagen,Virtus,2026,25396,Petrol,Automatic,Third Owner,Sedan,16.5,1498,5,987000
+Toyota,Fortuner,2012,168540,Diesel,Automatic,First Owner,SUV,13.6,2755,7,967000
+Hyundai,i20,2025,16978,Petrol,Automatic,First Owner,Hatchback,17.9,1197,5,869000
+Toyota,Innova Hycross,2010,81248,Electric,Automatic,First Owner,MPV,21.2,1987,7,904000
+Hyundai,Tucson,2021,70718,CNG,Manual,First Owner,SUV,15.6,1999,5,1249000
+Hyundai,Tucson,2012,147872,Petrol,Automatic,First Owner,SUV,16.1,1999,5,757000
+Toyota,Fortuner,2012,135840,Electric,Manual,Second Owner,SUV,14.5,2755,7,988000
+Toyota,Glanza,2011,177149,Diesel,Automatic,Third Owner,Hatchback,21.2,1197,5,158000
+Hyundai,Tucson,2011,106805,Diesel,Manual,First Owner,SUV,16.2,1999,5,862000
+Hyundai,i20,2012,151015,CNG,Automatic,Second Owner,Hatchback,21.2,1197,5,182000
+Maruti Suzuki,Brezza,2012,109855,CNG,Automatic,First Owner,SUV,21.5,1462,5,292000
+Hyundai,i20,2020,80054,Petrol,Manual,Second Owner,Hatchback,20.3,1197,5,373000
+BMW,X5,2015,115931,Electric,Automatic,Second Owner,Luxury,13.5,2998,5,3275000
+Toyota,Fortuner,2022,27965,Diesel,Manual,First Owner,SUV,12.2,2755,7,2554000
+Maruti Suzuki,Ciaz,2013,163161,Diesel,Automatic,First Owner,Sedan,20.9,1462,5,303000
+Toyota,Camry,2021,19117,Petrol,Manual,Third Owner,Sedan,18.1,2487,5,1364000
+Toyota,Glanza,2017,101995,Diesel,Manual,First Owner,Hatchback,21.3,1197,5,313000
+Toyota,Corolla Altis,2018,38082,Electric,Manual,First Owner,Sedan,15.8,1798,5,1048000
+Hyundai,i20,2016,36774,Electric,Automatic,First Owner,Hatchback,22.5,1197,5,528000
+Hyundai,Tucson,2024,49666,CNG,Manual,Second Owner,SUV,18.2,1999,5,1544000
+Maruti Suzuki,Brezza,2025,13957,CNG,Automatic,Fourth Owner and Above,SUV,18.8,1462,5,589000
+Maruti Suzuki,Swift,2017,134505,CNG,Manual,First Owner,Hatchback,22.5,1197,5,204000
+Toyota,Glanza,2015,93458,Petrol,Manual,Third Owner,Hatchback,22.0,1197,5,204000
+Hyundai,i20,2025,25083,Diesel,Manual,First Owner,Hatchback,18.6,1197,5,798000
+Maruti Suzuki,Baleno,2025,29410,Electric,Manual,First Owner,Hatchback,24.7,1197,5,833000
+Honda,City,2013,57112,Diesel,Manual,First Owner,Sedan,18.7,1498,5,716000
+Hyundai,Tucson,2023,25049,Petrol,Automatic,First Owner,SUV,15.9,1999,5,2349000
+Hyundai,Creta,2024,45573,CNG,Manual,First Owner,SUV,19.4,1497,5,968000
+Renault,Kiger,2013,68006,CNG,Manual,Third Owner,SUV,17.2,999,5,172000
+Toyota,Innova Hycross,2020,66652,Electric,Automatic,First Owner,MPV,21.0,1987,7,1620000
+Hyundai,Tucson,2012,79168,CNG,Automatic,Second Owner,SUV,13.4,1999,5,717000
+Toyota,Fortuner,2017,143270,Diesel,Automatic,First Owner,SUV,16.5,2755,7,1394000
+Maruti Suzuki,Brezza,2015,90227,Electric,Manual,First Owner,SUV,19.5,1462,5,436000
+Toyota,Fortuner,2016,175742,CNG,Automatic,Second Owner,SUV,12.6,2755,7,766000
+Maruti Suzuki,Ciaz,2025,22734,CNG,Manual,Second Owner,Sedan,18.7,1462,5,645000
+Maruti Suzuki,Brezza,2019,55770,Petrol,Automatic,First Owner,SUV,18.8,1462,5,569000
+Hyundai,i20,2023,42394,Diesel,Manual,First Owner,Hatchback,21.0,1197,5,671000
+Hyundai,Creta,2015,120965,Electric,Manual,First Owner,SUV,20.1,1497,5,606000
+Honda,City,2025,21901,Diesel,Automatic,Second Owner,Sedan,18.4,1498,5,1745000
+Hyundai,i20,2024,9022,Electric,Automatic,First Owner,Hatchback,21.8,1197,5,976000
+Toyota,Fortuner,2019,125759,Diesel,Manual,Second Owner,SUV,15.5,2755,7,1328000
+Toyota,Camry,2018,85850,CNG,Automatic,Second Owner,Sedan,19.3,2487,5,1090000
+Toyota,Fortuner,2019,137510,Petrol,Manual,First Owner,SUV,15.8,2755,7,1336000
+Ford,Endeavour,2016,71499,CNG,Manual,First Owner,SUV,15.3,1996,7,1083000
+Honda,Civic,2018,66356,Diesel,Manual,Fourth Owner and Above,Sedan,15.4,1799,5,598000
+Honda,City,2014,75262,Electric,Automatic,Fourth Owner and Above,Sedan,19.4,1498,5,546000
+Toyota,Innova Hycross,2017,101942,Electric,Manual,First Owner,MPV,21.7,1987,7,1053000
+Toyota,Camry,2022,77968,CNG,Manual,First Owner,Sedan,18.2,2487,5,1310000
+Honda,City,2024,33064,CNG,Automatic,Second Owner,Sedan,17.0,1498,5,1170000
+Toyota,Innova Hycross,2020,38117,CNG,Manual,First Owner,MPV,21.4,1987,7,1117000
+Maruti Suzuki,Grand Vitara,2011,93914,Petrol,Manual,First Owner,SUV,20.8,1462,5,388000
+Kia,Seltos,2014,113832,CNG,Automatic,Third Owner,SUV,16.0,1497,5,331000
+Toyota,Fortuner,2011,113879,Electric,Manual,Second Owner,SUV,13.8,2755,7,945000
+Toyota,Fortuner,2025,20521,Petrol,Automatic,Second Owner,SUV,15.1,2755,7,3041000
+Hyundai,Verna,2023,35604,Diesel,Manual,First Owner,Sedan,17.5,1497,5,1339000
+Toyota,Innova Hycross,2019,123217,Diesel,Manual,Second Owner,MPV,23.0,1987,7,916000
+Hyundai,Verna,2026,27172,Petrol,Automatic,First Owner,Sedan,18.2,1497,5,1770000
+Honda,Amaze,2016,67284,Petrol,Automatic,First Owner,Sedan,19.0,1199,5,375000
+Kia,Carens,2014,107055,Diesel,Manual,Second Owner,MPV,17.8,1497,7,401000
+Hyundai,Verna,2019,63237,Diesel,Automatic,Second Owner,Sedan,20.3,1497,5,957000
+Honda,Elevate,2025,24408,Electric,Automatic,First Owner,SUV,17.4,1498,5,1692000
+Tata,Nexon,2020,95498,Diesel,Manual,Third Owner,SUV,18.5,1199,5,413000
+Toyota,Corolla Altis,2012,105555,Petrol,Automatic,First Owner,Sedan,14.2,1798,5,533000
+Honda,Civic,2026,6200,Electric,Manual,Second Owner,Sedan,17.2,1799,5,1965000
+Toyota,Camry,2019,44865,Petrol,Automatic,Fourth Owner and Above,Sedan,19.3,2487,5,1079000
+Hyundai,Verna,2019,35800,Electric,Automatic,First Owner,Sedan,21.7,1497,5,1244000
+Hyundai,Verna,2019,42484,Diesel,Automatic,First Owner,Sedan,20.6,1497,5,1094000
+Kia,Sonet,2026,28068,CNG,Automatic,First Owner,SUV,20.6,1197,5,879000
+Honda,City,2020,55465,Electric,Manual,First Owner,Sedan,19.5,1498,5,1177000
+Toyota,Corolla Altis,2026,22075,CNG,Automatic,First Owner,Sedan,14.8,1798,5,1393000
+Honda,City,2017,34721,Petrol,Automatic,Third Owner,Sedan,17.1,1498,5,728000
+Maruti Suzuki,Brezza,2015,103580,Petrol,Manual,First Owner,SUV,19.4,1462,5,362000
+Toyota,Camry,2021,85103,Petrol,Automatic,First Owner,Sedan,21.5,2487,5,1856000
+Toyota,Corolla Altis,2019,84366,CNG,Manual,First Owner,Sedan,14.0,1798,5,620000
+Hyundai,Tucson,2017,160831,Electric,Manual,Second Owner,SUV,18.3,1999,5,929000
+Hyundai,Creta,2014,183962,Petrol,Manual,First Owner,SUV,17.6,1497,5,388000
+Honda,Civic,2010,194887,Electric,Manual,First Owner,Sedan,18.9,1799,5,497000
+Kia,Seltos,2018,145609,Petrol,Automatic,Third Owner,SUV,19.7,1497,5,457000
+Honda,Amaze,2012,152376,Petrol,Automatic,Second Owner,Sedan,16.5,1199,5,194000
+Maruti Suzuki,Brezza,2017,134510,CNG,Manual,Third Owner,SUV,20.8,1462,5,234000
+Maruti Suzuki,Ciaz,2017,60066,Petrol,Automatic,First Owner,Sedan,18.9,1462,5,479000
+Maruti Suzuki,Baleno,2013,166963,CNG,Automatic,First Owner,Hatchback,21.2,1197,5,164000
+Toyota,Innova Hycross,2011,117569,Diesel,Manual,First Owner,MPV,23.4,1987,7,692000
+Toyota,Innova Hycross,2018,140014,Diesel,Automatic,Fourth Owner and Above,MPV,20.9,1987,7,653000
+Toyota,Corolla Altis,2013,103771,Diesel,Automatic,First Owner,Sedan,14.7,1798,5,653000
+Maruti Suzuki,Grand Vitara,2018,53919,Petrol,Automatic,Fourth Owner and Above,SUV,23.1,1462,5,495000
+Toyota,Innova Hycross,2013,159049,Petrol,Manual,First Owner,MPV,22.7,1987,7,588000
+Toyota,Corolla Altis,2015,110584,CNG,Automatic,Third Owner,Sedan,15.4,1798,5,426000
+Toyota,Glanza,2017,175859,CNG,Manual,First Owner,Hatchback,22.2,1197,5,180000
+Maruti Suzuki,Baleno,2016,129139,Diesel,Automatic,Fourth Owner and Above,Hatchback,22.3,1197,5,199000
+Maruti Suzuki,Swift,2026,4354,CNG,Manual,First Owner,Hatchback,22.3,1197,5,530000
+Honda,Civic,2011,113517,Electric,Manual,Second Owner,Sedan,18.9,1799,5,562000
+Hyundai,Tucson,2011,98037,Diesel,Manual,First Owner,SUV,14.2,1999,5,850000
+Honda,Civic,2010,105344,CNG,Automatic,Second Owner,Sedan,18.2,1799,5,479000
+Tata,Nexon,2015,99480,Electric,Automatic,First Owner,SUV,19.4,1199,5,482000
+Maruti Suzuki,Ciaz,2016,119826,Diesel,Manual,Second Owner,Sedan,18.4,1462,5,302000
+Hyundai,Creta,2013,149203,CNG,Automatic,First Owner,SUV,18.8,1497,5,379000
+Maruti Suzuki,Brezza,2023,47329,Electric,Manual,First Owner,SUV,20.8,1462,5,902000
+Honda,Elevate,2015,115705,Electric,Manual,Second Owner,SUV,15.0,1498,5,471000
+BMW,X5,2011,110406,Diesel,Manual,Third Owner,Luxury,12.7,2998,5,1777000
+Maruti Suzuki,Ciaz,2012,93010,Diesel,Manual,Fourth Owner and Above,Sedan,21.3,1462,5,226000
+Honda,Civic,2024,11442,Petrol,Manual,First Owner,Sedan,15.8,1799,5,1698000
+Hyundai,Verna,2022,68266,Electric,Manual,Fourth Owner and Above,Sedan,19.6,1497,5,780000
+Hyundai,Verna,2025,29688,Diesel,Automatic,First Owner,Sedan,21.3,1497,5,1883000
+Maruti Suzuki,Grand Vitara,2012,91180,CNG,Automatic,Third Owner,SUV,22.3,1462,5,321000
+Honda,City,2020,106673,Electric,Automatic,First Owner,Sedan,16.7,1498,5,1115000
+Toyota,Camry,2020,93628,Diesel,Automatic,First Owner,Sedan,20.2,2487,5,1725000
+Toyota,Innova Hycross,2019,99443,Diesel,Automatic,First Owner,MPV,21.3,1987,7,1244000
+Toyota,Camry,2023,51465,Petrol,Manual,Second Owner,Sedan,19.6,2487,5,1689000
+Toyota,Fortuner,2019,64916,Petrol,Manual,Third Owner,SUV,15.6,2755,7,1320000
+Honda,Civic,2012,148993,Electric,Automatic,First Owner,Sedan,15.8,1799,5,651000
+Toyota,Corolla Altis,2018,47808,Diesel,Manual,Second Owner,Sedan,17.8,1798,5,815000
+Toyota,Innova Hycross,2023,64135,Diesel,Automatic,Third Owner,MPV,21.2,1987,7,1494000
+Hyundai,i20,2017,40603,Electric,Manual,First Owner,Hatchback,20.3,1197,5,496000
+Honda,Elevate,2013,89321,Electric,Automatic,Third Owner,SUV,19.3,1498,5,496000
+Toyota,Corolla Altis,2012,87765,Electric,Automatic,Fourth Owner and Above,Sedan,18.2,1798,5,465000
+Honda,City,2012,121404,Electric,Manual,Second Owner,Sedan,18.5,1498,5,544000
+Toyota,Glanza,2026,8356,Electric,Automatic,First Owner,Hatchback,22.6,1197,5,987000
+Kia,Seltos,2013,135643,Petrol,Manual,Third Owner,SUV,19.9,1497,5,318000
+Hyundai,i20,2011,157808,Diesel,Manual,First Owner,Hatchback,18.0,1197,5,212000
+Maruti Suzuki,Brezza,2011,57803,Electric,Manual,Third Owner,SUV,19.0,1462,5,315000
+Maruti Suzuki,Baleno,2013,161658,Diesel,Automatic,First Owner,Hatchback,23.8,1197,5,227000
+Hyundai,Verna,2016,141737,Electric,Automatic,Third Owner,Sedan,20.8,1497,5,579000
+Honda,City,2026,20106,Diesel,Automatic,First Owner,Sedan,17.9,1498,5,2034000
+Maruti Suzuki,Swift,2010,108619,Diesel,Automatic,Third Owner,Hatchback,24.9,1197,5,173000
+Maruti Suzuki,Ciaz,2016,167415,CNG,Manual,Second Owner,Sedan,20.1,1462,5,215000
+Hyundai,Creta,2021,79704,Electric,Manual,First Owner,SUV,18.8,1497,5,965000
+Toyota,Innova Hycross,2012,91705,CNG,Automatic,First Owner,MPV,22.9,1987,7,731000
+Toyota,Fortuner,2017,166053,Diesel,Manual,Second Owner,SUV,11.8,2755,7,959000
+Hyundai,Verna,2025,3777,Diesel,Automatic,Second Owner,Sedan,18.2,1497,5,1753000
+BMW,X1,2023,24800,Electric,Manual,First Owner,SUV,16.1,1995,5,3872000
+Honda,Amaze,2013,119602,Petrol,Manual,Second Owner,Sedan,17.6,1199,5,198000
+Toyota,Innova Hycross,2020,106389,CNG,Manual,Second Owner,MPV,20.1,1987,7,746000
+Hyundai,Verna,2022,79191,CNG,Automatic,Second Owner,Sedan,22.1,1497,5,860000
+Maruti Suzuki,Baleno,2011,110791,Diesel,Manual,Second Owner,Hatchback,23.3,1197,5,203000
+Maruti Suzuki,Ciaz,2026,32220,CNG,Automatic,Third Owner,Sedan,20.9,1462,5,634000
+Maruti Suzuki,Ciaz,2015,97044,CNG,Automatic,First Owner,Sedan,21.8,1462,5,339000
+Honda,Civic,2021,32937,CNG,Manual,First Owner,Sedan,16.4,1799,5,1066000
+Hyundai,Verna,2025,16006,Diesel,Automatic,Third Owner,Sedan,19.7,1497,5,1469000
+Honda,Elevate,2014,191265,Diesel,Manual,First Owner,SUV,18.9,1498,5,397000
+Toyota,Fortuner,2012,95353,Electric,Manual,Second Owner,SUV,13.3,2755,7,1043000
+Maruti Suzuki,Brezza,2015,61579,Diesel,Manual,Second Owner,SUV,17.9,1462,5,373000
+Maruti Suzuki,Baleno,2025,10034,Electric,Automatic,First Owner,Hatchback,23.6,1197,5,1009000
+Honda,Elevate,2010,146269,Petrol,Automatic,First Owner,SUV,16.0,1498,5,347000
+Maruti Suzuki,Ciaz,2015,114738,Petrol,Automatic,First Owner,Sedan,20.4,1462,5,379000
+Maruti Suzuki,Baleno,2014,91394,CNG,Manual,First Owner,Hatchback,20.7,1197,5,220000
+Honda,City,2017,37244,Diesel,Automatic,First Owner,Sedan,18.8,1498,5,1012000
+Maruti Suzuki,Grand Vitara,2022,20286,CNG,Automatic,Second Owner,SUV,21.9,1462,5,833000
+Toyota,Camry,2023,27063,Electric,Manual,First Owner,Sedan,19.0,2487,5,2399000
+Hyundai,Verna,2019,59886,Electric,Automatic,Second Owner,Sedan,20.2,1497,5,1057000
+Maruti Suzuki,Grand Vitara,2026,6982,Petrol,Manual,First Owner,SUV,21.1,1462,5,1322000
+Honda,Elevate,2021,89345,Electric,Manual,First Owner,SUV,16.9,1498,5,826000
+BMW,X1,2017,60448,Petrol,Automatic,Second Owner,SUV,18.0,1995,5,2009000
+Toyota,Camry,2026,24613,Petrol,Automatic,Third Owner,Sedan,17.8,2487,5,2280000
+Maruti Suzuki,Baleno,2011,128670,Petrol,Automatic,Third Owner,Hatchback,21.7,1197,5,171000
+Maruti Suzuki,Grand Vitara,2013,90198,Petrol,Automatic,Third Owner,SUV,20.2,1462,5,403000
+Kia,Carens,2012,154061,CNG,Manual,First Owner,MPV,17.0,1497,7,263000
+Honda,Amaze,2023,58106,Diesel,Automatic,First Owner,Sedan,16.4,1199,5,670000
+Toyota,Corolla Altis,2025,29031,Electric,Automatic,Second Owner,Sedan,15.8,1798,5,1692000
+Hyundai,Creta,2025,17940,Electric,Automatic,Third Owner,SUV,16.1,1497,5,1352000
+Maruti Suzuki,Swift,2017,96662,CNG,Automatic,First Owner,Hatchback,23.1,1197,5,264000
+Hyundai,Creta,2011,175521,Petrol,Automatic,First Owner,SUV,20.2,1497,5,402000
+Toyota,Corolla Altis,2020,27599,Diesel,Manual,Fourth Owner and Above,Sedan,16.5,1798,5,692000
+Maruti Suzuki,Brezza,2012,166466,Electric,Manual,Second Owner,SUV,17.7,1462,5,240000
+Maruti Suzuki,Baleno,2010,56044,Petrol,Manual,First Owner,Hatchback,24.0,1197,5,256000
+Kia,Sonet,2019,72124,Diesel,Manual,Fourth Owner and Above,SUV,20.8,1197,5,360000
+Honda,Civic,2025,28381,CNG,Manual,First Owner,Sedan,17.3,1799,5,1418000
+Maruti Suzuki,Ciaz,2026,8879,CNG,Automatic,First Owner,Sedan,20.6,1462,5,934000
+Hyundai,i20,2013,148495,CNG,Automatic,First Owner,Hatchback,18.9,1197,5,217000
+Toyota,Innova Hycross,2013,77801,Electric,Automatic,Third Owner,MPV,22.5,1987,7,823000
+Hyundai,Creta,2025,17682,Petrol,Automatic,Second Owner,SUV,20.1,1497,5,1443000
+Maruti Suzuki,Brezza,2015,122869,Diesel,Automatic,First Owner,SUV,19.8,1462,5,399000
+Tata,Safari,2018,87355,Electric,Manual,Fourth Owner and Above,SUV,17.8,1956,7,659000
+Hyundai,Tucson,2020,114635,Diesel,Automatic,First Owner,SUV,14.8,1999,5,1445000
+Hyundai,Creta,2026,21924,CNG,Automatic,Second Owner,SUV,18.3,1497,5,1176000
+Hyundai,i20,2019,27812,Electric,Automatic,First Owner,Hatchback,19.7,1197,5,601000
+Toyota,Innova Hycross,2015,54761,CNG,Manual,First Owner,MPV,22.1,1987,7,786000
+Hyundai,Verna,2021,91147,Electric,Automatic,Second Owner,Sedan,21.4,1497,5,1117000
+Hyundai,Creta,2026,16199,CNG,Automatic,Third Owner,SUV,18.0,1497,5,1050000
+Hyundai,Verna,2010,172146,CNG,Automatic,Second Owner,Sedan,21.2,1497,5,323000
+Hyundai,Tucson,2016,54521,Diesel,Manual,First Owner,SUV,14.2,1999,5,1192000
+Maruti Suzuki,Baleno,2011,86596,Electric,Manual,Second Owner,Hatchback,20.7,1197,5,240000
+Toyota,Corolla Altis,2014,55331,Petrol,Automatic,Third Owner,Sedan,17.9,1798,5,589000
+Honda,Civic,2025,13915,CNG,Automatic,Second Owner,Sedan,16.6,1799,5,1610000
+Maruti Suzuki,Swift,2015,96485,Electric,Manual,First Owner,Hatchback,25.1,1197,5,302000
+Maruti Suzuki,Ciaz,2016,125703,Electric,Automatic,First Owner,Sedan,20.3,1462,5,468000
+Hyundai,Creta,2011,82220,CNG,Manual,Third Owner,SUV,17.8,1497,5,300000
+Toyota,Glanza,2021,102897,Electric,Manual,First Owner,Hatchback,20.8,1197,5,442000
+BMW,5 Series,2010,111882,Petrol,Automatic,Second Owner,Luxury,17.3,1998,5,1633000
+Toyota,Glanza,2023,57480,Petrol,Automatic,First Owner,Hatchback,21.5,1197,5,563000
+Toyota,Innova Hycross,2012,167259,Diesel,Manual,First Owner,MPV,21.8,1987,7,574000
+Toyota,Camry,2010,75028,Petrol,Automatic,Second Owner,Sedan,18.4,2487,5,856000
+Maruti Suzuki,Ciaz,2012,57079,CNG,Manual,First Owner,Sedan,20.5,1462,5,296000
+Toyota,Corolla Altis,2019,128704,Diesel,Manual,Second Owner,Sedan,18.3,1798,5,659000
+Kia,Seltos,2014,145306,Petrol,Automatic,First Owner,SUV,18.2,1497,5,500000
+Maruti Suzuki,Ciaz,2016,92878,Electric,Automatic,First Owner,Sedan,21.2,1462,5,502000
+Toyota,Glanza,2011,70158,Electric,Automatic,First Owner,Hatchback,21.1,1197,5,317000
+Hyundai,Tucson,2021,98701,Diesel,Automatic,First Owner,SUV,13.6,1999,5,1589000
+Maruti Suzuki,Ciaz,2019,80639,Diesel,Manual,Second Owner,Sedan,18.9,1462,5,425000
+Honda,Amaze,2018,71458,CNG,Automatic,Second Owner,Sedan,20.5,1199,5,315000
+Maruti Suzuki,Ciaz,2025,6186,Petrol,Automatic,Second Owner,Sedan,22.3,1462,5,1015000
+Toyota,Glanza,2016,39883,CNG,Automatic,Second Owner,Hatchback,24.0,1197,5,301000
+Honda,Amaze,2016,176473,Petrol,Manual,First Owner,Sedan,18.5,1199,5,227000
+Maruti Suzuki,Brezza,2019,36369,Diesel,Manual,First Owner,SUV,19.3,1462,5,590000
+Hyundai,Creta,2026,22058,Diesel,Manual,First Owner,SUV,20.6,1497,5,1561000
+Kia,Sonet,2025,19479,CNG,Automatic,First Owner,SUV,17.9,1197,5,864000
+Toyota,Fortuner,2026,18397,CNG,Manual,First Owner,SUV,16.1,2755,7,2612000
+Hyundai,Verna,2026,22183,CNG,Manual,Second Owner,Sedan,18.0,1497,5,1151000
+Maruti Suzuki,Grand Vitara,2026,10803,CNG,Manual,Fourth Owner and Above,SUV,21.2,1462,5,687000
+Honda,Amaze,2025,11036,Petrol,Automatic,First Owner,Sedan,16.5,1199,5,842000
+Toyota,Fortuner,2015,147188,CNG,Automatic,Second Owner,SUV,15.8,2755,7,884000
+Maruti Suzuki,Baleno,2025,16964,Diesel,Automatic,Second Owner,Hatchback,20.0,1197,5,683000
+Hyundai,Creta,2014,109701,Petrol,Automatic,First Owner,SUV,20.5,1497,5,578000
+Maruti Suzuki,Swift,2010,179578,CNG,Automatic,First Owner,Hatchback,25.0,1197,5,150000
+Honda,Elevate,2015,128329,CNG,Automatic,Second Owner,SUV,19.0,1498,5,381000
+Toyota,Corolla Altis,2022,82512,Diesel,Automatic,First Owner,Sedan,18.3,1798,5,1230000
+Maruti Suzuki,Brezza,2013,55733,Diesel,Manual,Third Owner,SUV,21.7,1462,5,318000
+Hyundai,Verna,2025,28890,Diesel,Automatic,Third Owner,Sedan,20.5,1497,5,1437000
+Maruti Suzuki,Grand Vitara,2026,19298,Electric,Automatic,Third Owner,SUV,22.5,1462,5,1302000
+Hyundai,Verna,2023,25737,Diesel,Manual,First Owner,Sedan,21.7,1497,5,1365000
+Hyundai,i20,2018,131471,Diesel,Automatic,Second Owner,Hatchback,17.8,1197,5,324000
+Maruti Suzuki,Baleno,2016,75574,CNG,Manual,First Owner,Hatchback,22.0,1197,5,254000
+Toyota,Glanza,2023,36547,CNG,Manual,Fourth Owner and Above,Hatchback,23.6,1197,5,302000
+Honda,Amaze,2015,118887,CNG,Manual,First Owner,Sedan,19.0,1199,5,228000
+Maruti Suzuki,Brezza,2013,87913,Diesel,Manual,Second Owner,SUV,17.8,1462,5,312000
+Honda,City,2015,76596,Electric,Automatic,Second Owner,Sedan,18.3,1498,5,810000
+Toyota,Innova Hycross,2017,132248,CNG,Automatic,Second Owner,MPV,23.3,1987,7,687000
+Hyundai,Tucson,2011,105376,Diesel,Manual,First Owner,SUV,17.6,1999,5,900000
+Maruti Suzuki,Brezza,2011,146803,Diesel,Automatic,Second Owner,SUV,18.5,1462,5,249000
+Toyota,Innova Hycross,2022,40255,CNG,Manual,First Owner,MPV,21.2,1987,7,1314000
+Toyota,Camry,2019,60742,CNG,Manual,Fourth Owner and Above,Sedan,17.7,2487,5,783000
+Maruti Suzuki,Baleno,2010,83909,CNG,Automatic,First Owner,Hatchback,22.7,1197,5,213000
+Maruti Suzuki,Grand Vitara,2026,15856,CNG,Manual,Second Owner,SUV,21.4,1462,5,973000
+Hyundai,i20,2024,11427,Petrol,Manual,First Owner,Hatchback,19.7,1197,5,741000
+Toyota,Fortuner,2020,22274,Electric,Manual,First Owner,SUV,15.2,2755,7,2419000
+Maruti Suzuki,Baleno,2020,67338,Petrol,Automatic,First Owner,Hatchback,21.0,1197,5,442000
+Toyota,Fortuner,2025,32098,Diesel,Automatic,Second Owner,SUV,13.0,2755,7,3122000
+Honda,Civic,2014,171149,Petrol,Automatic,Third Owner,Sedan,17.1,1799,5,438000
+Maruti Suzuki,Grand Vitara,2025,32368,CNG,Manual,First Owner,SUV,23.1,1462,5,1093000
+Maruti Suzuki,Swift,2018,44809,Electric,Automatic,Second Owner,Hatchback,21.0,1197,5,402000
+Maruti Suzuki,Swift,2011,98322,CNG,Manual,Third Owner,Hatchback,23.0,1197,5,150000
+Maruti Suzuki,Ciaz,2010,82410,Petrol,Automatic,First Owner,Sedan,19.7,1462,5,339000
+Toyota,Glanza,2018,108358,Diesel,Manual,First Owner,Hatchback,21.5,1197,5,315000
+Maruti Suzuki,Baleno,2021,41078,CNG,Manual,First Owner,Hatchback,22.8,1197,5,405000
+Hyundai,Verna,2018,53698,Diesel,Manual,Third Owner,Sedan,17.8,1497,5,689000
+Toyota,Camry,2015,174030,Electric,Manual,First Owner,Sedan,19.3,2487,5,862000
+Maruti Suzuki,Ciaz,2011,68238,Electric,Automatic,Second Owner,Sedan,19.2,1462,5,367000
+Honda,City,2024,43723,CNG,Manual,First Owner,Sedan,18.7,1498,5,1206000
+Maruti Suzuki,Baleno,2013,186648,CNG,Automatic,Second Owner,Hatchback,20.8,1197,5,150000
+Maruti Suzuki,Swift,2025,12888,Electric,Automatic,First Owner,Hatchback,23.0,1197,5,901000
+Honda,Civic,2023,33019,Electric,Automatic,First Owner,Sedan,15.1,1799,5,1854000
+Maruti Suzuki,Ciaz,2022,61600,CNG,Manual,Second Owner,Sedan,21.8,1462,5,468000
+Maruti Suzuki,Brezza,2015,104467,Petrol,Automatic,Second Owner,SUV,22.0,1462,5,375000
+Toyota,Fortuner,2022,76021,Petrol,Automatic,First Owner,SUV,14.4,2755,7,2213000
+Maruti Suzuki,Grand Vitara,2013,147695,CNG,Automatic,First Owner,SUV,20.1,1462,5,334000
+Maruti Suzuki,Brezza,2014,135543,Diesel,Automatic,First Owner,SUV,21.6,1462,5,368000
+Maruti Suzuki,Swift,2018,119438,Electric,Automatic,Fourth Owner and Above,Hatchback,23.4,1197,5,231000
+Maruti Suzuki,Swift,2023,25385,CNG,Manual,First Owner,Hatchback,24.7,1197,5,440000
+Maruti Suzuki,Ciaz,2014,77730,CNG,Automatic,First Owner,Sedan,19.8,1462,5,340000
+Toyota,Corolla Altis,2025,29647,CNG,Automatic,Second Owner,Sedan,15.5,1798,5,1222000
+Toyota,Innova Hycross,2016,77800,Electric,Manual,First Owner,MPV,22.2,1987,7,1121000
+Honda,Elevate,2018,95713,Petrol,Manual,Second Owner,SUV,18.2,1498,5,540000
+Honda,Civic,2019,33473,CNG,Manual,First Owner,Sedan,14.9,1799,5,858000
+Hyundai,i20,2018,47942,Electric,Automatic,First Owner,Hatchback,18.0,1197,5,546000
+Toyota,Camry,2019,119803,CNG,Automatic,Second Owner,Sedan,16.6,2487,5,900000
+Toyota,Fortuner,2020,86325,Electric,Manual,Second Owner,SUV,16.7,2755,7,1823000
+Honda,Civic,2012,151871,Diesel,Automatic,First Owner,Sedan,14.4,1799,5,572000
+Toyota,Innova Hycross,2022,46631,Petrol,Automatic,Fourth Owner and Above,MPV,20.5,1987,7,1132000
+Toyota,Camry,2016,89643,Electric,Automatic,First Owner,Sedan,19.0,2487,5,1483000
+Maruti Suzuki,Ciaz,2015,116832,Petrol,Automatic,First Owner,Sedan,19.1,1462,5,382000
+Honda,Elevate,2013,89372,Diesel,Manual,First Owner,SUV,18.4,1498,5,502000
+Maruti Suzuki,Brezza,2010,96630,Petrol,Manual,Second Owner,SUV,19.2,1462,5,244000
+Toyota,Camry,2020,41174,Petrol,Automatic,First Owner,Sedan,20.1,2487,5,1917000
+Toyota,Fortuner,2020,23798,CNG,Manual,Second Owner,SUV,15.1,2755,7,1521000
+Toyota,Camry,2025,19559,Electric,Manual,First Owner,Sedan,17.5,2487,5,2899000
+Maruti Suzuki,Baleno,2018,86901,Diesel,Automatic,First Owner,Hatchback,21.4,1197,5,380000
+Maruti Suzuki,Grand Vitara,2026,23807,Electric,Automatic,Third Owner,SUV,22.9,1462,5,1345000
+Toyota,Camry,2022,34202,Diesel,Manual,Second Owner,Sedan,19.7,2487,5,1777000
+Hyundai,Verna,2013,79519,Petrol,Automatic,Third Owner,Sedan,18.0,1497,5,475000
+Toyota,Fortuner,2013,183340,Petrol,Manual,Second Owner,SUV,14.8,2755,7,733000
+Toyota,Fortuner,2012,69960,Petrol,Automatic,Second Owner,SUV,14.0,2755,7,1175000
+Maruti Suzuki,Baleno,2021,26725,Petrol,Manual,First Owner,Hatchback,24.1,1197,5,469000
+Toyota,Glanza,2013,95165,Petrol,Automatic,First Owner,Hatchback,20.8,1197,5,281000
+Hyundai,Creta,2023,56542,Petrol,Manual,Second Owner,SUV,19.2,1497,5,963000
+Toyota,Fortuner,2022,72066,CNG,Automatic,First Owner,SUV,16.4,2755,7,2117000
+Hyundai,Tucson,2021,59895,Electric,Manual,Second Owner,SUV,16.3,1999,5,1667000
+Toyota,Glanza,2018,80047,CNG,Manual,First Owner,Hatchback,19.8,1197,5,262000
+Maruti Suzuki,Grand Vitara,2026,10770,Diesel,Manual,First Owner,SUV,19.7,1462,5,1331000
+Hyundai,Tucson,2026,15154,Diesel,Automatic,First Owner,SUV,14.1,1999,5,2955000
+Honda,Elevate,2017,136304,CNG,Manual,First Owner,SUV,17.2,1498,5,384000
+Toyota,Innova Hycross,2025,26096,Diesel,Manual,Second Owner,MPV,22.1,1987,7,2052000
+Toyota,Innova Hycross,2011,140158,Electric,Automatic,Second Owner,MPV,20.3,1987,7,695000
+Maruti Suzuki,Grand Vitara,2017,168963,Petrol,Manual,First Owner,SUV,18.8,1462,5,393000
+Toyota,Glanza,2017,134491,Diesel,Automatic,Second Owner,Hatchback,24.7,1197,5,299000
+Hyundai,Verna,2017,70300,Electric,Manual,Second Owner,Sedan,17.8,1497,5,722000
+Hyundai,Verna,2022,70949,CNG,Automatic,First Owner,Sedan,21.0,1497,5,975000
+Toyota,Glanza,2016,86406,Electric,Manual,Second Owner,Hatchback,22.6,1197,5,325000
+Maruti Suzuki,Brezza,2012,72486,CNG,Manual,First Owner,SUV,17.9,1462,5,278000
+Maruti Suzuki,Brezza,2020,43184,CNG,Automatic,Second Owner,SUV,22.2,1462,5,513000
+Volkswagen,Taigun,2014,103207,Electric,Automatic,Third Owner,SUV,16.6,1498,5,459000
+Hyundai,Verna,2013,84212,Petrol,Automatic,Third Owner,Sedan,21.4,1497,5,532000
+Toyota,Camry,2019,51895,Electric,Manual,First Owner,Sedan,20.3,2487,5,1705000
+Hyundai,Tucson,2025,25242,Diesel,Automatic,First Owner,SUV,15.9,1999,5,2950000
+Toyota,Fortuner,2018,29092,Petrol,Manual,Second Owner,SUV,12.0,2755,7,1544000
+Hyundai,Tucson,2013,146824,Petrol,Manual,Third Owner,SUV,14.5,1999,5,536000
+Tata,Harrier,2020,86621,Electric,Automatic,First Owner,SUV,19.1,1956,5,1261000
+Hyundai,Verna,2017,72657,CNG,Manual,First Owner,Sedan,17.2,1497,5,610000
+Maruti Suzuki,Ciaz,2017,132994,CNG,Automatic,Second Owner,Sedan,22.6,1462,5,309000
+Toyota,Glanza,2018,79491,Diesel,Automatic,First Owner,Hatchback,23.1,1197,5,403000
+Maruti Suzuki,Swift,2017,143295,Electric,Automatic,Second Owner,Hatchback,25.6,1197,5,290000
+Maruti Suzuki,Swift,2014,95034,Diesel,Automatic,Second Owner,Hatchback,25.0,1197,5,253000
+Hyundai,Creta,2023,47025,Diesel,Automatic,First Owner,SUV,18.6,1497,5,1338000
+Toyota,Fortuner,2010,135520,CNG,Manual,Fourth Owner and Above,SUV,13.9,2755,7,470000
+Honda,Civic,2014,48867,Diesel,Automatic,First Owner,Sedan,17.8,1799,5,972000
+Toyota,Glanza,2017,125678,Diesel,Automatic,Second Owner,Hatchback,20.2,1197,5,290000
+Toyota,Glanza,2025,19603,CNG,Automatic,Third Owner,Hatchback,22.2,1197,5,493000
+Toyota,Corolla Altis,2010,109171,CNG,Manual,First Owner,Sedan,17.8,1798,5,377000
+BMW,X5,2025,17510,CNG,Manual,Third Owner,Luxury,11.5,2998,5,4473000
+Hyundai,i20,2020,80193,Electric,Automatic,First Owner,Hatchback,20.1,1197,5,598000
+Honda,Elevate,2026,20412,Electric,Automatic,Second Owner,SUV,18.2,1498,5,1589000
+Toyota,Corolla Altis,2022,69372,CNG,Manual,First Owner,Sedan,15.5,1798,5,885000
+Hyundai,Creta,2024,14416,Electric,Automatic,Second Owner,SUV,16.8,1497,5,1497000
+Honda,Elevate,2022,37445,Electric,Manual,First Owner,SUV,16.7,1498,5,1122000
+Honda,Amaze,2012,91990,CNG,Manual,Second Owner,Sedan,19.7,1199,5,182000
+Toyota,Corolla Altis,2021,84565,Petrol,Manual,Second Owner,Sedan,17.1,1798,5,776000
+Hyundai,Verna,2015,76407,CNG,Automatic,First Owner,Sedan,18.0,1497,5,626000
+Maruti Suzuki,Ciaz,2024,15622,CNG,Automatic,First Owner,Sedan,22.9,1462,5,792000
+Hyundai,Verna,2024,7376,Electric,Manual,First Owner,Sedan,20.1,1497,5,1763000
+Toyota,Corolla Altis,2024,46328,Electric,Manual,First Owner,Sedan,14.0,1798,5,1543000
+Toyota,Glanza,2016,126493,Petrol,Automatic,First Owner,Hatchback,20.0,1197,5,292000
+Hyundai,Tucson,2020,44363,Petrol,Automatic,First Owner,SUV,14.1,1999,5,1680000
+Hyundai,Creta,2024,26614,CNG,Automatic,First Owner,SUV,17.5,1497,5,1220000
+Honda,Amaze,2012,120937,CNG,Manual,First Owner,Sedan,17.7,1199,5,186000
+Toyota,Fortuner,2011,127784,Petrol,Automatic,First Owner,SUV,13.8,2755,7,1059000
+Toyota,Glanza,2021,100318,Diesel,Manual,First Owner,Hatchback,22.3,1197,5,426000
+Honda,Elevate,2019,85433,Diesel,Automatic,First Owner,SUV,17.5,1498,5,754000
+Honda,Amaze,2023,63324,Petrol,Manual,First Owner,Sedan,19.3,1199,5,515000
+Toyota,Innova Hycross,2018,100088,Petrol,Manual,First Owner,MPV,20.2,1987,7,896000
+Hyundai,Tucson,2022,58294,Petrol,Automatic,First Owner,SUV,17.9,1999,5,2012000
+Maruti Suzuki,Grand Vitara,2014,182762,Electric,Automatic,Second Owner,SUV,23.1,1462,5,416000
+Honda,City,2026,4113,CNG,Manual,Second Owner,Sedan,16.9,1498,5,1258000
+Honda,Civic,2012,137906,Diesel,Manual,Third Owner,Sedan,18.9,1799,5,440000
+Honda,Amaze,2015,120944,Petrol,Manual,Second Owner,Sedan,19.6,1199,5,227000
+Toyota,Fortuner,2021,57125,Electric,Manual,First Owner,SUV,12.6,2755,7,2278000
+Toyota,Fortuner,2012,180086,Electric,Automatic,Second Owner,SUV,12.5,2755,7,887000
+Maruti Suzuki,Swift,2019,37378,CNG,Automatic,Second Owner,Hatchback,24.8,1197,5,334000
+Hyundai,Creta,2016,171929,Petrol,Manual,First Owner,SUV,16.5,1497,5,401000
+Toyota,Glanza,2012,76027,CNG,Manual,Third Owner,Hatchback,22.4,1197,5,165000
+Maruti Suzuki,Swift,2019,62060,Diesel,Manual,First Owner,Hatchback,22.1,1197,5,356000
+Maruti Suzuki,Grand Vitara,2018,29999,Diesel,Automatic,First Owner,SUV,23.4,1462,5,903000
+Toyota,Glanza,2021,54628,CNG,Manual,First Owner,Hatchback,22.7,1197,5,368000
+Maruti Suzuki,Ciaz,2024,10306,Petrol,Automatic,First Owner,Sedan,18.6,1462,5,902000
+Maruti Suzuki,Brezza,2024,19985,CNG,Manual,First Owner,SUV,20.9,1462,5,742000
+Maruti Suzuki,Baleno,2014,123367,Petrol,Manual,First Owner,Hatchback,23.3,1197,5,237000
+Maruti Suzuki,Brezza,2017,134280,Diesel,Manual,Third Owner,SUV,18.2,1462,5,291000
+Maruti Suzuki,Ciaz,2024,14398,Electric,Automatic,First Owner,Sedan,19.9,1462,5,1119000
+Toyota,Innova Hycross,2014,70044,Petrol,Manual,Second Owner,MPV,20.2,1987,7,752000
+Honda,Amaze,2022,85820,Electric,Automatic,Second Owner,Sedan,16.9,1199,5,527000
+Toyota,Fortuner,2023,25976,Electric,Manual,First Owner,SUV,12.6,2755,7,3012000
+Hyundai,i20,2013,162210,Electric,Manual,Second Owner,Hatchback,18.7,1197,5,224000
+Toyota,Camry,2022,22058,CNG,Manual,Second Owner,Sedan,17.1,2487,5,1458000
+Honda,City,2014,144231,Diesel,Manual,First Owner,Sedan,19.0,1498,5,539000
+Toyota,Innova Hycross,2019,69623,CNG,Manual,Second Owner,MPV,23.6,1987,7,872000
+Hyundai,i20,2014,185886,CNG,Automatic,First Owner,Hatchback,22.6,1197,5,200000
+Hyundai,Tucson,2013,148855,CNG,Automatic,First Owner,SUV,16.4,1999,5,711000
+Maruti Suzuki,Baleno,2016,180600,Diesel,Manual,First Owner,Hatchback,21.8,1197,5,229000
+Honda,Elevate,2019,109485,Diesel,Automatic,First Owner,SUV,14.5,1498,5,703000
+Maruti Suzuki,Baleno,2014,151014,Petrol,Automatic,Second Owner,Hatchback,24.2,1197,5,219000
+Hyundai,i20,2015,156476,Electric,Manual,Second Owner,Hatchback,19.7,1197,5,239000
+Maruti Suzuki,Grand Vitara,2025,21396,Diesel,Manual,First Owner,SUV,21.5,1462,5,1290000
+Toyota,Corolla Altis,2021,27994,Petrol,Manual,Fourth Owner and Above,Sedan,14.7,1798,5,687000
+Volkswagen,Taigun,2024,48331,Petrol,Automatic,First Owner,SUV,19.3,1498,5,1310000
+Toyota,Glanza,2019,25913,Petrol,Manual,First Owner,Hatchback,22.1,1197,5,426000
+Maruti Suzuki,Ciaz,2023,12815,CNG,Manual,First Owner,Sedan,21.6,1462,5,669000
+Maruti Suzuki,Swift,2018,103085,Petrol,Manual,Second Owner,Hatchback,21.0,1197,5,252000
+Honda,City,2019,34574,Electric,Automatic,First Owner,Sedan,20.2,1498,5,1309000
+Toyota,Innova Hycross,2018,107144,CNG,Automatic,Second Owner,MPV,19.5,1987,7,772000
+Toyota,Corolla Altis,2021,48458,Diesel,Manual,Second Owner,Sedan,16.4,1798,5,983000
+Honda,Civic,2012,157251,Diesel,Automatic,Third Owner,Sedan,17.9,1799,5,437000
+Maruti Suzuki,Brezza,2016,65407,CNG,Automatic,Second Owner,SUV,17.6,1462,5,346000
+Maruti Suzuki,Baleno,2017,69550,Electric,Manual,First Owner,Hatchback,22.6,1197,5,382000
+Maruti Suzuki,Baleno,2022,83637,CNG,Automatic,First Owner,Hatchback,23.1,1197,5,436000
+Maruti Suzuki,Ciaz,2020,54468,CNG,Manual,Second Owner,Sedan,21.4,1462,5,405000
+Honda,Elevate,2016,37772,CNG,Automatic,First Owner,SUV,17.8,1498,5,623000
+Toyota,Camry,2026,27265,Petrol,Manual,First Owner,Sedan,18.0,2487,5,2425000
+Toyota,Camry,2011,83951,Diesel,Automatic,Second Owner,Sedan,17.0,2487,5,916000
+Maruti Suzuki,Swift,2015,160909,Petrol,Automatic,First Owner,Hatchback,24.0,1197,5,209000
+Maruti Suzuki,Ciaz,2023,15349,CNG,Manual,First Owner,Sedan,19.5,1462,5,609000
+Maruti Suzuki,Grand Vitara,2018,92450,CNG,Automatic,First Owner,SUV,23.5,1462,5,562000
+Maruti Suzuki,Baleno,2013,73352,Diesel,Manual,First Owner,Hatchback,24.5,1197,5,295000
+Toyota,Camry,2012,179469,CNG,Manual,First Owner,Sedan,17.3,2487,5,534000
+BMW,X5,2018,103319,Diesel,Manual,Third Owner,Luxury,9.5,2998,5,2620000
+Hyundai,i20,2023,10716,Electric,Automatic,First Owner,Hatchback,19.7,1197,5,903000
+Honda,City,2021,100373,CNG,Manual,First Owner,Sedan,20.9,1498,5,796000
+Maruti Suzuki,Ciaz,2012,95299,Electric,Manual,Second Owner,Sedan,20.9,1462,5,339000
+Hyundai,Tucson,2022,71407,Petrol,Manual,First Owner,SUV,17.0,1999,5,1616000
+Toyota,Glanza,2017,173202,Electric,Manual,First Owner,Hatchback,23.0,1197,5,267000
+Kia,Carens,2010,67223,Petrol,Manual,First Owner,MPV,17.0,1497,7,389000
+Hyundai,i20,2014,79117,Diesel,Automatic,First Owner,Hatchback,20.2,1197,5,355000
+Honda,City,2017,44596,Diesel,Automatic,First Owner,Sedan,20.4,1498,5,1082000
+Toyota,Glanza,2015,194469,Petrol,Automatic,First Owner,Hatchback,23.8,1197,5,227000
+Honda,Amaze,2020,110664,Electric,Manual,First Owner,Sedan,19.0,1199,5,415000
+Honda,Elevate,2011,124299,Diesel,Manual,First Owner,SUV,15.1,1498,5,379000
+Hyundai,Creta,2024,48431,Diesel,Automatic,First Owner,SUV,19.0,1497,5,1474000
+Toyota,Corolla Altis,2012,72367,Petrol,Automatic,First Owner,Sedan,17.5,1798,5,663000
+Toyota,Corolla Altis,2014,179124,Diesel,Automatic,Second Owner,Sedan,16.3,1798,5,441000
+Toyota,Camry,2015,117457,Electric,Automatic,Second Owner,Sedan,18.3,2487,5,1034000
+Toyota,Camry,2026,21185,Petrol,Manual,Third Owner,Sedan,19.1,2487,5,1959000
+Hyundai,Creta,2018,47558,Petrol,Automatic,First Owner,SUV,19.3,1497,5,905000
+Maruti Suzuki,Brezza,2015,113227,Petrol,Automatic,Second Owner,SUV,18.3,1462,5,328000
+Hyundai,i20,2011,98607,Petrol,Automatic,Third Owner,Hatchback,18.6,1197,5,201000
+Maruti Suzuki,Grand Vitara,2017,116876,Electric,Manual,First Owner,SUV,19.8,1462,5,562000
+Toyota,Fortuner,2023,15318,Diesel,Manual,Third Owner,SUV,14.1,2755,7,2148000
+Honda,Elevate,2016,70757,Electric,Automatic,First Owner,SUV,16.7,1498,5,730000
+Maruti Suzuki,Ciaz,2016,184072,CNG,Automatic,First Owner,Sedan,18.4,1462,5,246000
+Honda,Amaze,2023,29843,Diesel,Manual,First Owner,Sedan,19.1,1199,5,657000
+Hyundai,Creta,2017,159744,Petrol,Manual,Third Owner,SUV,20.2,1497,5,355000
+Maruti Suzuki,Baleno,2018,60329,Petrol,Manual,Second Owner,Hatchback,21.1,1197,5,304000
+Toyota,Glanza,2014,52501,Petrol,Manual,Fourth Owner and Above,Hatchback,24.8,1197,5,204000
+Maruti Suzuki,Baleno,2026,26327,Electric,Manual,Second Owner,Hatchback,24.0,1197,5,714000
+Toyota,Glanza,2010,133539,Electric,Automatic,First Owner,Hatchback,21.0,1197,5,261000
+Toyota,Innova Hycross,2015,160072,Electric,Automatic,Fourth Owner and Above,MPV,22.5,1987,7,580000
+Maruti Suzuki,Ciaz,2024,28817,Petrol,Automatic,First Owner,Sedan,20.8,1462,5,908000
+Hyundai,Creta,2012,144417,CNG,Automatic,First Owner,SUV,20.3,1497,5,369000
+Maruti Suzuki,Swift,2011,70065,CNG,Manual,First Owner,Hatchback,23.5,1197,5,193000
+Toyota,Innova Hycross,2017,86496,Petrol,Manual,Second Owner,MPV,22.4,1987,7,870000
+Maruti Suzuki,Ciaz,2026,15716,Electric,Manual,First Owner,Sedan,19.8,1462,5,1082000
+Maruti Suzuki,Grand Vitara,2025,29711,CNG,Manual,Second Owner,SUV,22.0,1462,5,938000
+Tata,Harrier,2016,81874,Electric,Automatic,First Owner,SUV,15.7,1956,5,995000
+Toyota,Innova Hycross,2013,99044,Diesel,Manual,First Owner,MPV,21.2,1987,7,801000
+Maruti Suzuki,Swift,2014,47631,Electric,Manual,First Owner,Hatchback,22.2,1197,5,303000
+Honda,Elevate,2026,24987,CNG,Manual,Second Owner,SUV,17.6,1498,5,913000
+Hyundai,i20,2024,27086,CNG,Automatic,Third Owner,Hatchback,18.7,1197,5,481000
+Maruti Suzuki,Ciaz,2011,96111,Diesel,Manual,First Owner,Sedan,21.2,1462,5,309000
+Maruti Suzuki,Brezza,2015,49287,Diesel,Automatic,First Owner,SUV,22.3,1462,5,543000
+Maruti Suzuki,Ciaz,2015,128637,Diesel,Automatic,Second Owner,Sedan,18.8,1462,5,328000
+Tata,Nexon,2013,83611,Petrol,Manual,Third Owner,SUV,21.1,1199,5,293000
+Toyota,Glanza,2026,12997,CNG,Manual,First Owner,Hatchback,24.6,1197,5,638000
+Ford,Figo,2014,167562,Electric,Manual,Second Owner,Hatchback,20.5,1194,5,173000
+Hyundai,Tucson,2010,80243,Electric,Automatic,First Owner,SUV,14.9,1999,5,1102000
+Toyota,Glanza,2017,172641,CNG,Automatic,First Owner,Hatchback,24.0,1197,5,223000
+Kia,Sonet,2022,81050,Diesel,Manual,First Owner,SUV,21.4,1197,5,688000
+Maruti Suzuki,Brezza,2023,29154,CNG,Manual,First Owner,SUV,19.0,1462,5,620000
+Maruti Suzuki,Swift,2012,157949,Diesel,Manual,Second Owner,Hatchback,24.7,1197,5,157000
+Honda,Amaze,2023,30372,Diesel,Automatic,First Owner,Sedan,18.5,1199,5,746000
+Volkswagen,Virtus,2022,49825,Petrol,Automatic,First Owner,Sedan,18.4,1498,5,1006000
+Hyundai,Creta,2016,163604,Diesel,Manual,First Owner,SUV,16.1,1497,5,465000
+Honda,Civic,2025,3580,Electric,Automatic,First Owner,Sedan,14.8,1799,5,2410000
+Hyundai,i20,2013,109659,CNG,Manual,First Owner,Hatchback,17.9,1197,5,218000
+Maruti Suzuki,Grand Vitara,2021,99812,Electric,Manual,Third Owner,SUV,22.0,1462,5,662000
+Honda,Civic,2026,5417,Petrol,Manual,First Owner,Sedan,14.7,1799,5,1812000
+Hyundai,Tucson,2015,131819,Petrol,Manual,First Owner,SUV,13.5,1999,5,807000
+Hyundai,Verna,2026,23120,Diesel,Automatic,Second Owner,Sedan,20.9,1497,5,1721000
+Honda,Civic,2018,74088,CNG,Automatic,First Owner,Sedan,18.1,1799,5,826000
+Maruti Suzuki,Ciaz,2025,8842,Electric,Manual,Third Owner,Sedan,18.6,1462,5,795000
+Toyota,Fortuner,2026,6003,Petrol,Manual,First Owner,SUV,12.3,2755,7,3067000
+Toyota,Innova Hycross,2019,102835,CNG,Automatic,Second Owner,MPV,21.2,1987,7,888000
+Toyota,Innova Hycross,2010,93318,Petrol,Automatic,First Owner,MPV,22.0,1987,7,749000
+Toyota,Camry,2023,42236,Petrol,Automatic,First Owner,Sedan,20.4,2487,5,2236000
+Toyota,Glanza,2011,63845,Electric,Automatic,Third Owner,Hatchback,20.1,1197,5,253000
+Hyundai,Verna,2016,42670,Diesel,Automatic,Second Owner,Sedan,17.6,1497,5,827000
+BMW,X1,2021,26457,Diesel,Automatic,First Owner,SUV,14.3,1995,5,3273000
+Toyota,Fortuner,2016,175804,CNG,Automatic,Third Owner,SUV,11.7,2755,7,679000
+Honda,Amaze,2021,31567,Diesel,Manual,Second Owner,Sedan,17.0,1199,5,456000
+Maruti Suzuki,Brezza,2026,13798,Diesel,Manual,First Owner,SUV,17.9,1462,5,958000
+Toyota,Innova Hycross,2019,39667,Petrol,Automatic,First Owner,MPV,20.5,1987,7,1388000
+Hyundai,i20,2017,143687,Electric,Manual,Fourth Owner and Above,Hatchback,18.7,1197,5,199000
+Honda,Amaze,2021,81941,Diesel,Automatic,Fourth Owner and Above,Sedan,19.5,1199,5,337000
+Maruti Suzuki,Grand Vitara,2013,72165,Diesel,Manual,First Owner,SUV,22.3,1462,5,546000
+Toyota,Innova Hycross,2016,140981,CNG,Automatic,Second Owner,MPV,19.2,1987,7,616000
+Hyundai,Tucson,2018,107058,Electric,Manual,First Owner,SUV,18.1,1999,5,1418000
+Maruti Suzuki,Brezza,2024,39589,Petrol,Automatic,First Owner,SUV,18.5,1462,5,942000
+Toyota,Camry,2012,149304,Electric,Automatic,Fourth Owner and Above,Sedan,19.6,2487,5,605000
+Maruti Suzuki,Swift,2013,98435,Petrol,Manual,Second Owner,Hatchback,22.2,1197,5,191000
+Maruti Suzuki,Swift,2020,36615,Petrol,Automatic,Fourth Owner and Above,Hatchback,22.6,1197,5,281000
+Maruti Suzuki,Baleno,2011,131941,Petrol,Automatic,Second Owner,Hatchback,24.3,1197,5,193000
+Maruti Suzuki,Ciaz,2022,78297,Electric,Automatic,Second Owner,Sedan,21.4,1462,5,716000
+Hyundai,i20,2015,193438,Petrol,Manual,First Owner,Hatchback,22.7,1197,5,234000
+Maruti Suzuki,Ciaz,2020,37803,Petrol,Automatic,Second Owner,Sedan,22.3,1462,5,583000
+Hyundai,Verna,2020,67840,Electric,Automatic,First Owner,Sedan,19.2,1497,5,1154000
+Toyota,Fortuner,2019,39503,Petrol,Automatic,Third Owner,SUV,13.4,2755,7,1500000
+Maruti Suzuki,Baleno,2023,41282,Electric,Manual,First Owner,Hatchback,22.8,1197,5,667000
+Maruti Suzuki,Baleno,2020,109488,Petrol,Manual,First Owner,Hatchback,20.9,1197,5,333000
+Honda,Civic,2015,91389,CNG,Manual,Fourth Owner and Above,Sedan,16.5,1799,5,395000
+Honda,Elevate,2019,99672,CNG,Automatic,First Owner,SUV,16.4,1498,5,560000
+Hyundai,Verna,2013,184715,CNG,Manual,First Owner,Sedan,19.5,1497,5,334000
+Honda,Civic,2026,13767,CNG,Manual,Second Owner,Sedan,15.0,1799,5,1308000
+Hyundai,i20,2015,94324,Petrol,Automatic,Second Owner,Hatchback,21.1,1197,5,320000
+BMW,X1,2023,20182,Petrol,Automatic,First Owner,SUV,15.0,1995,5,3746000
+Hyundai,i20,2023,65941,CNG,Automatic,Second Owner,Hatchback,19.9,1197,5,489000
+Hyundai,Tucson,2017,81809,Electric,Automatic,First Owner,SUV,13.4,1999,5,1522000
+Maruti Suzuki,Baleno,2023,28372,Electric,Automatic,First Owner,Hatchback,20.6,1197,5,709000
+Honda,Elevate,2011,74501,Electric,Automatic,First Owner,SUV,16.0,1498,5,569000
+Toyota,Corolla Altis,2021,35923,Petrol,Manual,Third Owner,Sedan,15.2,1798,5,791000
+Maruti Suzuki,Grand Vitara,2026,11301,CNG,Manual,Third Owner,SUV,21.6,1462,5,854000
+Maruti Suzuki,Swift,2022,28000,Diesel,Manual,First Owner,Hatchback,21.6,1197,5,515000
+Maruti Suzuki,Ciaz,2011,82112,Electric,Manual,Second Owner,Sedan,19.7,1462,5,316000
+Hyundai,Tucson,2014,122785,CNG,Manual,Second Owner,SUV,13.4,1999,5,628000
+Hyundai,Verna,2017,126620,CNG,Manual,First Owner,Sedan,21.6,1497,5,537000
+Maruti Suzuki,Brezza,2024,32754,Electric,Automatic,Third Owner,SUV,21.9,1462,5,904000
+Maruti Suzuki,Brezza,2019,107252,Diesel,Automatic,Third Owner,SUV,18.9,1462,5,415000
+Hyundai,Verna,2018,82127,Petrol,Manual,First Owner,Sedan,21.7,1497,5,771000
+Maruti Suzuki,Grand Vitara,2015,182083,CNG,Automatic,First Owner,SUV,22.3,1462,5,349000
+Toyota,Camry,2015,90948,Electric,Automatic,First Owner,Sedan,19.7,2487,5,1365000
+Toyota,Fortuner,2017,115228,Diesel,Manual,Second Owner,SUV,14.0,2755,7,1238000
+Toyota,Fortuner,2020,69182,CNG,Automatic,First Owner,SUV,12.6,2755,7,1740000
+BMW,5 Series,2010,177221,Petrol,Automatic,Third Owner,Luxury,14.0,1998,5,1076000
+Toyota,Corolla Altis,2023,34612,CNG,Automatic,First Owner,Sedan,14.9,1798,5,1164000
+Toyota,Glanza,2023,57264,Electric,Manual,First Owner,Hatchback,20.8,1197,5,629000
+Honda,Civic,2019,136741,Electric,Manual,First Owner,Sedan,15.0,1799,5,841000
+Honda,Elevate,2023,12385,Diesel,Manual,Second Owner,SUV,15.9,1498,5,967000
+Hyundai,Creta,2021,34959,Electric,Automatic,First Owner,SUV,20.3,1497,5,1372000
+Maruti Suzuki,Brezza,2022,21700,Electric,Manual,First Owner,SUV,17.6,1462,5,853000
+Maruti Suzuki,Ciaz,2011,152360,Petrol,Manual,First Owner,Sedan,19.6,1462,5,232000
+Maruti Suzuki,Swift,2011,181695,Diesel,Manual,First Owner,Hatchback,25.4,1197,5,172000
+Toyota,Innova Hycross,2026,13765,Electric,Automatic,First Owner,MPV,18.8,1987,7,2688000
+Honda,Civic,2021,52000,Electric,Manual,Third Owner,Sedan,17.1,1799,5,1076000
+Toyota,Innova Hycross,2023,42696,Diesel,Manual,Second Owner,MPV,22.4,1987,7,1523000
+Honda,Amaze,2011,100509,Diesel,Automatic,First Owner,Sedan,16.3,1199,5,268000
+Hyundai,i20,2013,192524,Electric,Automatic,First Owner,Hatchback,20.2,1197,5,272000
+Honda,Elevate,2013,119979,CNG,Automatic,First Owner,SUV,15.3,1498,5,368000
+Maruti Suzuki,Ciaz,2016,55141,Petrol,Automatic,First Owner,Sedan,19.3,1462,5,480000
+Toyota,Innova Hycross,2010,83805,CNG,Automatic,First Owner,MPV,22.8,1987,7,647000
+Toyota,Corolla Altis,2024,9873,CNG,Automatic,First Owner,Sedan,17.3,1798,5,1468000
+Maruti Suzuki,Swift,2014,116174,Diesel,Automatic,Second Owner,Hatchback,22.3,1197,5,219000
+Toyota,Glanza,2022,45467,Petrol,Manual,First Owner,Hatchback,24.6,1197,5,535000
+Toyota,Fortuner,2015,78905,Electric,Manual,First Owner,SUV,12.3,2755,7,1488000
+Maruti Suzuki,Ciaz,2014,176388,CNG,Automatic,Third Owner,Sedan,19.1,1462,5,176000
+Maruti Suzuki,Ciaz,2023,50730,Petrol,Manual,Second Owner,Sedan,19.0,1462,5,606000
+Toyota,Glanza,2020,114537,Electric,Automatic,Second Owner,Hatchback,20.6,1197,5,394000
+Hyundai,Verna,2019,129560,Electric,Manual,First Owner,Sedan,19.5,1497,5,773000
+Toyota,Innova Hycross,2017,175939,Electric,Manual,Second Owner,MPV,19.0,1987,7,646000
+Toyota,Corolla Altis,2023,47755,Petrol,Manual,Second Owner,Sedan,18.1,1798,5,1058000
+Hyundai,Verna,2013,148511,Electric,Automatic,Second Owner,Sedan,17.3,1497,5,514000
+Hyundai,Tucson,2024,19267,Electric,Manual,First Owner,SUV,14.4,1999,5,2529000
+Volkswagen,Taigun,2013,76086,Electric,Automatic,First Owner,SUV,15.7,1498,5,642000
+Maruti Suzuki,Baleno,2025,26119,CNG,Manual,Second Owner,Hatchback,23.3,1197,5,521000
+Toyota,Fortuner,2010,105341,Diesel,Automatic,Second Owner,SUV,16.0,2755,7,1010000
+Hyundai,Creta,2023,40871,Diesel,Automatic,First Owner,SUV,16.6,1497,5,1283000
+Toyota,Fortuner,2024,36459,Electric,Manual,First Owner,SUV,14.6,2755,7,3143000
+Hyundai,i20,2011,165690,CNG,Automatic,First Owner,Hatchback,22.7,1197,5,195000
+Hyundai,Tucson,2011,180400,Electric,Manual,First Owner,SUV,14.5,1999,5,661000
+Toyota,Glanza,2020,75675,Petrol,Manual,Third Owner,Hatchback,24.2,1197,5,295000
+Hyundai,Tucson,2024,19596,Electric,Automatic,First Owner,SUV,15.6,1999,5,3039000
+Maruti Suzuki,Swift,2020,115764,Electric,Automatic,Third Owner,Hatchback,24.3,1197,5,332000
+Honda,Civic,2025,28051,Diesel,Automatic,First Owner,Sedan,14.4,1799,5,2069000
+Toyota,Fortuner,2025,19678,Petrol,Manual,Third Owner,SUV,13.2,2755,7,2295000
+Toyota,Camry,2021,40400,CNG,Manual,Second Owner,Sedan,20.7,2487,5,1364000
+Toyota,Camry,2020,36818,Electric,Automatic,Second Owner,Sedan,19.4,2487,5,1936000
+Ford,EcoSport,2011,187605,CNG,Automatic,Third Owner,SUV,18.0,1496,5,150000
+Toyota,Corolla Altis,2024,46954,Petrol,Automatic,Second Owner,Sedan,17.9,1798,5,1396000
+Honda,City,2026,32036,Petrol,Automatic,Second Owner,Sedan,16.9,1498,5,1528000
+Hyundai,i20,2026,15418,Electric,Automatic,First Owner,Hatchback,19.5,1197,5,1014000
+Honda,Amaze,2023,41542,Petrol,Automatic,Third Owner,Sedan,17.8,1199,5,490000
+Toyota,Innova Hycross,2023,59881,CNG,Automatic,First Owner,MPV,21.2,1987,7,1537000
+Toyota,Corolla Altis,2023,44326,Electric,Manual,Fourth Owner and Above,Sedan,18.0,1798,5,917000
+Toyota,Fortuner,2010,161290,Petrol,Automatic,First Owner,SUV,16.6,2755,7,858000
+Toyota,Camry,2014,187125,Petrol,Manual,First Owner,Sedan,21.0,2487,5,742000
+Maruti Suzuki,Ciaz,2010,172965,CNG,Automatic,Second Owner,Sedan,21.3,1462,5,185000
+Hyundai,i20,2021,28546,Electric,Automatic,Third Owner,Hatchback,18.0,1197,5,524000
+Hyundai,Creta,2026,21580,CNG,Automatic,First Owner,SUV,17.5,1497,5,1292000
+Hyundai,Verna,2010,135676,CNG,Automatic,Third Owner,Sedan,20.7,1497,5,326000
+Toyota,Camry,2021,102822,CNG,Manual,First Owner,Sedan,21.3,2487,5,1221000
+Hyundai,Verna,2024,45115,CNG,Automatic,Second Owner,Sedan,19.9,1497,5,1172000
+Hyundai,Creta,2021,92573,CNG,Manual,Second Owner,SUV,19.3,1497,5,605000
+Maruti Suzuki,Brezza,2013,140204,CNG,Automatic,Second Owner,SUV,19.6,1462,5,227000
+Maruti Suzuki,Baleno,2012,83095,Petrol,Automatic,First Owner,Hatchback,22.3,1197,5,274000
+Maruti Suzuki,Swift,2022,69498,Electric,Manual,Second Owner,Hatchback,25.7,1197,5,456000
+BMW,X5,2015,158486,Diesel,Automatic,First Owner,Luxury,10.1,2998,5,2687000
+Honda,City,2016,76114,Electric,Manual,First Owner,Sedan,20.6,1498,5,862000
+Kia,Sonet,2023,29478,Petrol,Automatic,First Owner,SUV,16.9,1197,5,807000
+Maruti Suzuki,Ciaz,2019,43226,CNG,Manual,First Owner,Sedan,18.8,1462,5,438000
+Toyota,Innova Hycross,2019,88567,Diesel,Automatic,Second Owner,MPV,18.6,1987,7,1097000
+Toyota,Camry,2023,32639,Electric,Manual,Second Owner,Sedan,20.5,2487,5,2196000
+Hyundai,Creta,2014,81054,Electric,Manual,Second Owner,SUV,20.2,1497,5,570000
+Honda,Amaze,2022,20005,Diesel,Manual,First Owner,Sedan,20.9,1199,5,645000
+Hyundai,Verna,2015,70948,Petrol,Manual,Second Owner,Sedan,20.3,1497,5,570000
+Kia,Sonet,2011,57392,Diesel,Manual,First Owner,SUV,17.3,1197,5,375000
+Toyota,Camry,2018,137958,Diesel,Automatic,Second Owner,Sedan,21.0,2487,5,1111000
+Honda,Civic,2022,17049,Petrol,Manual,Third Owner,Sedan,15.7,1799,5,1006000
+Toyota,Glanza,2020,34019,Electric,Manual,First Owner,Hatchback,22.5,1197,5,516000
+Toyota,Camry,2014,57443,CNG,Manual,Second Owner,Sedan,19.7,2487,5,798000
+Toyota,Camry,2019,78609,Electric,Automatic,First Owner,Sedan,21.1,2487,5,1812000
+BMW,3 Series,2011,114494,Diesel,Automatic,Second Owner,Luxury,16.1,1998,5,1377000
+Maruti Suzuki,Grand Vitara,2018,81356,Petrol,Manual,First Owner,SUV,18.9,1462,5,560000
+Hyundai,Verna,2018,113400,Petrol,Automatic,Second Owner,Sedan,21.0,1497,5,682000
+Maruti Suzuki,Grand Vitara,2026,9011,Diesel,Automatic,First Owner,SUV,22.5,1462,5,1623000
+Maruti Suzuki,Swift,2024,47680,Petrol,Automatic,Second Owner,Hatchback,22.1,1197,5,545000
+Toyota,Corolla Altis,2018,138420,CNG,Manual,Fourth Owner and Above,Sedan,17.2,1798,5,333000
+Maruti Suzuki,Grand Vitara,2015,70737,Petrol,Manual,First Owner,SUV,22.8,1462,5,560000
+Renault,Kiger,2016,153677,CNG,Manual,Second Owner,SUV,18.0,999,5,165000
+Maruti Suzuki,Brezza,2024,15763,CNG,Automatic,Third Owner,SUV,20.5,1462,5,603000
+Maruti Suzuki,Grand Vitara,2015,179567,Electric,Manual,Second Owner,SUV,19.0,1462,5,376000
+Hyundai,Verna,2024,31666,Petrol,Manual,Fourth Owner and Above,Sedan,21.2,1497,5,896000
+Toyota,Camry,2013,162043,Electric,Manual,Third Owner,Sedan,16.6,2487,5,621000
+Hyundai,Tucson,2016,92972,Petrol,Manual,Second Owner,SUV,14.5,1999,5,897000
+Maruti Suzuki,Ciaz,2025,30406,Diesel,Automatic,First Owner,Sedan,21.3,1462,5,1055000
+Toyota,Glanza,2025,22037,Diesel,Automatic,Second Owner,Hatchback,23.2,1197,5,767000
+Toyota,Glanza,2014,191396,Petrol,Automatic,First Owner,Hatchback,24.1,1197,5,232000
+Hyundai,Tucson,2016,153994,Petrol,Manual,Second Owner,SUV,13.3,1999,5,689000
+Hyundai,Verna,2020,110151,Electric,Manual,First Owner,Sedan,19.7,1497,5,924000
+Maruti Suzuki,Grand Vitara,2017,171068,Petrol,Manual,Third Owner,SUV,20.8,1462,5,289000
+Toyota,Camry,2010,121531,Diesel,Manual,Fourth Owner and Above,Sedan,17.6,2487,5,481000
+Toyota,Camry,2010,143635,Electric,Manual,Second Owner,Sedan,20.8,2487,5,694000
+Maruti Suzuki,Ciaz,2011,167457,CNG,Automatic,Third Owner,Sedan,21.9,1462,5,166000
+Hyundai,Verna,2011,69546,Petrol,Manual,First Owner,Sedan,21.0,1497,5,545000
+Honda,City,2019,31812,Electric,Automatic,First Owner,Sedan,18.7,1498,5,1293000
+Maruti Suzuki,Grand Vitara,2023,40922,Diesel,Automatic,First Owner,SUV,22.6,1462,5,1274000
+Hyundai,Tucson,2010,84313,Electric,Manual,Second Owner,SUV,13.8,1999,5,825000
+Toyota,Fortuner,2014,158555,CNG,Manual,First Owner,SUV,12.6,2755,7,718000
+Toyota,Fortuner,2019,140527,Electric,Manual,First Owner,SUV,14.4,2755,7,1480000
+Maruti Suzuki,Swift,2020,88853,CNG,Manual,Fourth Owner and Above,Hatchback,23.6,1197,5,185000
+Toyota,Glanza,2011,105026,Electric,Manual,First Owner,Hatchback,23.0,1197,5,254000
+Toyota,Fortuner,2025,22049,Electric,Manual,Third Owner,SUV,16.5,2755,7,2944000
+Maruti Suzuki,Brezza,2013,46469,Electric,Automatic,First Owner,SUV,20.5,1462,5,540000
+Maruti Suzuki,Brezza,2017,130043,Electric,Manual,Second Owner,SUV,18.3,1462,5,352000
+Volkswagen,Taigun,2010,86196,Petrol,Manual,First Owner,SUV,16.3,1498,5,401000
+Hyundai,Tucson,2011,98151,Petrol,Automatic,First Owner,SUV,14.4,1999,5,877000
+Toyota,Glanza,2017,100126,Diesel,Automatic,First Owner,Hatchback,24.4,1197,5,358000
+Hyundai,i20,2013,108453,CNG,Automatic,First Owner,Hatchback,19.6,1197,5,246000
+Toyota,Glanza,2023,19071,Petrol,Automatic,First Owner,Hatchback,23.8,1197,5,659000
+Maruti Suzuki,Ciaz,2020,121018,Electric,Automatic,Third Owner,Sedan,21.2,1462,5,435000
+Maruti Suzuki,Brezza,2020,57709,Diesel,Automatic,Second Owner,SUV,21.7,1462,5,635000
+Tata,Altroz,2016,52006,Petrol,Manual,Second Owner,Hatchback,17.6,1199,5,275000
+Honda,Civic,2025,15751,Electric,Automatic,First Owner,Sedan,16.6,1799,5,2442000
+Kia,Carens,2018,145294,Electric,Automatic,First Owner,MPV,16.0,1497,7,609000
+Maruti Suzuki,Ciaz,2023,35017,Electric,Automatic,Third Owner,Sedan,19.4,1462,5,701000
+Hyundai,Tucson,2024,37490,CNG,Automatic,Second Owner,SUV,15.9,1999,5,1799000
+Maruti Suzuki,Baleno,2023,35559,CNG,Manual,First Owner,Hatchback,20.0,1197,5,439000
+Toyota,Camry,2021,84712,Petrol,Manual,Third Owner,Sedan,19.3,2487,5,1100000
+Toyota,Fortuner,2013,188637,Petrol,Automatic,First Owner,SUV,12.7,2755,7,883000
+Maruti Suzuki,Ciaz,2018,126616,Diesel,Automatic,Fourth Owner and Above,Sedan,21.7,1462,5,299000
+Toyota,Innova Hycross,2019,132223,CNG,Manual,Third Owner,MPV,21.5,1987,7,587000
+Maruti Suzuki,Swift,2014,97017,Electric,Automatic,First Owner,Hatchback,23.1,1197,5,312000
+Honda,Amaze,2024,19310,CNG,Automatic,First Owner,Sedan,18.2,1199,5,662000
+Maruti Suzuki,Baleno,2024,15411,Petrol,Manual,First Owner,Hatchback,21.4,1197,5,636000
+Maruti Suzuki,Ciaz,2020,119648,Diesel,Manual,First Owner,Sedan,20.1,1462,5,478000
+Maruti Suzuki,Ciaz,2010,142573,Petrol,Automatic,First Owner,Sedan,20.9,1462,5,280000
+Honda,Amaze,2022,64650,Diesel,Manual,First Owner,Sedan,17.0,1199,5,493000
+Hyundai,i20,2019,96970,Petrol,Automatic,First Owner,Hatchback,18.7,1197,5,436000
+Hyundai,Verna,2015,139659,Diesel,Automatic,Third Owner,Sedan,18.5,1497,5,461000
+Hyundai,Verna,2024,18260,Petrol,Manual,First Owner,Sedan,18.7,1497,5,1479000
+Maruti Suzuki,Grand Vitara,2014,143972,Electric,Manual,Second Owner,SUV,23.4,1462,5,432000
+Toyota,Fortuner,2019,99878,Electric,Manual,First Owner,SUV,16.4,2755,7,1865000
+Maruti Suzuki,Baleno,2018,86422,Diesel,Automatic,Fourth Owner and Above,Hatchback,20.2,1197,5,243000
+Honda,Civic,2025,27659,Electric,Manual,Second Owner,Sedan,14.5,1799,5,1797000
+Honda,Civic,2019,48037,Electric,Automatic,First Owner,Sedan,18.5,1799,5,1449000
+Maruti Suzuki,Brezza,2013,86900,Electric,Automatic,First Owner,SUV,18.7,1462,5,459000
+Maruti Suzuki,Grand Vitara,2016,179919,Electric,Manual,Fourth Owner and Above,SUV,19.2,1462,5,275000
+Hyundai,Tucson,2023,43665,Electric,Automatic,First Owner,SUV,13.5,1999,5,2407000
+Hyundai,i20,2022,65992,CNG,Manual,Third Owner,Hatchback,18.0,1197,5,313000
+Hyundai,Creta,2020,31819,Electric,Manual,First Owner,SUV,18.6,1497,5,1028000
+Kia,Seltos,2025,4091,CNG,Automatic,First Owner,SUV,18.5,1497,5,1337000
+Toyota,Corolla Altis,2015,78738,Petrol,Automatic,Second Owner,Sedan,16.2,1798,5,619000
+Hyundai,Creta,2024,27206,Petrol,Automatic,First Owner,SUV,18.1,1497,5,1421000
+Toyota,Corolla Altis,2016,87425,Diesel,Manual,Third Owner,Sedan,14.5,1798,5,514000
+Volkswagen,Taigun,2016,60323,Petrol,Automatic,Fourth Owner and Above,SUV,19.6,1498,5,459000
+Toyota,Fortuner,2011,137088,Electric,Automatic,Second Owner,SUV,14.5,2755,7,1002000
+Toyota,Glanza,2022,27878,Electric,Automatic,First Owner,Hatchback,21.6,1197,5,675000
+Maruti Suzuki,Ciaz,2010,73305,Electric,Automatic,First Owner,Sedan,21.4,1462,5,408000
+Hyundai,Verna,2012,179960,Diesel,Manual,First Owner,Sedan,22.0,1497,5,417000
+Maruti Suzuki,Swift,2015,140360,CNG,Automatic,Second Owner,Hatchback,24.1,1197,5,185000
+Hyundai,Tucson,2015,43126,CNG,Manual,First Owner,SUV,16.3,1999,5,989000
+Maruti Suzuki,Brezza,2026,28368,Petrol,Automatic,First Owner,SUV,21.8,1462,5,1059000
+Hyundai,Creta,2012,126755,Petrol,Automatic,First Owner,SUV,16.9,1497,5,462000
+Hyundai,Creta,2024,49179,CNG,Automatic,First Owner,SUV,19.8,1497,5,1084000
+Honda,Amaze,2019,67920,Petrol,Automatic,Third Owner,Sedan,17.8,1199,5,326000
+Toyota,Fortuner,2017,33084,Electric,Manual,First Owner,SUV,12.0,2755,7,1899000
+Kia,Seltos,2014,185876,Diesel,Automatic,First Owner,SUV,19.7,1497,5,487000
+Toyota,Camry,2023,23445,Electric,Manual,First Owner,Sedan,17.8,2487,5,2386000
+Toyota,Innova Hycross,2024,38534,Diesel,Manual,Third Owner,MPV,19.0,1987,7,1501000
+Maruti Suzuki,Brezza,2025,27582,Electric,Manual,First Owner,SUV,19.5,1462,5,1046000
+Kia,Carens,2010,134703,Electric,Manual,Third Owner,MPV,18.0,1497,7,276000
+Hyundai,Tucson,2022,63171,Electric,Manual,First Owner,SUV,16.1,1999,5,2000000
+Maruti Suzuki,Baleno,2016,166255,Diesel,Automatic,First Owner,Hatchback,23.6,1197,5,259000
+Maruti Suzuki,Baleno,2022,23336,CNG,Manual,First Owner,Hatchback,21.9,1197,5,413000
+Honda,Amaze,2015,129877,Diesel,Manual,Fourth Owner and Above,Sedan,18.6,1199,5,172000
+Hyundai,Verna,2022,18522,Electric,Automatic,First Owner,Sedan,21.7,1497,5,1657000
+Hyundai,Verna,2014,80631,CNG,Manual,Third Owner,Sedan,18.4,1497,5,390000
+Kia,Seltos,2010,156754,Petrol,Automatic,Second Owner,SUV,17.5,1497,5,335000
+Honda,Elevate,2023,30306,Diesel,Manual,First Owner,SUV,16.9,1498,5,1091000
+Honda,Civic,2023,61401,Petrol,Automatic,Second Owner,Sedan,18.0,1799,5,1393000
+Toyota,Fortuner,2022,78451,CNG,Automatic,Fourth Owner and Above,SUV,11.7,2755,7,1138000
+Hyundai,i20,2019,48931,Electric,Automatic,First Owner,Hatchback,21.3,1197,5,588000
+Toyota,Camry,2024,18975,Diesel,Automatic,First Owner,Sedan,20.6,2487,5,2848000
+Volkswagen,Taigun,2024,12616,Petrol,Automatic,First Owner,SUV,17.5,1498,5,1320000
+Maruti Suzuki,Swift,2017,57926,Electric,Manual,Second Owner,Hatchback,20.7,1197,5,302000
+Kia,Sonet,2011,54403,Petrol,Automatic,First Owner,SUV,18.6,1197,5,394000
+Kia,Carens,2025,14528,Electric,Manual,Second Owner,MPV,16.9,1497,7,1283000
+Renault,Duster,2021,64165,Electric,Manual,Second Owner,SUV,18.4,1498,5,644000
+Toyota,Corolla Altis,2014,115260,Petrol,Automatic,Third Owner,Sedan,18.8,1798,5,492000
+Toyota,Corolla Altis,2025,24408,Electric,Automatic,First Owner,Sedan,18.8,1798,5,2204000
+Toyota,Innova Hycross,2011,179518,CNG,Manual,First Owner,MPV,20.6,1987,7,424000
+Toyota,Corolla Altis,2025,9892,Petrol,Manual,First Owner,Sedan,17.6,1798,5,1688000
+Honda,City,2014,185850,Electric,Automatic,First Owner,Sedan,20.8,1498,5,618000
+Honda,City,2025,28182,Diesel,Automatic,First Owner,Sedan,20.6,1498,5,2053000
+Toyota,Camry,2015,96270,CNG,Manual,Second Owner,Sedan,20.2,2487,5,769000
+Kia,Sonet,2013,132741,Diesel,Manual,First Owner,SUV,21.1,1197,5,332000
+Hyundai,Verna,2020,94649,Electric,Manual,Second Owner,Sedan,21.9,1497,5,883000
+Toyota,Innova Hycross,2013,134691,CNG,Automatic,First Owner,MPV,22.3,1987,7,655000
+Hyundai,Verna,2021,93117,Diesel,Manual,Fourth Owner and Above,Sedan,20.8,1497,5,610000
+Hyundai,Creta,2022,30555,Electric,Manual,Second Owner,SUV,18.5,1497,5,1088000
+Toyota,Corolla Altis,2010,133810,Electric,Manual,First Owner,Sedan,18.2,1798,5,506000
+Maruti Suzuki,Swift,2019,64987,Diesel,Automatic,Second Owner,Hatchback,23.2,1197,5,372000
+Toyota,Glanza,2025,15843,Diesel,Manual,First Owner,Hatchback,20.1,1197,5,758000
+Toyota,Fortuner,2017,134210,Petrol,Automatic,Third Owner,SUV,13.2,2755,7,1037000
+Honda,Elevate,2010,180104,Electric,Manual,First Owner,SUV,19.4,1498,5,361000
+Maruti Suzuki,Swift,2019,96328,CNG,Automatic,Second Owner,Hatchback,22.7,1197,5,247000
+Hyundai,Verna,2019,82418,Electric,Automatic,Second Owner,Sedan,20.6,1497,5,949000
+Toyota,Fortuner,2016,185911,Petrol,Manual,Second Owner,SUV,12.2,2755,7,834000
+Honda,Amaze,2023,41555,Diesel,Automatic,First Owner,Sedan,17.0,1199,5,650000
+Tata,Nexon,2023,18285,Diesel,Manual,First Owner,SUV,17.6,1199,5,851000
+Hyundai,Creta,2022,64082,Petrol,Manual,Third Owner,SUV,17.3,1497,5,711000
+Maruti Suzuki,Grand Vitara,2013,179127,Petrol,Automatic,First Owner,SUV,19.7,1462,5,368000
+Volkswagen,Taigun,2018,112488,Petrol,Automatic,First Owner,SUV,19.1,1498,5,632000
+Toyota,Innova Hycross,2012,54176,Diesel,Manual,Second Owner,MPV,20.6,1987,7,789000
+Honda,Amaze,2012,79756,Petrol,Automatic,Fourth Owner and Above,Sedan,17.0,1199,5,188000
+Toyota,Glanza,2024,44688,CNG,Automatic,First Owner,Hatchback,20.8,1197,5,536000
+Hyundai,Verna,2012,191718,Petrol,Manual,First Owner,Sedan,18.0,1497,5,401000
+Hyundai,Creta,2019,82816,Petrol,Manual,Second Owner,SUV,16.6,1497,5,610000
+Maruti Suzuki,Ciaz,2026,4965,Diesel,Automatic,Second Owner,Sedan,19.3,1462,5,974000
+Maruti Suzuki,Brezza,2014,152628,Diesel,Manual,First Owner,SUV,17.7,1462,5,282000
+Maruti Suzuki,Brezza,2022,69750,Electric,Automatic,Third Owner,SUV,22.0,1462,5,631000
+Toyota,Innova Hycross,2016,75236,CNG,Automatic,First Owner,MPV,20.2,1987,7,902000
+Maruti Suzuki,Swift,2017,60333,Petrol,Manual,First Owner,Hatchback,24.1,1197,5,308000
+Maruti Suzuki,Grand Vitara,2021,47091,CNG,Manual,First Owner,SUV,20.0,1462,5,655000
+Tata,Safari,2022,54180,Petrol,Automatic,First Owner,SUV,16.7,1956,7,1531000
+Toyota,Innova Hycross,2019,46880,CNG,Automatic,Third Owner,MPV,20.2,1987,7,889000
+Toyota,Glanza,2022,81314,Electric,Automatic,First Owner,Hatchback,23.4,1197,5,618000
+Toyota,Glanza,2018,60651,Petrol,Manual,Second Owner,Hatchback,23.2,1197,5,320000
+Maruti Suzuki,Baleno,2021,73568,Electric,Manual,First Owner,Hatchback,22.5,1197,5,500000
+Honda,Elevate,2019,65491,Petrol,Manual,First Owner,SUV,18.6,1498,5,708000
+Toyota,Fortuner,2012,123934,Diesel,Automatic,First Owner,SUV,14.5,2755,7,1172000
+Honda,Amaze,2026,25950,Diesel,Manual,First Owner,Sedan,21.1,1199,5,833000
+Hyundai,i20,2010,146455,Diesel,Automatic,Second Owner,Hatchback,19.0,1197,5,215000
+Kia,Sonet,2011,189736,Electric,Automatic,Second Owner,SUV,21.2,1197,5,264000
+Maruti Suzuki,Brezza,2026,15922,CNG,Automatic,First Owner,SUV,18.2,1462,5,931000
+Maruti Suzuki,Brezza,2013,114902,CNG,Manual,First Owner,SUV,18.4,1462,5,261000
+Hyundai,Creta,2019,135695,Petrol,Manual,Third Owner,SUV,18.3,1497,5,438000
+Hyundai,Tucson,2019,119190,CNG,Automatic,First Owner,SUV,14.2,1999,5,1035000
+Toyota,Corolla Altis,2016,162772,Petrol,Automatic,First Owner,Sedan,14.0,1798,5,548000
+Toyota,Corolla Altis,2022,37878,CNG,Manual,First Owner,Sedan,16.7,1798,5,930000
+Volkswagen,Polo,2024,35440,Diesel,Automatic,First Owner,Hatchback,15.7,999,5,776000
+Hyundai,Verna,2016,145377,CNG,Automatic,First Owner,Sedan,20.8,1497,5,541000
+Toyota,Fortuner,2025,21526,CNG,Automatic,First Owner,SUV,14.2,2755,7,3058000
+Toyota,Corolla Altis,2026,7034,Electric,Automatic,First Owner,Sedan,18.0,1798,5,2133000
+Maruti Suzuki,Grand Vitara,2017,33604,Petrol,Manual,First Owner,SUV,20.8,1462,5,648000
+Maruti Suzuki,Baleno,2017,61651,Diesel,Automatic,First Owner,Hatchback,24.2,1197,5,437000
+Toyota,Corolla Altis,2016,166683,Electric,Automatic,Second Owner,Sedan,17.1,1798,5,553000
+Honda,Elevate,2017,103291,Petrol,Automatic,First Owner,SUV,19.4,1498,5,655000
+Maruti Suzuki,Swift,2016,172618,Petrol,Automatic,First Owner,Hatchback,22.2,1197,5,216000
+Toyota,Innova Hycross,2023,52696,Electric,Automatic,First Owner,MPV,18.9,1987,7,1991000
+Maruti Suzuki,Ciaz,2023,22411,Diesel,Manual,Third Owner,Sedan,18.3,1462,5,567000
+Hyundai,Creta,2019,37707,Electric,Manual,Third Owner,SUV,18.1,1497,5,715000
+Maruti Suzuki,Ciaz,2019,114017,Petrol,Automatic,Second Owner,Sedan,20.9,1462,5,437000
+Maruti Suzuki,Ciaz,2026,10382,CNG,Automatic,Second Owner,Sedan,21.0,1462,5,765000
+Toyota,Glanza,2013,162355,Petrol,Automatic,First Owner,Hatchback,24.4,1197,5,213000
+Hyundai,Tucson,2019,44642,Electric,Automatic,First Owner,SUV,13.5,1999,5,1820000
+Hyundai,Tucson,2021,32891,CNG,Manual,Second Owner,SUV,17.9,1999,5,1253000
+Maruti Suzuki,Swift,2010,89799,Diesel,Manual,Second Owner,Hatchback,22.1,1197,5,193000
+Toyota,Fortuner,2022,80752,Electric,Automatic,First Owner,SUV,13.6,2755,7,2740000
+Maruti Suzuki,Ciaz,2016,92096,Diesel,Automatic,First Owner,Sedan,21.1,1462,5,444000
+BMW,X5,2026,13211,CNG,Manual,Third Owner,Luxury,13.0,2998,5,4876000
+Toyota,Camry,2017,104312,CNG,Automatic,Second Owner,Sedan,21.2,2487,5,924000
+Honda,Elevate,2016,193638,Petrol,Automatic,Second Owner,SUV,19.3,1498,5,387000
+BMW,X1,2014,57011,Electric,Manual,First Owner,SUV,16.9,1995,5,1882000
+Maruti Suzuki,Ciaz,2015,191398,CNG,Automatic,First Owner,Sedan,18.6,1462,5,249000
+Maruti Suzuki,Ciaz,2016,88456,Electric,Automatic,First Owner,Sedan,21.0,1462,5,537000
+Hyundai,Creta,2024,38392,Diesel,Manual,First Owner,SUV,16.4,1497,5,1208000
+Toyota,Fortuner,2016,40517,Electric,Automatic,Second Owner,SUV,13.3,2755,7,1868000
+Honda,Elevate,2012,168281,Diesel,Automatic,First Owner,SUV,18.9,1498,5,416000
+Toyota,Glanza,2014,47430,Petrol,Automatic,First Owner,Hatchback,20.4,1197,5,320000
+Honda,City,2014,45538,Diesel,Automatic,First Owner,Sedan,19.9,1498,5,844000
+Honda,Civic,2012,165477,Diesel,Automatic,First Owner,Sedan,18.1,1799,5,560000
+Maruti Suzuki,Brezza,2011,64172,CNG,Automatic,First Owner,SUV,17.8,1462,5,307000
+Maruti Suzuki,Baleno,2014,153970,Petrol,Automatic,First Owner,Hatchback,21.8,1197,5,225000
+Maruti Suzuki,Baleno,2013,104357,Electric,Automatic,Fourth Owner and Above,Hatchback,20.4,1197,5,205000
+Maruti Suzuki,Swift,2020,32115,Petrol,Manual,Third Owner,Hatchback,25.2,1197,5,318000
+Toyota,Glanza,2020,108460,Diesel,Manual,First Owner,Hatchback,23.2,1197,5,384000
+Maruti Suzuki,Grand Vitara,2018,134262,Electric,Manual,Third Owner,SUV,23.1,1462,5,476000
+Honda,Elevate,2014,167418,CNG,Automatic,First Owner,SUV,18.5,1498,5,329000
+Maruti Suzuki,Ciaz,2014,89676,Petrol,Manual,Fourth Owner and Above,Sedan,21.9,1462,5,223000
+Maruti Suzuki,Baleno,2023,53357,CNG,Automatic,Second Owner,Hatchback,24.5,1197,5,443000
+Hyundai,i20,2017,142083,Electric,Automatic,Second Owner,Hatchback,20.4,1197,5,345000
+Honda,Elevate,2012,53496,Diesel,Manual,First Owner,SUV,16.2,1498,5,516000
+Toyota,Camry,2011,89029,CNG,Manual,Third Owner,Sedan,18.1,2487,5,521000
+Honda,Amaze,2017,67623,Diesel,Automatic,First Owner,Sedan,16.7,1199,5,421000
+Toyota,Camry,2023,53933,CNG,Automatic,Second Owner,Sedan,19.5,2487,5,1646000
+Hyundai,Creta,2010,120237,Diesel,Manual,First Owner,SUV,16.3,1497,5,413000
+Honda,Elevate,2015,117014,Electric,Automatic,Second Owner,SUV,16.8,1498,5,548000
+Maruti Suzuki,Grand Vitara,2019,108707,Petrol,Automatic,First Owner,SUV,18.8,1462,5,662000
+Maruti Suzuki,Grand Vitara,2022,47823,Electric,Manual,Second Owner,SUV,23.2,1462,5,953000
+Hyundai,i20,2015,71302,CNG,Automatic,First Owner,Hatchback,21.5,1197,5,318000
+Toyota,Corolla Altis,2015,144694,Petrol,Manual,First Owner,Sedan,18.1,1798,5,496000
+Honda,Amaze,2016,130080,CNG,Automatic,First Owner,Sedan,19.1,1199,5,264000
+Toyota,Innova Hycross,2015,41377,Petrol,Automatic,First Owner,MPV,22.4,1987,7,1116000
+Hyundai,Verna,2017,43263,CNG,Automatic,Fourth Owner and Above,Sedan,19.9,1497,5,513000
+Toyota,Innova Hycross,2012,123030,CNG,Automatic,Fourth Owner and Above,MPV,23.4,1987,7,409000
+Maruti Suzuki,Baleno,2021,83505,Diesel,Automatic,First Owner,Hatchback,20.4,1197,5,488000
+Toyota,Glanza,2022,33862,Electric,Automatic,First Owner,Hatchback,23.2,1197,5,673000
+Hyundai,Creta,2016,166496,Diesel,Automatic,Fourth Owner and Above,SUV,18.5,1497,5,343000
+Hyundai,Tucson,2024,47859,Diesel,Manual,First Owner,SUV,17.6,1999,5,2296000
+Honda,Amaze,2017,161922,Diesel,Automatic,Fourth Owner and Above,Sedan,16.6,1199,5,175000
+Hyundai,Tucson,2012,93490,Electric,Automatic,First Owner,SUV,18.0,1999,5,1147000
+Toyota,Innova Hycross,2021,77890,Petrol,Automatic,First Owner,MPV,19.9,1987,7,1402000
+Toyota,Corolla Altis,2014,117137,Petrol,Manual,First Owner,Sedan,16.0,1798,5,548000
+Honda,Elevate,2024,34079,CNG,Manual,First Owner,SUV,16.9,1498,5,901000
+Honda,City,2011,80103,Diesel,Automatic,First Owner,Sedan,17.4,1498,5,647000
+Maruti Suzuki,Grand Vitara,2017,122971,Electric,Manual,Second Owner,SUV,20.9,1462,5,518000
+Honda,Amaze,2013,149556,Petrol,Automatic,Second Owner,Sedan,19.9,1199,5,208000
+Maruti Suzuki,Ciaz,2020,83419,Electric,Automatic,Second Owner,Sedan,18.7,1462,5,571000
+Hyundai,i20,2014,141689,Diesel,Manual,Second Owner,Hatchback,18.1,1197,5,228000
+Honda,Amaze,2016,145866,Petrol,Automatic,Third Owner,Sedan,17.4,1199,5,213000
+Toyota,Camry,2018,121350,Electric,Automatic,First Owner,Sedan,18.9,2487,5,1439000
+Toyota,Innova Hycross,2015,150837,Petrol,Automatic,Third Owner,MPV,20.3,1987,7,581000
+Toyota,Innova Hycross,2023,61870,Electric,Manual,First Owner,MPV,19.4,1987,7,1818000
+Maruti Suzuki,Swift,2022,32955,Petrol,Automatic,First Owner,Hatchback,22.3,1197,5,547000
+BMW,X1,2010,186926,Diesel,Manual,Third Owner,SUV,18.1,1995,5,723000
+Tata,Altroz,2018,140363,Petrol,Manual,Third Owner,Hatchback,17.4,1199,5,195000
+Tata,Harrier,2011,96042,Diesel,Automatic,First Owner,SUV,17.3,1956,5,645000
+Toyota,Fortuner,2010,136469,CNG,Manual,First Owner,SUV,14.2,2755,7,730000
+Hyundai,i20,2023,46051,Electric,Manual,First Owner,Hatchback,19.9,1197,5,739000
+Maruti Suzuki,Brezza,2024,45986,Electric,Manual,First Owner,SUV,18.1,1462,5,906000
+Maruti Suzuki,Baleno,2019,38106,Petrol,Automatic,Second Owner,Hatchback,20.3,1197,5,372000
+BMW,3 Series,2025,29906,Petrol,Manual,First Owner,Luxury,13.8,1998,5,3818000
+Maruti Suzuki,Brezza,2024,37774,Electric,Automatic,First Owner,SUV,22.1,1462,5,1112000
+Honda,Amaze,2023,61762,Electric,Automatic,Third Owner,Sedan,17.2,1199,5,526000
+Honda,Civic,2019,78836,Electric,Automatic,First Owner,Sedan,14.2,1799,5,1147000
+Honda,Civic,2020,72296,Diesel,Manual,First Owner,Sedan,15.0,1799,5,1075000
+Honda,Amaze,2014,125394,Electric,Automatic,First Owner,Sedan,18.7,1199,5,325000
+Toyota,Fortuner,2026,24055,Petrol,Manual,Third Owner,SUV,16.3,2755,7,2528000
+Toyota,Innova Hycross,2016,38024,Petrol,Automatic,First Owner,MPV,21.7,1987,7,1209000
+Toyota,Glanza,2012,83222,Electric,Automatic,Second Owner,Hatchback,24.7,1197,5,307000
+Honda,Elevate,2017,95791,Diesel,Manual,First Owner,SUV,18.0,1498,5,612000
+Maruti Suzuki,Ciaz,2011,58566,CNG,Automatic,Third Owner,Sedan,21.3,1462,5,248000
+Toyota,Corolla Altis,2013,92850,Petrol,Automatic,First Owner,Sedan,14.5,1798,5,613000
+Maruti Suzuki,Brezza,2022,68230,Petrol,Manual,Second Owner,SUV,17.7,1462,5,556000
+Toyota,Corolla Altis,2022,37567,CNG,Manual,Second Owner,Sedan,15.5,1798,5,857000
+Hyundai,Verna,2013,188757,CNG,Manual,First Owner,Sedan,17.1,1497,5,332000
+Toyota,Camry,2016,74936,Petrol,Automatic,First Owner,Sedan,17.7,2487,5,1254000
+Honda,City,2020,111649,Diesel,Automatic,First Owner,Sedan,20.6,1498,5,990000
+Maruti Suzuki,Grand Vitara,2021,82485,CNG,Manual,Second Owner,SUV,20.8,1462,5,568000
+Honda,Civic,2015,65473,Diesel,Manual,Fourth Owner and Above,Sedan,16.9,1799,5,547000
+Maruti Suzuki,Brezza,2025,27980,Electric,Manual,First Owner,SUV,18.7,1462,5,1050000
+Toyota,Corolla Altis,2023,51964,Diesel,Manual,First Owner,Sedan,18.1,1798,5,1283000
+Honda,Civic,2023,18013,CNG,Manual,First Owner,Sedan,14.9,1799,5,1206000
+Honda,Civic,2017,129008,Petrol,Automatic,Second Owner,Sedan,14.7,1799,5,657000
+Toyota,Camry,2020,63147,Diesel,Manual,Second Owner,Sedan,21.1,2487,5,1471000
+Maruti Suzuki,Swift,2016,194358,Diesel,Automatic,Second Owner,Hatchback,25.4,1197,5,217000
+Hyundai,i20,2023,13754,CNG,Manual,First Owner,Hatchback,21.8,1197,5,567000
+Volkswagen,Taigun,2013,131188,Petrol,Manual,First Owner,SUV,18.6,1498,5,392000
+Toyota,Camry,2010,161594,Electric,Manual,First Owner,Sedan,16.8,2487,5,707000
+Maruti Suzuki,Ciaz,2010,164810,Petrol,Manual,First Owner,Sedan,21.7,1462,5,214000
+Hyundai,i20,2012,152108,CNG,Manual,Second Owner,Hatchback,19.3,1197,5,162000
+Maruti Suzuki,Grand Vitara,2021,18862,Petrol,Automatic,First Owner,SUV,19.3,1462,5,1042000
+Honda,Amaze,2017,128199,Diesel,Automatic,First Owner,Sedan,20.2,1199,5,353000
+Toyota,Camry,2018,67883,Petrol,Automatic,First Owner,Sedan,17.0,2487,5,1416000
+Hyundai,i20,2018,43715,Diesel,Automatic,Second Owner,Hatchback,18.4,1197,5,458000
+Hyundai,i20,2024,50336,Petrol,Automatic,Second Owner,Hatchback,20.3,1197,5,637000
+Hyundai,i20,2017,53204,Petrol,Manual,Second Owner,Hatchback,19.6,1197,5,350000
+Toyota,Fortuner,2012,52441,Petrol,Manual,First Owner,SUV,15.1,2755,7,1239000
+Maruti Suzuki,Baleno,2013,183818,CNG,Automatic,Second Owner,Hatchback,22.5,1197,5,150000
+BMW,X5,2014,137327,Petrol,Automatic,First Owner,Luxury,11.4,2998,5,2605000
+Hyundai,Creta,2022,35521,Diesel,Automatic,First Owner,SUV,19.3,1497,5,1318000
+Hyundai,Verna,2014,105062,Electric,Automatic,Second Owner,Sedan,17.2,1497,5,642000
+Toyota,Corolla Altis,2026,21532,Electric,Manual,First Owner,Sedan,14.4,1798,5,1760000
+Toyota,Glanza,2023,34733,CNG,Automatic,First Owner,Hatchback,20.3,1197,5,526000
+Hyundai,i20,2016,190726,CNG,Automatic,First Owner,Hatchback,19.2,1197,5,224000
+Maruti Suzuki,Grand Vitara,2011,66429,Diesel,Automatic,First Owner,SUV,23.1,1462,5,568000
+Toyota,Glanza,2013,151552,CNG,Automatic,Third Owner,Hatchback,21.8,1197,5,150000
+Hyundai,Tucson,2025,14891,Diesel,Automatic,Second Owner,SUV,16.5,1999,5,2820000
+Maruti Suzuki,Grand Vitara,2013,108052,Diesel,Manual,Second Owner,SUV,19.5,1462,5,399000
+Toyota,Innova Hycross,2024,35044,Diesel,Automatic,Second Owner,MPV,20.3,1987,7,1884000
+Toyota,Camry,2015,191371,Petrol,Manual,Fourth Owner and Above,Sedan,16.6,2487,5,474000
+Maruti Suzuki,Grand Vitara,2010,99857,CNG,Automatic,First Owner,SUV,22.4,1462,5,386000
+Toyota,Innova Hycross,2024,23865,Electric,Manual,Fourth Owner and Above,MPV,21.9,1987,7,1415000
+Maruti Suzuki,Ciaz,2019,114387,CNG,Manual,First Owner,Sedan,20.7,1462,5,357000
+Toyota,Corolla Altis,2017,95559,Diesel,Manual,First Owner,Sedan,16.9,1798,5,740000
+Maruti Suzuki,Brezza,2012,120807,Diesel,Manual,Second Owner,SUV,21.7,1462,5,286000
+Honda,Amaze,2026,14930,Diesel,Manual,Third Owner,Sedan,20.5,1199,5,616000
+Maruti Suzuki,Ciaz,2019,116491,Diesel,Automatic,Second Owner,Sedan,19.8,1462,5,445000
+Maruti Suzuki,Baleno,2021,82895,CNG,Automatic,Fourth Owner and Above,Hatchback,24.5,1197,5,244000
+Hyundai,Tucson,2015,115760,CNG,Manual,First Owner,SUV,13.4,1999,5,702000
+Toyota,Glanza,2013,158306,Petrol,Manual,First Owner,Hatchback,21.6,1197,5,198000
+Toyota,Fortuner,2021,52977,CNG,Automatic,Fourth Owner and Above,SUV,12.4,2755,7,1236000
+Maruti Suzuki,Grand Vitara,2019,70982,Diesel,Automatic,First Owner,SUV,19.8,1462,5,813000
+Maruti Suzuki,Baleno,2013,90930,CNG,Manual,Second Owner,Hatchback,22.7,1197,5,186000
+Maruti Suzuki,Swift,2014,187302,Diesel,Manual,First Owner,Hatchback,21.7,1197,5,176000
+Maruti Suzuki,Baleno,2015,176537,Electric,Manual,First Owner,Hatchback,22.1,1197,5,226000
+BMW,X1,2024,33886,CNG,Manual,First Owner,SUV,16.1,1995,5,3005000
+Toyota,Corolla Altis,2012,183271,Diesel,Manual,Second Owner,Sedan,15.9,1798,5,365000
+Honda,Civic,2011,54060,Electric,Automatic,First Owner,Sedan,16.3,1799,5,915000
+Maruti Suzuki,Grand Vitara,2012,77062,Petrol,Manual,Second Owner,SUV,20.3,1462,5,379000
+Maruti Suzuki,Baleno,2020,109396,Petrol,Automatic,Second Owner,Hatchback,22.5,1197,5,349000
+Hyundai,Creta,2025,24460,Diesel,Automatic,Third Owner,SUV,20.2,1497,5,1286000
+Maruti Suzuki,Grand Vitara,2025,8514,Diesel,Automatic,First Owner,SUV,21.6,1462,5,1537000
+Toyota,Fortuner,2013,161843,Electric,Automatic,Third Owner,SUV,13.7,2755,7,902000
+Maruti Suzuki,Baleno,2015,153615,Diesel,Manual,Second Owner,Hatchback,24.2,1197,5,208000
+Maruti Suzuki,Grand Vitara,2015,181809,Diesel,Automatic,First Owner,SUV,19.6,1462,5,429000
+Maruti Suzuki,Grand Vitara,2025,26360,CNG,Manual,First Owner,SUV,22.6,1462,5,1061000
+Honda,Elevate,2010,158086,CNG,Manual,First Owner,SUV,14.5,1498,5,242000
+Hyundai,i20,2011,172653,CNG,Automatic,First Owner,Hatchback,19.2,1197,5,183000
+Maruti Suzuki,Swift,2016,80743,CNG,Manual,First Owner,Hatchback,24.0,1197,5,228000
+Hyundai,Tucson,2024,50151,Diesel,Manual,Second Owner,SUV,14.8,1999,5,1918000
+Honda,Amaze,2022,80450,Electric,Automatic,Second Owner,Sedan,20.0,1199,5,565000
+Toyota,Innova Hycross,2021,38363,Electric,Automatic,First Owner,MPV,19.8,1987,7,1904000
+Maruti Suzuki,Baleno,2020,43806,Diesel,Automatic,First Owner,Hatchback,23.5,1197,5,518000
+Tata,Harrier,2011,71605,CNG,Automatic,First Owner,SUV,16.5,1956,5,553000
+Hyundai,Verna,2015,137493,CNG,Automatic,Second Owner,Sedan,17.8,1497,5,435000
+Hyundai,Creta,2018,57556,Electric,Manual,Second Owner,SUV,16.9,1497,5,713000
+Honda,Elevate,2012,85847,Petrol,Automatic,First Owner,SUV,18.9,1498,5,509000
+Maruti Suzuki,Swift,2012,187452,CNG,Automatic,Second Owner,Hatchback,23.2,1197,5,150000
+Hyundai,i20,2026,21807,CNG,Manual,Second Owner,Hatchback,22.1,1197,5,609000
+Maruti Suzuki,Baleno,2012,127178,Petrol,Automatic,Second Owner,Hatchback,20.4,1197,5,200000
+Toyota,Glanza,2020,58997,Petrol,Automatic,Second Owner,Hatchback,24.4,1197,5,417000
+Hyundai,Verna,2015,101781,CNG,Automatic,First Owner,Sedan,21.4,1497,5,616000
+Maruti Suzuki,Baleno,2011,121457,Petrol,Manual,Third Owner,Hatchback,23.2,1197,5,150000
+Maruti Suzuki,Brezza,2020,117190,Petrol,Automatic,First Owner,SUV,18.9,1462,5,523000
+Honda,City,2017,40769,Electric,Automatic,Second Owner,Sedan,17.6,1498,5,945000
+Maruti Suzuki,Swift,2012,59942,Electric,Automatic,First Owner,Hatchback,21.2,1197,5,312000
+Toyota,Innova Hycross,2023,67939,Electric,Manual,Second Owner,MPV,23.5,1987,7,1558000
+Toyota,Fortuner,2022,63444,Petrol,Manual,First Owner,SUV,15.2,2755,7,2135000
+Maruti Suzuki,Brezza,2013,141892,Electric,Automatic,Third Owner,SUV,19.1,1462,5,277000
+Honda,Elevate,2017,172066,Petrol,Automatic,First Owner,SUV,17.2,1498,5,482000
+Toyota,Fortuner,2011,99841,Petrol,Automatic,First Owner,SUV,13.1,2755,7,1104000
+Hyundai,Creta,2019,40540,Diesel,Manual,First Owner,SUV,19.2,1497,5,844000
+BMW,5 Series,2025,13419,CNG,Automatic,First Owner,Luxury,17.7,1998,5,5657000
+Maruti Suzuki,Brezza,2026,19996,CNG,Manual,Second Owner,SUV,17.8,1462,5,665000
+Maruti Suzuki,Swift,2025,7993,CNG,Automatic,First Owner,Hatchback,24.9,1197,5,641000
+Maruti Suzuki,Swift,2016,72214,Petrol,Manual,Second Owner,Hatchback,20.9,1197,5,231000
+Maruti Suzuki,Baleno,2013,116357,Petrol,Manual,Third Owner,Hatchback,21.3,1197,5,166000
+Honda,City,2011,152793,CNG,Manual,First Owner,Sedan,17.8,1498,5,336000
+Toyota,Fortuner,2023,60503,Petrol,Manual,First Owner,SUV,13.4,2755,7,2185000
+Hyundai,Tucson,2018,136690,Diesel,Automatic,First Owner,SUV,16.4,1999,5,1258000
+Honda,City,2013,185684,Electric,Manual,Third Owner,Sedan,18.2,1498,5,383000
+Hyundai,Tucson,2015,100949,Electric,Manual,Second Owner,SUV,14.0,1999,5,923000
+Honda,Civic,2012,152442,Diesel,Manual,First Owner,Sedan,14.2,1799,5,490000
+Toyota,Innova Hycross,2010,140145,Petrol,Manual,Second Owner,MPV,22.8,1987,7,517000
+Maruti Suzuki,Grand Vitara,2024,30509,Petrol,Manual,First Owner,SUV,21.0,1462,5,1147000
+Toyota,Camry,2012,164458,CNG,Manual,Fourth Owner and Above,Sedan,17.5,2487,5,358000
+Toyota,Corolla Altis,2014,54997,Diesel,Automatic,First Owner,Sedan,15.2,1798,5,799000
+Toyota,Glanza,2024,21939,CNG,Automatic,Second Owner,Hatchback,20.1,1197,5,527000
+Toyota,Innova Hycross,2010,147679,CNG,Automatic,Second Owner,MPV,19.1,1987,7,438000
+Toyota,Camry,2017,140543,Diesel,Manual,Second Owner,Sedan,17.0,2487,5,856000
+Toyota,Camry,2020,106456,CNG,Manual,Fourth Owner and Above,Sedan,18.5,2487,5,724000
+Maruti Suzuki,Grand Vitara,2015,77838,CNG,Automatic,First Owner,SUV,23.2,1462,5,490000
+Hyundai,Tucson,2026,22593,CNG,Automatic,First Owner,SUV,13.5,1999,5,2358000
+Maruti Suzuki,Grand Vitara,2012,80782,Diesel,Manual,First Owner,SUV,22.8,1462,5,493000
+Toyota,Corolla Altis,2026,30894,Electric,Manual,First Owner,Sedan,16.9,1798,5,1867000
+Maruti Suzuki,Ciaz,2017,61755,Electric,Manual,Second Owner,Sedan,21.6,1462,5,466000
+Kia,Carens,2021,27519,Petrol,Manual,Second Owner,MPV,19.6,1497,7,755000
+Hyundai,i20,2023,26552,Diesel,Automatic,Third Owner,Hatchback,21.7,1197,5,597000

@@ -1,3 +1,4 @@
-streamlit
+starlette
+uvicorn
 scikit-learn
 pytest
